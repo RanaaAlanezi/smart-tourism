@@ -522,7 +522,7 @@ export default function Home() {
               both side panels in half the page width it was left a sliver. */}
           <div className="grid gap-8 md:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] md:items-center">
             <div className="order-2 min-w-0 md:order-1">
-              <MapExplorer landmarks={landmarks} height={340} showFilters={false} />
+              <MapExplorer landmarks={landmarks} height={380} showFilters={false} scrollZoom={false} />
             </div>
             <div className="order-1 text-center md:order-2 md:text-start">
               <h2 className="text-2xl font-extrabold md:text-3xl">{t("استكشف السعودية على الخريطة", "Explore Saudi Arabia on the map")}</h2>

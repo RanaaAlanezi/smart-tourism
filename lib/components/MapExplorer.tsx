@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { LayoutGrid } from "lucide-react";
-import { SaudiMap } from "./SaudiMap";
+import { LandmarkMap } from "./LandmarkMap";
 import { MapDetailPanel } from "./MapDetailPanel";
 import { Landmark as LandmarkType } from "@/lib/types";
 import { FilterCategory, FILTER_LABELS, filterLabel, CATEGORY_ICON, CATEGORY_PIN_COLOR } from "@/lib/categories";
@@ -13,11 +13,13 @@ export function MapExplorer({
   height = 520,
   showFilters = true,
   initialSelectedId,
+  scrollZoom = true,
 }: {
   landmarks: LandmarkType[];
   height?: number;
   showFilters?: boolean;
   initialSelectedId?: string;
+  scrollZoom?: boolean;
 }) {
   const { lang, t } = useLang();
   const [category, setCategory] = useState<FilterCategory | "all">("all");
@@ -74,8 +76,13 @@ export function MapExplorer({
         </div>
       )}
 
-      <div className="relative flex-1" style={{ height, background: "linear-gradient(160deg,#05100C,#0B5D48)" }}>
-        <SaudiMap landmarks={filtered} selectedId={selected?.id} onSelect={(landmark) => setSelectedId(landmark?.id ?? null)} />
+      <div className="relative z-0 flex-1" style={{ height }}>
+        <LandmarkMap
+          landmarks={filtered}
+          selectedId={selected?.id}
+          onSelect={(landmark) => setSelectedId(landmark?.id ?? null)}
+          scrollZoom={scrollZoom}
+        />
       </div>
 
       <div
