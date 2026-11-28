@@ -47,7 +47,7 @@ Most tourism content is one-size-fits-all: the same paragraph for a curious chil
 | AI Integration | OpenRouter (Qwen3 for answers, Qwen vision for photos); Ollama (Qwen2.5 7B) locally |
 | Web Sources | Wikipedia and Wikimedia Commons APIs |
 | Source Control | GitHub |
-| Deployment | Vwrcel |
+| Deployment | Vercel |
 
 ---
 
