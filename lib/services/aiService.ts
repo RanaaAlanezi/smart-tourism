@@ -36,6 +36,14 @@ function resolveProvider() {
   return { provider, endpoint, model, apiKey };
 }
 
+// How much web text a prompt can carry. Ollama's OpenAI-compatible endpoint
+// runs the local model with a few thousand tokens of context and silently
+// drops the start of a longer prompt (the instructions), while the hosted
+// models take far more.
+export function webSourceChars(): number {
+  return (process.env.QWEN_PROVIDER || "ollama") === "openrouter" ? 4000 : 1200;
+}
+
 async function callQwen(messages: ChatMessage[], options: AskQwenOptions, stream: boolean) {
   const { provider, endpoint, model, apiKey } = resolveProvider();
 

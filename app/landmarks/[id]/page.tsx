@@ -9,9 +9,17 @@ import { db } from "@/lib/firebase";
 import { useAuth } from "@/lib/AuthProvider";
 import { getLandmarks } from "@/lib/landmarks";
 import { streamChat } from "@/lib/chatClient";
-import { AgeGroup, Landmark } from "@/lib/types";
+import { AgeGroup, Landmark, WebLink } from "@/lib/types";
 import { Navbar } from "@/lib/components/Navbar";
 import { FavoriteButton } from "@/lib/components/FavoriteButton";
+import { WebSourceLinks } from "@/lib/components/WebSourceLinks";
+import { PassportStamp } from "@/lib/components/PassportStamp";
+import { isAtLandmark, POINTS_PER_STAMP, POINTS_PER_VERIFIED_STAMP, stampLandmark, usePassport } from "@/lib/passport";
+import { burstConfetti } from "@/lib/confetti";
+import { EventCard } from "@/lib/components/EventCard";
+import { NearbyRestaurants } from "@/lib/components/NearbyRestaurants";
+import { eventsNear, getEvents } from "@/lib/events";
+import { TourismEvent } from "@/lib/types";
 import { NearbyExplorer } from "@/lib/components/NearbyExplorer";
 import { GameModal } from "@/lib/components/games/GameModal";
 import { GamePicker, PointsBadge, useGameSession } from "@/lib/components/games/GamesPanel";
@@ -47,9 +55,14 @@ const BASIC_QUESTIONS: [string, string][] = [
 interface QaMessage {
   role: "user" | "assistant";
   content: string;
+  // The web pages an answer was written from, once it's complete.
+  web?: WebLink[];
 }
 
 const CARD_CLASS = "rounded-2xl border p-5 md:p-6";
+
+// How long the "stamped!" card stays up.
+const STAMP_NOTICE_MS = 6000;
 const CARD_STYLE = { borderColor: "var(--brand-line)", background: "var(--surface)" };
 
 function PageShell({ children }: { children: React.ReactNode }) {
@@ -155,6 +168,39 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
   const [qaLoading, setQaLoading] = useState(false);
   const [qaError, setQaError] = useState<string | null>(null);
 
+  const [events, setEvents] = useState<TourismEvent[]>([]);
+  useEffect(() => {
+    // Events are a bonus on this page; if they can't be loaded it simply
+    // shows none.
+    getEvents().then(setEvents).catch(() => setEvents([]));
+  }, []);
+  const nearbyEvents = useMemo(() => eventsNear(events, landmark).slice(0, 4), [events, landmark]);
+  const landmarkNames = useMemo(() => new Map(landmarks.map((l) => [l.id, l.name])), [landmarks]);
+
+  const stamps = usePassport();
+  const myStamp = stamps.find((s) => s.id === landmark.id);
+  // "checking" while the browser looks up where the visitor is.
+  const [stamping, setStamping] = useState(false);
+  // The stamp just given, while its "stamped!" card is up.
+  const [freshStamp, setFreshStamp] = useState<{ verified: boolean } | null>(null);
+
+  async function markVisited() {
+    if (stamping || myStamp) return;
+    setStamping(true);
+    const verified = await isAtLandmark(landmark.latitude, landmark.longitude);
+    setStamping(false);
+    if (stampLandmark(landmark.id, verified)) {
+      setFreshStamp({ verified });
+      burstConfetti({ x: window.innerWidth / 2, y: window.innerHeight - 160 });
+    }
+  }
+
+  useEffect(() => {
+    if (!freshStamp) return;
+    const timer = setTimeout(() => setFreshStamp(null), STAMP_NOTICE_MS);
+    return () => clearTimeout(timer);
+  }, [freshStamp]);
+
   async function handleExplain() {
     setLoading(true);
     setError(null);
@@ -205,13 +251,18 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
     setQaError(null);
 
     try {
-      await streamChat(
+      let reply = "";
+      const { web } = await streamChat(
         {
-          messages: next,
+          messages: next.map(({ role, content }) => ({ role, content })),
           ageGroup,
           lang,
           landmarkContext: {
             name: landmark.name,
+            nameEn: landmark.nameEn,
+            latitude: landmark.latitude,
+            longitude: landmark.longitude,
+            source: landmark.source,
             facts: landmark.facts,
             keyFacts: landmark.keyFacts,
             summary: landmark.summary,
@@ -221,8 +272,12 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
             tags: landmark.tags,
           },
         },
-        (replySoFar) => setQaMessages(replySoFar ? [...next, { role: "assistant", content: replySoFar }] : next)
+        (replySoFar) => {
+          reply = replySoFar;
+          setQaMessages(replySoFar ? [...next, { role: "assistant", content: replySoFar }] : next);
+        }
       );
+      setQaMessages([...next, { role: "assistant", content: reply, web }]);
     } catch (err) {
       // Drop a half-written answer rather than leave it in the conversation
       // as if it were complete.
@@ -247,6 +302,17 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
           <Image src={landmark.image} alt={landmark.name} fill priority sizes="100vw" className="object-cover" />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-[#0D1A15] via-black/35 to-black/10" />
+        {landmark.image && landmark.imageCredit && (
+          <a
+            href={landmark.imageCredit.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            dir="ltr"
+            className="absolute end-3 top-3 max-w-[70%] truncate rounded-full bg-black/45 px-3 py-1 text-[11px] text-white/85 backdrop-blur hover:text-white"
+          >
+            📷 {landmark.imageCredit.author} · {landmark.imageCredit.license} · {landmark.imageCredit.source}
+          </a>
+        )}
         <div className="absolute inset-x-0 bottom-0 mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-4 px-6 pb-6 md:px-10">
           <div>
             <nav className="mb-2 flex items-center gap-1 text-xs font-semibold text-white/75">
@@ -272,6 +338,25 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
           </div>
 
           <div className="flex items-center gap-2">
+            {myStamp ? (
+              <Link
+                href="/passport"
+                className="flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-bold shadow-sm transition hover:brightness-110"
+                style={{ background: "var(--brand-green)", color: "white" }}
+              >
+                🛂 {myStamp.verified ? t("زرته · ختم موثّق 📍", "Visited · verified 📍") : t("زرته · في جوازك", "Visited · in your passport")}
+              </Link>
+            ) : (
+              <button
+                onClick={markVisited}
+                disabled={stamping}
+                className="group flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-bold shadow-lg transition hover:scale-105 disabled:opacity-80"
+                style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
+              >
+                <span className="transition group-hover:-rotate-12 group-hover:scale-125">🛂</span>
+                {stamping ? t("نتأكد من موقعك...", "Checking your location...") : t("زرته! اختم جوازي", "I visited! Stamp my passport")}
+              </button>
+            )}
             <FavoriteButton
               active={favoriteIds.has(landmark.id)}
               signedIn={signedIn}
@@ -307,6 +392,9 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
               </div>
             ))}
           </dl>
+          {landmark.source?.wikipedia && (
+            <WebSourceLinks links={[{ title: landmark.name, url: landmark.source.wikipedia }]} />
+          )}
         </section>
 
         {/* games — beside the content on desktop, right after "about" on mobile */}
@@ -401,6 +489,7 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
                     }
                   >
                     {m.content}
+                    {m.role === "assistant" && <WebSourceLinks links={m.web} />}
                   </div>
                 </div>
               ))}
@@ -441,6 +530,29 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
           </form>
         </section>
 
+        {/* restaurants and cafés around it */}
+        <NearbyRestaurants
+          latitude={landmark.latitude}
+          longitude={landmark.longitude}
+          className={`${CARD_CLASS} lg:col-span-2`}
+          style={CARD_STYLE}
+        />
+
+        {/* events at or near this landmark */}
+        {nearbyEvents.length > 0 && (
+          <section className={`${CARD_CLASS} lg:col-span-2`} style={CARD_STYLE}>
+            <h2 className="text-lg font-extrabold">🎪 {t("فعاليات قريبة منك", "Events nearby")}</h2>
+            <p className="mb-4 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
+              {t(`فعاليات قادمة في ${landmark.city} وما حولها`, `Upcoming events in and around ${landmark.city}`)}
+            </p>
+            <div className="grid gap-3 md:grid-cols-2">
+              {nearbyEvents.map((ev) => (
+                <EventCard key={ev.id} event={ev} landmarkName={ev.landmarkId ? landmarkNames.get(ev.landmarkId) : undefined} />
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* nearby landmarks */}
         <div className="lg:col-span-2">
           <NearbyExplorer landmarks={landmarks} current={landmark} />
@@ -454,6 +566,36 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
           onClose={games.close}
           currentLandmarkId={landmark.id}
         />
+      )}
+
+      {/* "Stamped!" — the passport stamp landing for a first visit */}
+      {freshStamp && (
+        <div
+          role="status"
+          className="pop-in fixed inset-x-4 bottom-6 z-50 mx-auto flex max-w-sm items-center gap-4 rounded-3xl border p-4"
+          style={{ background: "var(--surface)", borderColor: "var(--brand-line)", boxShadow: "0 24px 60px -20px rgba(27,38,33,0.55)" }}
+        >
+          <PassportStamp
+            name={landmark.name}
+            city={landmark.city}
+            category={landmark.category}
+            size={96}
+            className="stamp-press"
+          />
+          <div className="min-w-0 flex-1">
+            <p className="text-base font-black">
+              {freshStamp.verified ? t("ختم موثّق! أنت هنا فعلاً 📍", "Verified stamp! You're really here 📍") : t("انضاف لجوازك! 🎉", "Added to your passport! 🎉")}
+            </p>
+            <p className="mt-0.5 text-sm" style={{ color: "var(--text-muted)" }}>
+              {freshStamp.verified
+                ? t(`+${POINTS_PER_VERIFIED_STAMP} نقطة · ${stamps.length} ختم في جوازك`, `+${POINTS_PER_VERIFIED_STAMP} points · ${stamps.length} stamps so far`)
+                : t(`+${POINTS_PER_STAMP} نقاط · ${stamps.length} ختم في جوازك`, `+${POINTS_PER_STAMP} points · ${stamps.length} stamps so far`)}
+            </p>
+            <Link href="/passport" className="mt-2 inline-block text-sm font-bold" style={{ color: "var(--brand-green)" }}>
+              {t("شوف جوازي ←", "See my passport →")}
+            </Link>
+          </div>
+        </div>
       )}
     </>
   );

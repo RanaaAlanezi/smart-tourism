@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Compass, Gamepad2, Globe, Heart, Home, Map as MapIcon, Menu, Sparkles, Trophy, X } from "lucide-react";
+import { BookMarked, Compass, Gamepad2, Globe, Heart, Home, Map as MapIcon, Menu, Sparkles, Trophy, X } from "lucide-react";
 import { levelFor, useGamePoints } from "@/lib/games";
 import { setLang, useLang } from "@/lib/i18n";
 import { Logo } from "./Logo";
@@ -15,6 +15,7 @@ const LINKS: { href: string; label: [string, string]; icon: typeof Home }[] = [
   { href: "/map", label: ["الخريطة", "Map"], icon: MapIcon },
   { href: "/assistant", label: ["المساعد الذكي", "AI Assistant"], icon: Sparkles },
   { href: "/games", label: ["الألعاب", "Games"], icon: Gamepad2 },
+  { href: "/passport", label: ["جوازي", "Passport"], icon: BookMarked },
   { href: "/saved", label: ["المحفوظات", "Saved"], icon: Heart },
 ];
 
@@ -75,6 +76,9 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
 
   const highlight = hovered ?? current;
   const solid = scrolled || !transparent;
+  // Over the homepage's hero photo the bar is dark glass with light text;
+  // everywhere else (and once scrolled) it sits on the bright page.
+  const onPhoto = !solid;
 
   return (
     <header
@@ -84,10 +88,10 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
       style={
         solid
           ? {
-              background: scrolled ? "rgba(13,26,21,0.82)" : "var(--background)",
-              backdropFilter: scrolled ? "blur(14px)" : undefined,
+              background: scrolled ? "rgba(247,243,234,0.86)" : "var(--background)",
+              backdropFilter: scrolled ? "blur(14px) saturate(1.4)" : undefined,
               borderBottom: "1px solid var(--brand-line)",
-              boxShadow: scrolled ? "0 10px 30px -18px rgba(0,0,0,0.9)" : undefined,
+              boxShadow: scrolled ? "0 10px 30px -20px rgba(27,38,33,0.35)" : undefined,
             }
           : { borderBottom: "1px solid transparent" }
       }
@@ -103,10 +107,11 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
           onMouseLeave={() => setHovered(null)}
           className="relative hidden items-center rounded-full border p-1 text-sm font-semibold lg:flex"
           style={{
-            borderColor: "rgba(241,237,225,0.16)",
-            background: "rgba(5,16,12,0.45)",
+            borderColor: onPhoto ? "rgba(241,237,225,0.16)" : "var(--brand-line)",
+            background: onPhoto ? "rgba(5,16,12,0.45)" : "var(--surface)",
             backdropFilter: "blur(12px)",
-            color: "var(--foreground)",
+            boxShadow: onPhoto ? undefined : "var(--shadow-card)",
+            color: onPhoto ? "#F1EDE1" : "var(--foreground)",
           }}
         >
           {highlight && (
@@ -116,8 +121,12 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
               style={{
                 width: highlight.width,
                 transform: `translateX(${highlight.left}px)`,
-                background: "linear-gradient(135deg, rgba(199,154,69,0.32), rgba(199,154,69,0.12))",
-                boxShadow: "inset 0 0 0 1px rgba(228,200,146,0.55), 0 0 18px -4px rgba(199,154,69,0.6)",
+                background: onPhoto
+                  ? "linear-gradient(135deg, rgba(199,154,69,0.32), rgba(199,154,69,0.12))"
+                  : "linear-gradient(135deg, rgba(11,93,72,0.12), rgba(11,93,72,0.05))",
+                boxShadow: onPhoto
+                  ? "inset 0 0 0 1px rgba(228,200,146,0.55), 0 0 18px -4px rgba(199,154,69,0.6)"
+                  : "inset 0 0 0 1px rgba(11,93,72,0.28)",
               }}
             />
           )}
@@ -132,7 +141,7 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
                 onFocus={(e) => setHovered(slotOf(e.currentTarget))}
                 onBlur={() => setHovered(null)}
                 className="group relative flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 transition-colors xl:px-4"
-                style={{ color: active ? "var(--brand-gold-light)" : undefined }}
+                style={{ color: active ? (onPhoto ? "var(--gold-on-dark)" : "var(--brand-green)") : undefined }}
               >
                 <l.icon
                   size={15}
@@ -151,7 +160,11 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
             href="/games"
             title={t(`المستوى ${levelFor(points)}`, `Level ${levelFor(points)}`)}
             className="hidden items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-bold transition hover:scale-105 hover:border-[var(--brand-gold)] sm:flex"
-            style={{ borderColor: "rgba(241,237,225,0.2)", background: "rgba(5,16,12,0.45)", color: "var(--brand-gold-light)" }}
+            style={
+              onPhoto
+                ? { borderColor: "rgba(241,237,225,0.2)", background: "rgba(5,16,12,0.45)", color: "var(--gold-on-dark)" }
+                : { borderColor: "var(--brand-line)", background: "var(--surface)", color: "var(--brand-gold-light)" }
+            }
           >
             <Trophy size={14} />
             {points}
@@ -203,7 +216,7 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
                   className="fade-up flex items-center gap-3 rounded-xl px-3 py-2.5"
                   style={{
                     animationDelay: `${index * 45}ms`,
-                    color: active ? "var(--brand-gold-light)" : "var(--foreground)",
+                    color: active ? "var(--brand-green)" : "var(--foreground)",
                     background: active ? "var(--surface-2)" : "transparent",
                   }}
                 >

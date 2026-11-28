@@ -34,6 +34,10 @@ export interface Landmark {
   // but handles them correctly when they're given as short labeled facts.
   keyFacts?: string;
   image: string | null;
+  // Where `image` came from, for photos fetched from Wikimedia Commons by
+  // scripts/propose-landmark-images.mjs — their licenses require the
+  // author and license to be shown alongside the photo.
+  imageCredit?: ImageCredit;
   latitude: number | null;
   longitude: number | null;
   // True once a human has checked the facts/coordinates/image below are
@@ -47,23 +51,46 @@ export interface Landmark {
   // Optional metadata tags (see LandmarkTag) — additive signals for
   // search/recommendations/detail-page badges, not a second category.
   tags?: LandmarkTag[];
+  // English for records added from Wikipedia (scripts/propose-new-landmarks.mjs);
+  // older records get theirs from lib/landmark-i18n.ts instead.
+  cityEn?: string | null;
+  summaryEn?: string | null;
+  factsEn?: string | null;
+  // Where a record's text was written from, shown on its page.
+  source?: { wikipedia?: string; wikidata?: string };
 }
 
-// What a landmark's own page hands the assistant about it.
+export interface ImageCredit {
+  source: string;
+  author: string;
+  license: string;
+  licenseUrl: string | null;
+  sourceUrl: string;
+}
+
+// What a landmark's own page hands the assistant about it. The English name
+// and coordinates find and check its Wikipedia article.
 export type LandmarkContext = Pick<Landmark, "name" | "facts" | "keyFacts"> &
-  Partial<Pick<Landmark, "summary" | "city" | "region" | "category" | "tags">>;
+  Partial<Pick<Landmark, "nameEn" | "summary" | "city" | "region" | "category" | "tags" | "latitude" | "longitude" | "source">>;
 
 // A landmark the assistant's answer mentions — just enough to render a
 // link card under the reply.
 export type ChatSource = Pick<Landmark, "id" | "name" | "city" | "category" | "image">;
 
+// A web page the assistant was given to answer from, linked under the reply.
+export interface WebLink {
+  title: string;
+  url: string;
+}
+
 // One line of the /api/chat response, which streams as newline-delimited
-// JSON: the reply's text in pieces, then the landmarks it mentioned. A
-// "reset" means the text sent so far was abandoned and the reply restarts.
+// JSON: the reply's text in pieces, then the landmarks it mentioned and the
+// web pages it drew on. A "reset" means the text sent so far was abandoned
+// and the reply restarts.
 export type ChatStreamEvent =
   | { type: "delta"; text: string }
   | { type: "reset" }
-  | { type: "done"; sources: ChatSource[] }
+  | { type: "done"; sources: ChatSource[]; web: WebLink[] }
   | { type: "error"; message: string };
 
 export interface Interaction {
@@ -72,5 +99,24 @@ export interface Interaction {
   landmarkName: string;
   ageGroup: AgeGroup;
   userId: string;
+  createdAt: number;
+}
+
+// An event (festival, season, exhibition...) added from the admin page and
+// shown near the landmarks it's at or close to.
+export interface TourismEvent {
+  id: string;
+  title: string;
+  description: string;
+  // Inclusive dates, "YYYY-MM-DD".
+  startDate: string;
+  endDate: string;
+  city: string;
+  // The landmark it takes place at, if any — its page then lists it first.
+  landmarkId?: string | null;
+  latitude?: number | null;
+  longitude?: number | null;
+  // Tickets or details elsewhere.
+  url?: string | null;
   createdAt: number;
 }

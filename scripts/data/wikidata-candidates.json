@@ -1,0 +1,7593 @@
+[
+  {
+    "wikidata": "Q428858",
+    "arTitle": "المسجد الحرام",
+    "enTitle": "Masjid al-Haram",
+    "latitude": 21.4225,
+    "longitude": 39.826111111,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction",
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q486080",
+    "arTitle": "المسجد النبوي",
+    "enTitle": "Prophet's Mosque",
+    "latitude": 24.468333333,
+    "longitude": 39.610833333,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction",
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q656743",
+    "arTitle": "مركز المملكة",
+    "enTitle": "Kingdom Centre",
+    "latitude": 24.711389,
+    "longitude": 46.674444,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction"
+    ]
+  },
+  {
+    "wikidata": "Q2303314",
+    "arTitle": "برج الفيصلية",
+    "enTitle": "Al Faisaliah Tower",
+    "latitude": 24.690277777,
+    "longitude": 46.685277777,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction"
+    ]
+  },
+  {
+    "wikidata": "Q4703222",
+    "arTitle": "حديقة الشلال الترفيهية",
+    "enTitle": "Al-Shallal Theme Park",
+    "latitude": 21.5676572,
+    "longitude": 39.1114354,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "tourist attraction",
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q6742976",
+    "arTitle": "برج الشنانة",
+    "enTitle": null,
+    "latitude": 25.834098,
+    "longitude": 43.43987,
+    "region": "منطقة القصيم",
+    "admin": "منطقة القصيم",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction",
+      "tower"
+    ]
+  },
+  {
+    "wikidata": "Q54872003",
+    "arTitle": "القدية (مشروع)",
+    "enTitle": "Qiddiya City",
+    "latitude": 24.570208,
+    "longitude": 46.28327,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction",
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q107174775",
+    "arTitle": "الحكير لاند",
+    "enTitle": "Al Hokair Land",
+    "latitude": 24.765166666,
+    "longitude": 46.73725,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "tourist attraction",
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q131531215",
+    "arTitle": "ستة أعلام مدينة القدية",
+    "enTitle": "Six Flags Qiddiya City",
+    "latitude": 24.587990838,
+    "longitude": 46.337734904,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction",
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q131686270",
+    "arTitle": "رحلة الصقر",
+    "enTitle": "Falcons Flight",
+    "latitude": 24.5875,
+    "longitude": 46.333333333,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tourist attraction"
+    ]
+  },
+  {
+    "wikidata": "Q27356",
+    "arTitle": "مدائن صالح",
+    "enTitle": "Hegra",
+    "latitude": 26.791667,
+    "longitude": 37.952778,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q27365",
+    "arTitle": "تيماء (مدينة)",
+    "enTitle": "Tayma",
+    "latitude": 27.6260861,
+    "longitude": 38.5475976,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "oasis"
+    ]
+  },
+  {
+    "wikidata": "Q1250920",
+    "arTitle": "دوسرية الجبيل",
+    "enTitle": "Dosariyah",
+    "latitude": 26.877,
+    "longitude": 49.818,
+    "region": "المنطقة الشرقية",
+    "admin": "الجبيل",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q1528269",
+    "arTitle": "ثاج",
+    "enTitle": "Thāj",
+    "latitude": 26.86916667,
+    "longitude": 48.77444444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q2419298",
+    "arTitle": "مقبرة أمنا حواء",
+    "enTitle": "Tomb of Eve",
+    "latitude": 21.4919,
+    "longitude": 39.19,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q2719371",
+    "arTitle": "دومة الجندل",
+    "enTitle": "Dumat al-Jandal",
+    "latitude": 29.81141667,
+    "longitude": 39.86830556,
+    "region": "منطقة الجوف",
+    "admin": "منطقة الجوف",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q2829197",
+    "arTitle": "الأخدود (نجران)",
+    "enTitle": "Al-Okhdood",
+    "latitude": 17.491667,
+    "longitude": 44.132222,
+    "region": "منطقة نجران",
+    "admin": "منطقة نجران",
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q2829327",
+    "arTitle": "قرية الفاو",
+    "enTitle": "Qaryat al-Faw",
+    "latitude": 19.7833,
+    "longitude": 45.15,
+    "region": "منطقة الرياض",
+    "admin": "محافظة السليل",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q3134340",
+    "arTitle": "تاروت (جزيرة)",
+    "enTitle": "Tarout Island",
+    "latitude": 26.566666666,
+    "longitude": 50.066666666,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q3303516",
+    "arTitle": "الربذة",
+    "enTitle": "Al-Rabadha",
+    "latitude": 24.63185556,
+    "longitude": 41.2906,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q4117141",
+    "arTitle": "قلعة مارد",
+    "enTitle": "Marid Castle",
+    "latitude": 29.81133333,
+    "longitude": 39.86733889,
+    "region": "منطقة الجوف",
+    "admin": "منطقة الجوف",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q4915544",
+    "arTitle": "منطقة حمى الثقافية",
+    "enTitle": "Bir Hima Rock Petroglyphs and Inscriptions",
+    "latitude": 18.249239,
+    "longitude": 44.451839,
+    "region": "منطقة نجران",
+    "admin": "منطقة نجران",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q12179955",
+    "arTitle": "أعمدة الرجاجيل",
+    "enTitle": "Columns of Rajajil",
+    "latitude": 29.8125,
+    "longitude": 40.22,
+    "region": "منطقة الجوف",
+    "admin": "منطقة الجوف",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q12188408",
+    "arTitle": "السفن (حائل)",
+    "enTitle": null,
+    "latitude": 27.740995281,
+    "longitude": 41.526089504,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q12231514",
+    "arTitle": "فيد",
+    "enTitle": null,
+    "latitude": 27.120277777,
+    "longitude": 42.5225,
+    "region": "منطقة حائل",
+    "admin": "منطقة حائل",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q12233052",
+    "arTitle": "قصر صاهود",
+    "enTitle": "Sahood Fort",
+    "latitude": 25.4125,
+    "longitude": 49.584166666,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "fortification",
+      "castle",
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q12233066",
+    "arTitle": "قصر محيرس",
+    "enTitle": "Muhaires Castle",
+    "latitude": 25.383333333,
+    "longitude": 49.6,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q12246907",
+    "arTitle": "الجار",
+    "enTitle": null,
+    "latitude": 23.650833,
+    "longitude": 38.519444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q20643274",
+    "arTitle": "الفنون الصخرية في منطقة حائل",
+    "enTitle": "Rock Art of Hail Province",
+    "latitude": 28,
+    "longitude": 40.9,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q22688967",
+    "arTitle": "عين قناص",
+    "enTitle": "Ain Qannas",
+    "latitude": 25.5923,
+    "longitude": 49.6,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q22689262",
+    "arTitle": "قلعة ذات الحاج",
+    "enTitle": null,
+    "latitude": 29.047234143,
+    "longitude": 36.169319015,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q24891001",
+    "arTitle": "ذات الحاج",
+    "enTitle": "Dhat al-Hajj",
+    "latitude": 29.047272,
+    "longitude": 36.169288,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q25463285",
+    "arTitle": "مسجد الخضر (القطيف)",
+    "enTitle": null,
+    "latitude": 26.5634575,
+    "longitude": 50.0792211,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q29513737",
+    "arTitle": "البلدة القديمة (العلا)",
+    "enTitle": "Old Town, Al-Ula",
+    "latitude": 26.62556,
+    "longitude": 37.914773,
+    "region": "منطقة المدينة المنورة",
+    "admin": "العُـلا",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q64729469",
+    "arTitle": "قصر السبيعي",
+    "enTitle": null,
+    "latitude": 25.248333,
+    "longitude": 45.252778,
+    "region": "منطقة الرياض",
+    "admin": "محافظة شقراء",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q99677957",
+    "arTitle": "مسجد الحسيني",
+    "enTitle": null,
+    "latitude": 25.257906285,
+    "longitude": 45.253042767,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q99983739",
+    "arTitle": "مسجد مشرفة",
+    "enTitle": null,
+    "latitude": 25.6127622,
+    "longitude": 45.5640827,
+    "region": "منطقة الرياض",
+    "admin": "محافظة المجمعة",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q100156205",
+    "arTitle": "قصر بهجة",
+    "enTitle": null,
+    "latitude": 20.466704502,
+    "longitude": 44.790593937,
+    "region": "منطقة الرياض",
+    "admin": "محافظة وادي الدواسر",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q100328322",
+    "arTitle": "مرقب الحسين",
+    "enTitle": "Murqib Al-Hussain",
+    "latitude": 25.26427,
+    "longitude": 45.25301,
+    "region": "منطقة الرياض",
+    "admin": "محافظة شقراء",
+    "hasImage": true,
+    "kinds": [
+      "archaeological site",
+      "tower"
+    ]
+  },
+  {
+    "wikidata": "Q107396024",
+    "arTitle": "جبل عكمة",
+    "enTitle": "Jabal Ikmah",
+    "latitude": 26.695,
+    "longitude": 37.8839,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q108586048",
+    "arTitle": "صخرة النصلة",
+    "enTitle": "Al Naslaa",
+    "latitude": 27.22945,
+    "longitude": 38.57158,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q110243551",
+    "arTitle": "عريش الملك عبد العزيز",
+    "enTitle": null,
+    "latitude": 24.20121939,
+    "longitude": 47.28602089,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الخرج",
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q116272374",
+    "arTitle": "موقع دحضة الأثري",
+    "enTitle": null,
+    "latitude": 17.5164068,
+    "longitude": 44.1554076,
+    "region": "منطقة نجران",
+    "admin": "منطقة نجران",
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q120938015",
+    "arTitle": "قرية أم الأجراس",
+    "enTitle": null,
+    "latitude": 31.410584278,
+    "longitude": 37.475330439,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q141374219",
+    "arTitle": "الردامي",
+    "enTitle": null,
+    "latitude": 25.203212342,
+    "longitude": 43.744838832,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "archaeological site"
+    ]
+  },
+  {
+    "wikidata": "Q751987",
+    "arTitle": "قصر المصمك",
+    "enTitle": "Al Masmak Palace",
+    "latitude": 24.6311,
+    "longitude": 46.7133,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "museum",
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q1343912",
+    "arTitle": "المتحف الوطني السعودي",
+    "enTitle": "National Museum of Saudi Arabia",
+    "latitude": 24.64722222,
+    "longitude": 46.71083333,
+    "region": null,
+    "admin": "مركز الملك عبد العزيز التاريخي",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q2032344",
+    "arTitle": "متحف صقر الجزيرة للطيران",
+    "enTitle": "Saqr Al Jazeera Aviation Museum",
+    "latitude": 24.7538,
+    "longitude": 46.7392,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q5701241",
+    "arTitle": "متحف سكة الحجاز",
+    "enTitle": "Hejaz Railway Museum",
+    "latitude": 24.4617,
+    "longitude": 39.6002,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q5939246",
+    "arTitle": "متحف التراث الإنساني",
+    "enTitle": "Humane Heritage Museum",
+    "latitude": 21.4045249,
+    "longitude": 39.8789879,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q6172700",
+    "arTitle": "قصر خزام (جدة)",
+    "enTitle": "Khuzam Palace",
+    "latitude": 21.4737,
+    "longitude": 39.2067,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q6411199",
+    "arTitle": "مركز الملك عبد العزيز التاريخي",
+    "enTitle": "King Abdulaziz Historical Center",
+    "latitude": 24.64722222,
+    "longitude": 46.71083333,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q6967597",
+    "arTitle": "بيت نصيف",
+    "enTitle": "Nasseef House",
+    "latitude": 21.4839,
+    "longitude": 39.1878,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q12183415",
+    "arTitle": "محطة المدينة المنورة",
+    "enTitle": null,
+    "latitude": 24.46166944,
+    "longitude": 39.60019167,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q12238600",
+    "arTitle": "متحف الدمام",
+    "enTitle": null,
+    "latitude": 26.48421,
+    "longitude": 50.117848,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q12238637",
+    "arTitle": "متحف تيماء",
+    "enTitle": null,
+    "latitude": 27.6281497,
+    "longitude": 38.5418033,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q12238639",
+    "arTitle": "متحف جازان",
+    "enTitle": null,
+    "latitude": 17.163336,
+    "longitude": 42.64741,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400141",
+    "arTitle": "متحف أبو رائد",
+    "enTitle": null,
+    "latitude": 26.6008161,
+    "longitude": 37.9190991,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400293",
+    "arTitle": "متحف أصالة الماضي",
+    "enTitle": null,
+    "latitude": 21.2618063,
+    "longitude": 40.441433,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400315",
+    "arTitle": "متحف أم الدوم",
+    "enTitle": null,
+    "latitude": 22.6332078,
+    "longitude": 41.3716476,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400335",
+    "arTitle": "متحف أم القرى",
+    "enTitle": null,
+    "latitude": 21.3693175,
+    "longitude": 39.8838587,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400644",
+    "arTitle": "متحف الحرمين الشريفين",
+    "enTitle": "The Two Holy Mosques Architecture Exhibition",
+    "latitude": 21.434587,
+    "longitude": 39.754652,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400731",
+    "arTitle": "متحف الحمنة التراثي",
+    "enTitle": null,
+    "latitude": 23.0115166,
+    "longitude": 39.885347,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20400875",
+    "arTitle": "متحف الدينار والدرهم",
+    "enTitle": null,
+    "latitude": 24.4183366,
+    "longitude": 39.6206477,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401000",
+    "arTitle": "متحف الشريف",
+    "enTitle": null,
+    "latitude": 21.2432521,
+    "longitude": 40.4472143,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401222",
+    "arTitle": "متحف العقيلات",
+    "enTitle": null,
+    "latitude": 26.298936,
+    "longitude": 43.994451,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401243",
+    "arTitle": "متحف العلا",
+    "enTitle": null,
+    "latitude": 26.60868,
+    "longitude": 37.92313,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401430",
+    "arTitle": "متحف المدينة الإعلامي للتراث",
+    "enTitle": null,
+    "latitude": 24.4754272,
+    "longitude": 39.6060117,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401486",
+    "arTitle": "متحف النماص",
+    "enTitle": null,
+    "latitude": 19.120314,
+    "longitude": 42.131045,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401570",
+    "arTitle": "متحف الوشحاء",
+    "enTitle": null,
+    "latitude": 21.2495617,
+    "longitude": 40.4425836,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401626",
+    "arTitle": "متحف بريدة",
+    "enTitle": null,
+    "latitude": 26.350295,
+    "longitude": 43.957632,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401763",
+    "arTitle": "متحف تبوك",
+    "enTitle": null,
+    "latitude": 28.3877,
+    "longitude": 36.5619,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401962",
+    "arTitle": "متحف خيبر",
+    "enTitle": null,
+    "latitude": 25.6828949,
+    "longitude": 39.2857738,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20401980",
+    "arTitle": "متحف دار ألمع للثقافة والتراث",
+    "enTitle": null,
+    "latitude": 18.21205,
+    "longitude": 42.274157,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402083",
+    "arTitle": "متحف رضوى للتراث",
+    "enTitle": null,
+    "latitude": 24.0952475,
+    "longitude": 38.0694637,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402142",
+    "arTitle": "متحف سعود بن سعد بن هريش",
+    "enTitle": null,
+    "latitude": 21.2771488,
+    "longitude": 40.4437392,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402163",
+    "arTitle": "متحف سلامة الجهني",
+    "enTitle": null,
+    "latitude": 24.4406476,
+    "longitude": 39.5347887,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402279",
+    "arTitle": "متحف طيبة للتراث",
+    "enTitle": null,
+    "latitude": 24.4754241,
+    "longitude": 39.6421561,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402331",
+    "arTitle": "متحف عبد الرزاق العرب",
+    "enTitle": null,
+    "latitude": 25.360049,
+    "longitude": 49.608029,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402391",
+    "arTitle": "متحف عكاظ",
+    "enTitle": null,
+    "latitude": 21.2711729,
+    "longitude": 40.4097919,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402579",
+    "arTitle": "متحف قصر الدبيخي",
+    "enTitle": null,
+    "latitude": 26.3341,
+    "longitude": 43.939115,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402660",
+    "arTitle": "متحف محمد الصمعاني",
+    "enTitle": null,
+    "latitude": 26.323799,
+    "longitude": 43.972302,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402786",
+    "arTitle": "متحف مكة المكرمة للآثار والتراث",
+    "enTitle": "Al-Zaher Palace Museum",
+    "latitude": 21.446143,
+    "longitude": 39.807972,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20402890",
+    "arTitle": "متحف نجران",
+    "enTitle": null,
+    "latitude": 17.478601,
+    "longitude": 44.176039,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q20408766",
+    "arTitle": "دار النفائس والمخطوطات ببريدة",
+    "enTitle": null,
+    "latitude": 26.323995,
+    "longitude": 43.971843,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q22689176",
+    "arTitle": "قرية المفتاحة",
+    "enTitle": null,
+    "latitude": 18.21317,
+    "longitude": 42.4961,
+    "region": "منطقة عسير",
+    "admin": "أبها",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q50992891",
+    "arTitle": "متحف جدعية",
+    "enTitle": "Jad'iyah Museum",
+    "latitude": 25.7915,
+    "longitude": 43.5088,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q63859486",
+    "arTitle": "متحف برج الساعة",
+    "enTitle": "Clock Tower Museum",
+    "latitude": 21.419091,
+    "longitude": 39.825376,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q65073412",
+    "arTitle": "متحف السلام",
+    "enTitle": "Al-Salam Museum",
+    "latitude": 24.4772,
+    "longitude": 39.6879,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q65121306",
+    "arTitle": "متحف المدينة المنورة",
+    "enTitle": "Al-Madinah Museum",
+    "latitude": 24.461981,
+    "longitude": 39.600894,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q99677807",
+    "arTitle": "بيت البيعة",
+    "enTitle": null,
+    "latitude": 25.376691,
+    "longitude": 49.584952,
+    "region": "المنطقة الشرقية",
+    "admin": "الهفوف",
+    "hasImage": false,
+    "kinds": [
+      "museum",
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q104902961",
+    "arTitle": "متحف الضويحي",
+    "enTitle": null,
+    "latitude": 26.3484046,
+    "longitude": 44.7970418,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الزلفي",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q106306878",
+    "arTitle": "المتحف السعودي للفن المعاصر",
+    "enTitle": null,
+    "latitude": 24.7363772,
+    "longitude": 46.576122,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدرعية",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q107174945",
+    "arTitle": "معرض نايلا للفنون",
+    "enTitle": "Naila Art Gallery",
+    "latitude": 24.702027777,
+    "longitude": 46.666305555,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q107213383",
+    "arTitle": "المعرض والمتحف الدولي للسيرة النبوية والحضارة الإسلامية",
+    "enTitle": null,
+    "latitude": 24.465839287,
+    "longitude": 39.609406156,
+    "region": "منطقة المدينة المنورة",
+    "admin": "محافظة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q119823742",
+    "arTitle": "متحف بلغازي",
+    "enTitle": null,
+    "latitude": 17.267694358,
+    "longitude": 43.007928064,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q119824036",
+    "arTitle": "متحف الزيلعي",
+    "enTitle": null,
+    "latitude": 16.702923615,
+    "longitude": 42.121464745,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q119825378",
+    "arTitle": "متحف العالية",
+    "enTitle": null,
+    "latitude": 16.67753723,
+    "longitude": 42.962729747,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q119828120",
+    "arTitle": "متحف الأستاذ إبراهيم مفتاح",
+    "enTitle": null,
+    "latitude": 16.70326013,
+    "longitude": 42.122669878,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q123280699",
+    "arTitle": "متحف العملات",
+    "enTitle": "SAMA Money Museum",
+    "latitude": 24.643769,
+    "longitude": 46.714149,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q131717264",
+    "arTitle": "متحف الفيصل للفن العربي الإسلامي",
+    "enTitle": "Al-Faisal Museum for Arab-Islamic Art",
+    "latitude": 24.6912104,
+    "longitude": 46.6847684,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "museum"
+    ]
+  },
+  {
+    "wikidata": "Q3078407",
+    "arTitle": "قلعة أجياد",
+    "enTitle": "Ajyad Fortress",
+    "latitude": 21.418888888,
+    "longitude": 39.826388888,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q4120203",
+    "arTitle": "قشلة جدة",
+    "enTitle": "Qishla of Jeddah",
+    "latitude": 21.490833,
+    "longitude": 39.188611,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q6832899",
+    "arTitle": "قلعة زعبل",
+    "enTitle": "Zabal Castle",
+    "latitude": 29.9029354,
+    "longitude": 40.1848983,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q7266432",
+    "arTitle": "حصن القموص",
+    "enTitle": "Qamus",
+    "latitude": 25.7305887,
+    "longitude": 39.2680949,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q12232963",
+    "arTitle": "قصر إبراهيم",
+    "enTitle": "Qasr Ibrahim",
+    "latitude": 25.3789,
+    "longitude": 49.5868,
+    "region": "المنطقة الشرقية",
+    "admin": "الهفوف",
+    "hasImage": true,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q12233386",
+    "arTitle": "قلعة الدوسرية",
+    "enTitle": null,
+    "latitude": 16.888496,
+    "longitude": 42.545586,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q12233402",
+    "arTitle": "قلعة القطيف",
+    "enTitle": "Qal'at al-Qatif",
+    "latitude": 26.5593697,
+    "longitude": 50.0051276,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة القطيف",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q12233409",
+    "arTitle": "قلعة المرقب (السعودية)",
+    "enTitle": null,
+    "latitude": 25.89999962,
+    "longitude": 45.33555603,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q12233413",
+    "arTitle": "قلعة المعظم",
+    "enTitle": null,
+    "latitude": 27.7404,
+    "longitude": 37.5092,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q12233437",
+    "arTitle": "قلعة شنقل",
+    "enTitle": "Shanqal Fort",
+    "latitude": 21.2,
+    "longitude": 41.65694444,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q16119944",
+    "arTitle": "قلعة تاروت",
+    "enTitle": "Tarout Castle",
+    "latitude": 26.569163,
+    "longitude": 50.068227,
+    "region": "المنطقة الشرقية",
+    "admin": "تاروت",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q16120024",
+    "arTitle": "قلعة لقمان",
+    "enTitle": null,
+    "latitude": 16.70583,
+    "longitude": 41.98333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20393446",
+    "arTitle": "بيت البسام",
+    "enTitle": null,
+    "latitude": 26.0893,
+    "longitude": 43.9672,
+    "region": "منطقة القصيم",
+    "admin": "عنيزة",
+    "hasImage": false,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q20399790",
+    "arTitle": "قلعة أبو عريش",
+    "enTitle": null,
+    "latitude": 16.966502,
+    "longitude": 42.829621,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20399810",
+    "arTitle": "قلعة الأزلم",
+    "enTitle": null,
+    "latitude": 27.03975,
+    "longitude": 36.019446,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20400572",
+    "arTitle": "قلعة الملك عبد العزيز (ضباء)",
+    "enTitle": null,
+    "latitude": 27.348421,
+    "longitude": 35.69487,
+    "region": "منطقة تبوك",
+    "admin": "محافظة ضباء",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20400630",
+    "arTitle": "قلعة المويلح",
+    "enTitle": null,
+    "latitude": 27.681678,
+    "longitude": 35.473748,
+    "region": null,
+    "admin": "المويلح",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20401544",
+    "arTitle": "قلعة موسى بن نصير",
+    "enTitle": null,
+    "latitude": 26.62571,
+    "longitude": 37.91521,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q20406978",
+    "arTitle": "القلعة العثمانية (فرسان)",
+    "enTitle": null,
+    "latitude": 16.714013888,
+    "longitude": 42.122388888,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q22689225",
+    "arTitle": "قصر مارد",
+    "enTitle": null,
+    "latitude": 29.812376355,
+    "longitude": 39.867234621,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q22689265",
+    "arTitle": "قلعة رعوم",
+    "enTitle": null,
+    "latitude": 17.469023,
+    "longitude": 44.087384,
+    "region": "منطقة نجران",
+    "admin": "منطقة نجران",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q22689268",
+    "arTitle": "قلعة شعار",
+    "enTitle": null,
+    "latitude": 18.43699153,
+    "longitude": 42.46982465,
+    "region": "منطقة عسير",
+    "admin": "أبها",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q25454119",
+    "arTitle": "قلعة تبوك",
+    "enTitle": "Tabuk Castle",
+    "latitude": 28.39722222,
+    "longitude": 36.57888889,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q28936409",
+    "arTitle": "قلعة الحجر",
+    "enTitle": null,
+    "latitude": 26.80432,
+    "longitude": 37.9503,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q48727199",
+    "arTitle": "قلعة عسفان",
+    "enTitle": "Asfan Castle",
+    "latitude": 21.9163,
+    "longitude": 39.3399,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q55603462",
+    "arTitle": "قلعة الفقير",
+    "enTitle": "Al-Faqir Fort",
+    "latitude": 26.804444444,
+    "longitude": 37.950277777,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q64729472",
+    "arTitle": "عقدة الجريسي",
+    "enTitle": null,
+    "latitude": 25.162022956,
+    "longitude": 45.807601114,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q64729565",
+    "arTitle": "قلعة السوق",
+    "enTitle": null,
+    "latitude": 26.227274,
+    "longitude": 36.458702,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "fortification"
+    ]
+  },
+  {
+    "wikidata": "Q109256790",
+    "arTitle": "قلعة الوجه",
+    "enTitle": null,
+    "latitude": 26.227277637,
+    "longitude": 36.458625697,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q117824433",
+    "arTitle": "مقصورة القنون",
+    "enTitle": null,
+    "latitude": 27.518084012,
+    "longitude": 41.602982552,
+    "region": "منطقة حائل",
+    "admin": "منطقة حائل",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119519941",
+    "arTitle": "قلعة العرفاء",
+    "enTitle": null,
+    "latitude": 21.51255366,
+    "longitude": 40.594328425,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119586651",
+    "arTitle": "قلعة خليص",
+    "enTitle": null,
+    "latitude": 22.156918204,
+    "longitude": 39.353740604,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119742093",
+    "arTitle": "قلعة الشيخ سعد بن غنيم",
+    "enTitle": null,
+    "latitude": 25.355571033,
+    "longitude": 37.497760928,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119787591",
+    "arTitle": "قلعة الشهوان",
+    "enTitle": null,
+    "latitude": 27.634727631,
+    "longitude": 38.552713882,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119794979",
+    "arTitle": "قلعة قيار",
+    "enTitle": null,
+    "latitude": 17.3066207,
+    "longitude": 43.169691726,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q119796956",
+    "arTitle": "قلعة القائد بخروش",
+    "enTitle": null,
+    "latitude": 20.295522541,
+    "longitude": 41.359214973,
+    "region": "منطقة الباحة",
+    "admin": "منطقة الباحة",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q120299150",
+    "arTitle": "حصن بديوي الوقداني",
+    "enTitle": null,
+    "latitude": 21.247003148,
+    "longitude": 40.469310983,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "wikidata": "Q12233039",
+    "arTitle": "قصر محمد بن عبد الوهاب الفيحاني",
+    "enTitle": "Muhammad bin Abdul Wahhab Al Faihani Palace",
+    "latitude": 26.543611,
+    "longitude": 50.076944,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة القطيف",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q16250443",
+    "arTitle": "قصر المربع",
+    "enTitle": "Murabba Palace",
+    "latitude": 24.6465,
+    "longitude": 46.7093,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q17621052",
+    "arTitle": "قصر اليمامة",
+    "enTitle": "Al Yamamah Palace",
+    "latitude": 24.6647,
+    "longitude": 46.64,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q20396425",
+    "arTitle": "قصر الحكم",
+    "enTitle": "Qasr Al-Hukm",
+    "latitude": 24.63,
+    "longitude": 46.710833333,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q22689200",
+    "arTitle": "قصر السقاف",
+    "enTitle": null,
+    "latitude": 21.4397,
+    "longitude": 39.8378,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q22689218",
+    "arTitle": "قصر سلوى",
+    "enTitle": null,
+    "latitude": 24.7342,
+    "longitude": 46.57575,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q31076335",
+    "arTitle": "قصر الصفا بمكة المكرمة",
+    "enTitle": null,
+    "latitude": 21.421972222,
+    "longitude": 39.828194444,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q40379566",
+    "arTitle": "قصر ابن ثعلي",
+    "enTitle": null,
+    "latitude": 22.501721,
+    "longitude": 40.438247,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q64729438",
+    "arTitle": "قصر الدهلوي",
+    "enTitle": null,
+    "latitude": 21.272488768,
+    "longitude": 40.399434038,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q64729439",
+    "arTitle": "بيت الكعكي",
+    "enTitle": null,
+    "latitude": 21.269753427,
+    "longitude": 40.405498775,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q110105538",
+    "arTitle": "قصر الدرعية",
+    "enTitle": null,
+    "latitude": 24.6632,
+    "longitude": 46.6278,
+    "region": "منطقة الرياض",
+    "admin": "الدرعية",
+    "hasImage": false,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q119500559",
+    "arTitle": "قصر مشرفة الأثري",
+    "enTitle": null,
+    "latitude": 21.573936378,
+    "longitude": 40.68206578,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q121603519",
+    "arTitle": "قصر الصبان",
+    "enTitle": null,
+    "latitude": 21.272779909,
+    "longitude": 40.397694853,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q126621368",
+    "arTitle": "قصرالشمسية",
+    "enTitle": "Qaṣr al-Shamsīyya",
+    "latitude": 24.645,
+    "longitude": 46.712222222,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "palace"
+    ]
+  },
+  {
+    "wikidata": "Q60575179",
+    "arTitle": "جبل عيار",
+    "enTitle": null,
+    "latitude": 27.137778,
+    "longitude": 41.3983511,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q100456692",
+    "arTitle": "جبل أشيقر",
+    "enTitle": null,
+    "latitude": 25.352363888,
+    "longitude": 45.183838888,
+    "region": "منطقة الرياض",
+    "admin": "محافظة شقراء",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q107632135",
+    "arTitle": "جبل نديفة",
+    "enTitle": null,
+    "latitude": 24.152757,
+    "longitude": 39.271281,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q108030045",
+    "arTitle": "جبل أبو راسين",
+    "enTitle": null,
+    "latitude": 24.914277777,
+    "longitude": 43.038083333,
+    "region": "منطقة القصيم",
+    "admin": "منطقة القصيم",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q112126327",
+    "arTitle": "جبل المدافع",
+    "enTitle": null,
+    "latitude": 21.4333918,
+    "longitude": 39.8248008,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q117462409",
+    "arTitle": "جبل حبران (حائل)",
+    "enTitle": null,
+    "latitude": 26.5,
+    "longitude": 40.2,
+    "region": "منطقة حائل",
+    "admin": "منطقة حائل",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q117789310",
+    "arTitle": "جبل القاعد",
+    "enTitle": null,
+    "latitude": 27.859767191,
+    "longitude": 41.730930622,
+    "region": "منطقة حائل",
+    "admin": "منطقة حائل",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q117802116",
+    "arTitle": "جبل الطوال (حائل)",
+    "enTitle": null,
+    "latitude": 27.949876561,
+    "longitude": 41.643589615,
+    "region": "منطقة حائل",
+    "admin": "منطقة حائل",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q125421896",
+    "arTitle": "جبل فرواع",
+    "enTitle": "Jabal Firwā'",
+    "latitude": 17.928333333,
+    "longitude": 43.265555555,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141375764",
+    "arTitle": "جبل أبو دخن",
+    "enTitle": null,
+    "latitude": 24.365240408,
+    "longitude": 44.06582553,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141390732",
+    "arTitle": "جبل ذريح",
+    "enTitle": null,
+    "latitude": 24.416347394,
+    "longitude": 41.477877371,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141414429",
+    "arTitle": "جبل جمران",
+    "enTitle": null,
+    "latitude": 24.884733247,
+    "longitude": 44.235238215,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141434368",
+    "arTitle": "جبل الأنصر",
+    "enTitle": null,
+    "latitude": 24.421130858,
+    "longitude": 43.600758313,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141446849",
+    "arTitle": "جبل نطاق",
+    "enTitle": null,
+    "latitude": 23.842514623,
+    "longitude": 44.174554566,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141447517",
+    "arTitle": "جبل الذنائب",
+    "enTitle": null,
+    "latitude": 23.557125711,
+    "longitude": 42.246246104,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141454540",
+    "arTitle": "جبل الخال",
+    "enTitle": null,
+    "latitude": 23.227238583,
+    "longitude": 41.981660196,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141455330",
+    "arTitle": "جبل الأميلاح",
+    "enTitle": null,
+    "latitude": 22.24027232,
+    "longitude": 43.764639775,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141806501",
+    "arTitle": "جبل المضيح",
+    "enTitle": null,
+    "latitude": 24.4149415,
+    "longitude": 42.1805554,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141806519",
+    "arTitle": "جبل حبر",
+    "enTitle": null,
+    "latitude": 23.694399,
+    "longitude": 42.074901,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141806646",
+    "arTitle": "جبل غال",
+    "enTitle": null,
+    "latitude": 24.8307845,
+    "longitude": 43.3067791,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141837266",
+    "arTitle": "جبل الخوار",
+    "enTitle": null,
+    "latitude": 24.0836744,
+    "longitude": 43.7670267,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141837997",
+    "arTitle": "جبل النشاش",
+    "enTitle": null,
+    "latitude": 24.7541695,
+    "longitude": 44.1582983,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q141838292",
+    "arTitle": "جبل مشعاب",
+    "enTitle": null,
+    "latitude": 22.027851,
+    "longitude": 43.402602,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142069712",
+    "arTitle": "هضاب المخامر",
+    "enTitle": null,
+    "latitude": 25.185777777,
+    "longitude": 43.412333333,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142069721",
+    "arTitle": "جبل الينوفي",
+    "enTitle": null,
+    "latitude": 23.4469194,
+    "longitude": 43.0737833,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142086542",
+    "arTitle": "جبل الجثوم",
+    "enTitle": null,
+    "latitude": 24.21505,
+    "longitude": 42.21123,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142086557",
+    "arTitle": "جبل الصاقب",
+    "enTitle": null,
+    "latitude": 22.2335477,
+    "longitude": 43.5687716,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142086563",
+    "arTitle": "جبل أجلة",
+    "enTitle": null,
+    "latitude": 23.45039,
+    "longitude": 42.34167,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142086566",
+    "arTitle": "جبل الأطولة",
+    "enTitle": null,
+    "latitude": 23.8293065,
+    "longitude": 42.9798768,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142089215",
+    "arTitle": "جبال الأسودة",
+    "enTitle": null,
+    "latitude": 24.03139,
+    "longitude": 43.52508,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142101737",
+    "arTitle": "جبل المردمة",
+    "enTitle": null,
+    "latitude": 23.70077,
+    "longitude": 43.1400326,
+    "region": "منطقة الرياض",
+    "admin": "محافظة عفيف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q142101765",
+    "arTitle": "جبل منية",
+    "enTitle": null,
+    "latitude": 24.9881546,
+    "longitude": 43.3905338,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q216894",
+    "arTitle": "جبل عرفة",
+    "enTitle": "Mount Arafat",
+    "latitude": 21.354831,
+    "longitude": 39.983886,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q629667",
+    "arTitle": "حرة خيبر",
+    "enTitle": "Harrat Khaybar",
+    "latitude": 25,
+    "longitude": 39.916666666,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q1033157",
+    "arTitle": "جبل النور",
+    "enTitle": "Jabal al-Nour",
+    "latitude": 21.458055555,
+    "longitude": 39.861388888,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q4115817",
+    "arTitle": "جبل اللوز",
+    "enTitle": "Jabal al-Lawz",
+    "latitude": 28.654166666,
+    "longitude": 35.305833333,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q4116104",
+    "arTitle": "جبل ثور",
+    "enTitle": "Jabal Thawr",
+    "latitude": 21.383333333,
+    "longitude": 39.85,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6109812",
+    "arTitle": "أثرب",
+    "enTitle": "Jabal Atherb",
+    "latitude": 18.9756,
+    "longitude": 42.0017,
+    "region": "منطقة عسير",
+    "admin": "محافظة المجاردة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6757027",
+    "arTitle": "جبل الشعبة",
+    "enTitle": "Al-Shu'ba Mountain",
+    "latitude": 25.409992,
+    "longitude": 49.688549,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q7447382",
+    "arTitle": "جبل سلع",
+    "enTitle": "Sela (Saudi Arabia)",
+    "latitude": 24.475,
+    "longitude": 39.59944444,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204710",
+    "arTitle": "جبل الأربع",
+    "enTitle": "Al-arba' Mountain",
+    "latitude": 25.288611111,
+    "longitude": 49.715555555,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204761",
+    "arTitle": "جبل القارة (السعودية)",
+    "enTitle": "Al-Qarah Mountain (Saudi Arabia)",
+    "latitude": 25.409992,
+    "longitude": 49.688549,
+    "region": "المنطقة الشرقية",
+    "admin": "الهفوف",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204823",
+    "arTitle": "جبل حلوان",
+    "enTitle": null,
+    "latitude": 27.25,
+    "longitude": 39.16667,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12245761",
+    "arTitle": "منعاء",
+    "enTitle": null,
+    "latitude": 18.97775,
+    "longitude": 42.187527777,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20381362",
+    "arTitle": "جبل مومة",
+    "enTitle": "Jabal Maomah",
+    "latitude": 19.005277777,
+    "longitude": 42.09725,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413031",
+    "arTitle": "جبل الأصيفرين",
+    "enTitle": null,
+    "latitude": 24.46408,
+    "longitude": 39.59273,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413166",
+    "arTitle": "جبل الثليم",
+    "enTitle": null,
+    "latitude": 25.609304,
+    "longitude": 49.531821,
+    "region": "منطقة المدينة المنورة",
+    "admin": "العيون",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20414678",
+    "arTitle": "جحفان (جبل)",
+    "enTitle": null,
+    "latitude": 16.6861,
+    "longitude": 43.1776,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20415273",
+    "arTitle": "جبل ساق الجواء",
+    "enTitle": null,
+    "latitude": 26.270277777,
+    "longitude": 43.310277777,
+    "region": "منطقة القصيم",
+    "admin": "منطقة القصيم",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q22687064",
+    "arTitle": "جبل الشعراء",
+    "enTitle": null,
+    "latitude": 21.387825,
+    "longitude": 39.946875,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q22687067",
+    "arTitle": "جبل العرفاء",
+    "enTitle": null,
+    "latitude": 25.5257068,
+    "longitude": 43.0088682,
+    "region": "منطقة مكة المكرمة",
+    "admin": "محافظة الطائف",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24266868",
+    "arTitle": "جبل المجاز",
+    "enTitle": "Jabal Al-Majaz",
+    "latitude": 18.00638889,
+    "longitude": 43.22277778,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24910775",
+    "arTitle": "جبل النخيلة",
+    "enTitle": "Jabal an Nukhaylah",
+    "latitude": 28.65416667,
+    "longitude": 35.30583333,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q28936379",
+    "arTitle": "جبل الحوار",
+    "enTitle": null,
+    "latitude": 26.810863,
+    "longitude": 37.882815,
+    "region": "منطقة المدينة المنورة",
+    "admin": "العُـلا",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30340344",
+    "arTitle": "جبال كبشات",
+    "enTitle": null,
+    "latitude": 24.65,
+    "longitude": 43.2227,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30341210",
+    "arTitle": "ثهران (جبل)",
+    "enTitle": null,
+    "latitude": 17.4415,
+    "longitude": 43.2133,
+    "region": "منطقة جازان",
+    "admin": "محافظة الدائر",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30343191",
+    "arTitle": "جبال واردات",
+    "enTitle": null,
+    "latitude": 25.145277777,
+    "longitude": 43.881944444,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30347212",
+    "arTitle": "رجم الهيازع",
+    "enTitle": null,
+    "latitude": 28.5175,
+    "longitude": 43.9914,
+    "region": "منطقة الحدود الشمالية",
+    "admin": "منطقة الحدود الشمالية",
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q56155567",
+    "arTitle": "جبل سميعة",
+    "enTitle": null,
+    "latitude": 19.206944444,
+    "longitude": 41.993333333,
+    "region": "منطقة عسير",
+    "admin": "محافظة المجاردة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q66921533",
+    "arTitle": "جبل ريمان",
+    "enTitle": null,
+    "latitude": 19.164366666,
+    "longitude": 41.974561111,
+    "region": "منطقة عسير",
+    "admin": "محافظة المجاردة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q68924506",
+    "arTitle": "ريمان (جبل)",
+    "enTitle": null,
+    "latitude": 19.164366666,
+    "longitude": 41.974561111,
+    "region": "منطقة عسير",
+    "admin": "محافظة المجاردة",
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q774190",
+    "arTitle": "حرة البرك",
+    "enTitle": "Harrat al Birk",
+    "latitude": 18.366666666,
+    "longitude": 41.633333333,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q890128",
+    "arTitle": "حرة لونير",
+    "enTitle": "Harrat Lunayyir",
+    "latitude": 25.17,
+    "longitude": 37.75,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q1126038",
+    "arTitle": "حرة بدر",
+    "enTitle": "Hala-'l Badr",
+    "latitude": 27.25404,
+    "longitude": 37.24024,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q1261892",
+    "arTitle": "السودة",
+    "enTitle": "Jabal as-Sūda",
+    "latitude": 18.267222222,
+    "longitude": 42.368055555,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q1436040",
+    "arTitle": "جبل أحد",
+    "enTitle": "Mount Uhud",
+    "latitude": 24.510277777,
+    "longitude": 39.613888888,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q3634836",
+    "arTitle": "جبال الحجاز",
+    "enTitle": "Hejaz Mountains",
+    "latitude": 23,
+    "longitude": 41,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q3848045",
+    "arTitle": "حرة رهاط",
+    "enTitle": "Harrat Rahat",
+    "latitude": 23.083333333,
+    "longitude": 39.783333333,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q4159640",
+    "arTitle": "جبل أبي قبيس",
+    "enTitle": "Abu Qubays (mountain)",
+    "latitude": 21.42222,
+    "longitude": 39.82972,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q4702798",
+    "arTitle": "جبل المنيفة",
+    "enTitle": "Al-Manifa",
+    "latitude": 28.3405,
+    "longitude": 35.2925,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6109905",
+    "arTitle": "جبل أم الرؤوس",
+    "enTitle": "Jabal Umm al Ru'us",
+    "latitude": 26.3217,
+    "longitude": 50.1308,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6109911",
+    "arTitle": "جبل يار",
+    "enTitle": "Jabal Yar",
+    "latitude": 17.05,
+    "longitude": 42.83,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6109924",
+    "arTitle": "جبل الدخان (السعودية)",
+    "enTitle": "Jabal al-Dukhan",
+    "latitude": 16.747477777,
+    "longitude": 43.214036111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q6757094",
+    "arTitle": "جبل بركوك",
+    "enTitle": null,
+    "latitude": 18.81224722,
+    "longitude": 42.08486111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204694",
+    "arTitle": "جبل أبو حصيص",
+    "enTitle": null,
+    "latitude": 25.409991666,
+    "longitude": 49.687763888,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204704",
+    "arTitle": "جبل أنعم",
+    "enTitle": null,
+    "latitude": 24.451025,
+    "longitude": 39.59003889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204730",
+    "arTitle": "جبل الحرم",
+    "enTitle": null,
+    "latitude": 24.43015,
+    "longitude": 39.53141667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204739",
+    "arTitle": "جبل ذباب",
+    "enTitle": null,
+    "latitude": 24.48023611,
+    "longitude": 39.60319444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204742",
+    "arTitle": "جبل الرماة",
+    "enTitle": "Al Romat Mountain",
+    "latitude": 24.50277778,
+    "longitude": 39.61166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204747",
+    "arTitle": "جبل السيدة (السعودية)",
+    "enTitle": null,
+    "latitude": 21.444891666,
+    "longitude": 39.826133333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204768",
+    "arTitle": "جبل المستندر",
+    "enTitle": null,
+    "latitude": 24.47598333,
+    "longitude": 39.60533333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204815",
+    "arTitle": "جبل جبلة",
+    "enTitle": null,
+    "latitude": 24.80253611,
+    "longitude": 43.88328333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204822",
+    "arTitle": "جبل حضن",
+    "enTitle": null,
+    "latitude": 21.41832222,
+    "longitude": 41.41503056,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204834",
+    "arTitle": "جبل رضوى",
+    "enTitle": "Radwa Mount",
+    "latitude": 24.52405,
+    "longitude": 38.359997222,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204835",
+    "arTitle": "جبل ريدان",
+    "enTitle": null,
+    "latitude": 18.878972222,
+    "longitude": 42.044027777,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204859",
+    "arTitle": "جبل شمالات",
+    "enTitle": null,
+    "latitude": 24.012564,
+    "longitude": 44.991699,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204887",
+    "arTitle": "جبل عير",
+    "enTitle": "Ayr Mountain",
+    "latitude": 24.399444444,
+    "longitude": 39.556944444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204901",
+    "arTitle": "جبل قريظة",
+    "enTitle": null,
+    "latitude": 24.43171944,
+    "longitude": 39.65929722,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204904",
+    "arTitle": "جبال قطن",
+    "enTitle": "Qetn Mountains",
+    "latitude": 26.01775,
+    "longitude": 42.30011944,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204929",
+    "arTitle": "جبل هادا",
+    "enTitle": null,
+    "latitude": 18.7,
+    "longitude": 42,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12204934",
+    "arTitle": "جبل ورقان",
+    "enTitle": "Wareqan Mountain",
+    "latitude": 23.97646389,
+    "longitude": 39.28213056,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12214361",
+    "arTitle": "جبل زعابة",
+    "enTitle": null,
+    "latitude": 23.78888889,
+    "longitude": 44.7825,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12231710",
+    "arTitle": "سلسلة جبال فيفا",
+    "enTitle": "Fayfa Mountains",
+    "latitude": 17.25,
+    "longitude": 43.1,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16117461",
+    "arTitle": "الأشعر",
+    "enTitle": null,
+    "latitude": 24.404527777,
+    "longitude": 38.952466666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122006",
+    "arTitle": "جبل إبراهيم",
+    "enTitle": "Ibrahim Mountain",
+    "latitude": 20.431666666,
+    "longitude": 41.141111111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122014",
+    "arTitle": "جبل اذقان",
+    "enTitle": null,
+    "latitude": 22.65514167,
+    "longitude": 44.12986667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122184",
+    "arTitle": "جبل ثور (المدينة المنورة)",
+    "enTitle": null,
+    "latitude": 24.55649444,
+    "longitude": 39.60345556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122245",
+    "arTitle": "جبل شمر",
+    "enTitle": "Shammar Mountains",
+    "latitude": 27.5,
+    "longitude": 41.6,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122321",
+    "arTitle": "جبل مرير",
+    "enTitle": "Jabal Mareer",
+    "latitude": 19.19083333,
+    "longitude": 42.06805556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16122356",
+    "arTitle": "جبل نيس",
+    "enTitle": null,
+    "latitude": 19.7575,
+    "longitude": 41.70222222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q16127889",
+    "arTitle": "الأجرد",
+    "enTitle": "Al-Ajrad",
+    "latitude": 24.68419722,
+    "longitude": 38.79968889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20381318",
+    "arTitle": "جبل مشرف",
+    "enTitle": "Jabal Moushref",
+    "latitude": 17.91111111,
+    "longitude": 43.30555556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20381355",
+    "arTitle": "جبل مكيمن",
+    "enTitle": null,
+    "latitude": 24.424986,
+    "longitude": 39.550897,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20381411",
+    "arTitle": "جبل وراب",
+    "enTitle": "Jabal Warrab",
+    "latitude": 17.9785,
+    "longitude": 43.2376,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20412218",
+    "arTitle": "جبال مدين",
+    "enTitle": "Midian Mountains",
+    "latitude": 28.3,
+    "longitude": 35.6,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20412710",
+    "arTitle": "جبل أثلب",
+    "enTitle": null,
+    "latitude": 26.791461111,
+    "longitude": 37.961588888,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20412802",
+    "arTitle": "جبل إدقس",
+    "enTitle": null,
+    "latitude": 23.552705555,
+    "longitude": 39.493216666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413103",
+    "arTitle": "جبل البكرتين",
+    "enTitle": null,
+    "latitude": 19.03748611,
+    "longitude": 41.73260833,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413149",
+    "arTitle": "جبل التوباد",
+    "enTitle": null,
+    "latitude": 22.576014,
+    "longitude": 46.523838,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413206",
+    "arTitle": "جبل الجهير",
+    "enTitle": null,
+    "latitude": 27.64388889,
+    "longitude": 36.71833333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413613",
+    "arTitle": "جبل الشاطي",
+    "enTitle": null,
+    "latitude": 28.1975,
+    "longitude": 35.59722222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20413845",
+    "arTitle": "جبل العرضة",
+    "enTitle": null,
+    "latitude": 20.04777778,
+    "longitude": 41.42638889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20414093",
+    "arTitle": "جبل القنور",
+    "enTitle": null,
+    "latitude": 24.220096,
+    "longitude": 39.31283,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20414108",
+    "arTitle": "جبل القهر",
+    "enTitle": null,
+    "latitude": 17.654666666,
+    "longitude": 42.885222222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q20415235",
+    "arTitle": "جبل زهد",
+    "enTitle": null,
+    "latitude": 28.31638889,
+    "longitude": 35.29472222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q22687078",
+    "arTitle": "جبل برنس",
+    "enTitle": null,
+    "latitude": 29.593,
+    "longitude": 40.11535,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q23011181",
+    "arTitle": "جبل خلقه",
+    "enTitle": "Jabal Khalaqah",
+    "latitude": 18.7825,
+    "longitude": 42.228055555,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24910769",
+    "arTitle": "جبل مقلة",
+    "enTitle": "Jabal Maqla",
+    "latitude": 28.596666666,
+    "longitude": 35.335555555,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24910771",
+    "arTitle": "جبل أميد",
+    "enTitle": "Jabal ʽUmayyid",
+    "latitude": 28.65416667,
+    "longitude": 35.30583333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24910772",
+    "arTitle": "جبل أم حيفا",
+    "enTitle": "Jabal Umm Hayfā'",
+    "latitude": 28.65416667,
+    "longitude": 35.30583333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q24910780",
+    "arTitle": "جبل القلوم",
+    "enTitle": "Jabal Al-Qalom",
+    "latitude": 28.59583333,
+    "longitude": 35.33416667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q25059012",
+    "arTitle": "جبل نطفاء",
+    "enTitle": "Jabal Natfa'",
+    "latitude": 17.917777777,
+    "longitude": 43.290833333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q25059045",
+    "arTitle": "جبل جلدية",
+    "enTitle": "Jildiyyah Mountain",
+    "latitude": 27.6725,
+    "longitude": 42.25388889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q25451039",
+    "arTitle": "جبل الدخول وحومل",
+    "enTitle": "Al-Dukhul and Hummel Mountains",
+    "latitude": 23.208055555,
+    "longitude": 41.579722222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q25452490",
+    "arTitle": "أبلى",
+    "enTitle": "Ubla mountains",
+    "latitude": 23.659277777,
+    "longitude": 40.476461111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q28715820",
+    "arTitle": "جبل حبيش",
+    "enTitle": "Jabal Hubaysh, Saudi Arabia",
+    "latitude": 24.96694444,
+    "longitude": 37.08833333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q28936382",
+    "arTitle": "جبل حرفة",
+    "enTitle": null,
+    "latitude": 19.391777777,
+    "longitude": 42.025905555,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q28936400",
+    "arTitle": "جبل الاديم",
+    "enTitle": null,
+    "latitude": 21.14166667,
+    "longitude": 40.20583333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30080994",
+    "arTitle": "جبل ضرم",
+    "enTitle": "Dhorm Mountain",
+    "latitude": 18.730833333,
+    "longitude": 42.140555555,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q30340632",
+    "arTitle": "جبل قرنيت",
+    "enTitle": null,
+    "latitude": 21.04508,
+    "longitude": 40.36963,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q38252235",
+    "arTitle": "جبل عروى",
+    "enTitle": "Arwa (mountain)",
+    "latitude": 19.6442,
+    "longitude": 44.2025,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q43033376",
+    "arTitle": "جبل العهين",
+    "enTitle": "Jabal al-ʿHayn",
+    "latitude": 24.989169444,
+    "longitude": 40.641175,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q43060788",
+    "arTitle": "جبل سواج",
+    "enTitle": "Sawaj Mountain",
+    "latitude": 25.169166666,
+    "longitude": 43.2475,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48773875",
+    "arTitle": "جبل دكا",
+    "enTitle": "Jabal Daka",
+    "latitude": 26.08916667,
+    "longitude": 40.295,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48773879",
+    "arTitle": "جبل عكران",
+    "enTitle": "Jabal 'Okran",
+    "latitude": 18.976519444,
+    "longitude": 42.162016666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48774005",
+    "arTitle": "جبل الصهلاء",
+    "enTitle": "Jabal As-Sahla'",
+    "latitude": 18.699755555,
+    "longitude": 42.230672222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48774006",
+    "arTitle": "جبل لوعس",
+    "enTitle": "Jabal Lawa's",
+    "latitude": 20.042383333,
+    "longitude": 41.411761111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48774011",
+    "arTitle": "جبل مانع",
+    "enTitle": "Jabal Mana'",
+    "latitude": 18.966666666,
+    "longitude": 42.183333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48774015",
+    "arTitle": "جبل الضور",
+    "enTitle": "Jabal Ad-Dhoor",
+    "latitude": 18.181216666,
+    "longitude": 43.175888888,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q48774030",
+    "arTitle": "جبل مسحر",
+    "enTitle": "Jabal Masher",
+    "latitude": 18.208888888,
+    "longitude": 43.209166666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q56567293",
+    "arTitle": "جبل القوس",
+    "enTitle": null,
+    "latitude": 19.238694444,
+    "longitude": 41.941416666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q69065031",
+    "arTitle": "القوس (جبل)",
+    "enTitle": null,
+    "latitude": 19.238694444,
+    "longitude": 41.941416666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mountain"
+    ]
+  },
+  {
+    "wikidata": "Q12207228",
+    "arTitle": "حدائق الملك عبد الله العالمية",
+    "enTitle": "King Abdullah Gardens",
+    "latitude": 25.08,
+    "longitude": 46.45,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q21074636",
+    "arTitle": "متنزه عسير الوطني",
+    "enTitle": "Asir National Park",
+    "latitude": 18.310203,
+    "longitude": 42.352294,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": true,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q65066729",
+    "arTitle": "حديقة الملك سلمان",
+    "enTitle": "King Salman Park",
+    "latitude": 24.71928,
+    "longitude": 46.72363,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q106855848",
+    "arTitle": "حديقة الملك عبد الله",
+    "enTitle": "King Abdullah Park",
+    "latitude": 24.666388888,
+    "longitude": 46.736944444,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q107016359",
+    "arTitle": "منتزه الخالدية",
+    "enTitle": "Al Khalidiya Park",
+    "latitude": 24.615833333,
+    "longitude": 46.761388888,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q110078358",
+    "arTitle": "منتزه سلام",
+    "enTitle": "Salam Park",
+    "latitude": 24.620833333,
+    "longitude": 46.708333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "park"
+    ]
+  },
+  {
+    "wikidata": "Q12191023",
+    "arTitle": "الفناتير",
+    "enTitle": null,
+    "latitude": 27.154166666,
+    "longitude": 49.57,
+    "region": "المنطقة الشرقية",
+    "admin": "الجبيل",
+    "hasImage": false,
+    "kinds": [
+      "beach"
+    ]
+  },
+  {
+    "wikidata": "Q85873189",
+    "arTitle": "شاطئ الرملة البيضاء",
+    "enTitle": null,
+    "latitude": 26.55904,
+    "longitude": 50.08455,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "beach"
+    ]
+  },
+  {
+    "wikidata": "Q998403",
+    "arTitle": "جزيرة جنا",
+    "enTitle": "Jana Island",
+    "latitude": 27.369166666,
+    "longitude": 49.8975,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q3436188",
+    "arTitle": "جزيرة العربية",
+    "enTitle": "Arabi Island",
+    "latitude": 27.778611111,
+    "longitude": 50.176111111,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q12204909",
+    "arTitle": "جزيرة جبل كدمبل",
+    "enTitle": null,
+    "latitude": 17.89166667,
+    "longitude": 41.69166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20191145",
+    "arTitle": "جزيرة الملك فهد",
+    "enTitle": "Passport Island",
+    "latitude": 26.184248,
+    "longitude": 50.3248501,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383696",
+    "arTitle": "جزيرة أم الكتف",
+    "enTitle": null,
+    "latitude": 16.80944444,
+    "longitude": 42.46083333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383818",
+    "arTitle": "جزيرة الوصل",
+    "enTitle": null,
+    "latitude": 29.207989,
+    "longitude": 34.908813,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383881",
+    "arTitle": "جزيرة ثرى",
+    "enTitle": null,
+    "latitude": 19.32666667,
+    "longitude": 40.88666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383916",
+    "arTitle": "جزيرة جبل الصبايا",
+    "enTitle": null,
+    "latitude": 18.581466666,
+    "longitude": 41.064602777,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383926",
+    "arTitle": "جزيرة جبل الليث",
+    "enTitle": null,
+    "latitude": 19.96333333,
+    "longitude": 40.13666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20384047",
+    "arTitle": "جزيرة رامين",
+    "enTitle": null,
+    "latitude": 16.425645,
+    "longitude": 42.267789,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20384229",
+    "arTitle": "جزيرة مشعاب",
+    "enTitle": null,
+    "latitude": 28.16666667,
+    "longitude": 48.63333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22684249",
+    "arTitle": "أم الحصاني الجنوبية",
+    "enTitle": null,
+    "latitude": 28.06666667,
+    "longitude": 34.75,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687164",
+    "arTitle": "جزيرة أبو مرزوق",
+    "enTitle": null,
+    "latitude": 22.06111111,
+    "longitude": 39.01944444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687172",
+    "arTitle": "جزيرة أم أرومة",
+    "enTitle": null,
+    "latitude": 25.72222222,
+    "longitude": 36.56666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687175",
+    "arTitle": "جزيرة أم البل",
+    "enTitle": null,
+    "latitude": 22.95166667,
+    "longitude": 38.84833333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687176",
+    "arTitle": "جزيرة أم الخضري",
+    "enTitle": null,
+    "latitude": 21.16666667,
+    "longitude": 39.17777778,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687180",
+    "arTitle": "جزيرة أم العود",
+    "enTitle": null,
+    "latitude": 19.68333333,
+    "longitude": 40.73888889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687188",
+    "arTitle": "جزيرة أم دينار",
+    "enTitle": null,
+    "latitude": 22.94666667,
+    "longitude": 38.87027778,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687190",
+    "arTitle": "جزيرة أم ربيص",
+    "enTitle": null,
+    "latitude": 19.65833333,
+    "longitude": 40.75166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687193",
+    "arTitle": "جزيرة أم قصور",
+    "enTitle": null,
+    "latitude": 27.95,
+    "longitude": 35.2,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687205",
+    "arTitle": "جزيرة الثغباء",
+    "enTitle": null,
+    "latitude": 28.07666667,
+    "longitude": 34.725,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687208",
+    "arTitle": "جزيرة الدسان الصغيرة",
+    "enTitle": null,
+    "latitude": 16.91666667,
+    "longitude": 41.72055556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687210",
+    "arTitle": "جزيرة الدليلة",
+    "enTitle": null,
+    "latitude": 23.16055556,
+    "longitude": 38.78333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687213",
+    "arTitle": "جزيرة الدهمانية",
+    "enTitle": null,
+    "latitude": 25.47,
+    "longitude": 36.97777778,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687216",
+    "arTitle": "جزيرة السقاء",
+    "enTitle": null,
+    "latitude": 19.27944444,
+    "longitude": 40.8975,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687218",
+    "arTitle": "الطويلة (جزيرة سعودية)",
+    "enTitle": null,
+    "latitude": 19.4575,
+    "longitude": 40.81777778,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687221",
+    "arTitle": "جزيرة العاقر",
+    "enTitle": null,
+    "latitude": 25.53,
+    "longitude": 36.95666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687224",
+    "arTitle": "جزيرة العجوزة",
+    "enTitle": null,
+    "latitude": 20.25,
+    "longitude": 40.07,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687227",
+    "arTitle": "جزيرة العلطة",
+    "enTitle": null,
+    "latitude": 22.88333333,
+    "longitude": 38.93333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687229",
+    "arTitle": "جزيرة الفرشة",
+    "enTitle": null,
+    "latitude": 28.05472222,
+    "longitude": 35.03611111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687230",
+    "arTitle": "جزيرة المقيطع",
+    "enTitle": null,
+    "latitude": 24.79,
+    "longitude": 37.19666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687232",
+    "arTitle": "جزيرة النعمان",
+    "enTitle": null,
+    "latitude": 27.10666667,
+    "longitude": 35.76666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687235",
+    "arTitle": "جزيرة برقان",
+    "enTitle": null,
+    "latitude": 27.91,
+    "longitude": 35.07,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687237",
+    "arTitle": "جزيرة بريم (تبوك)",
+    "enTitle": null,
+    "latitude": 25.64333333,
+    "longitude": 36.5,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687241",
+    "arTitle": "جزيرة جبل أبو حمد",
+    "enTitle": null,
+    "latitude": 17.05833333,
+    "longitude": 41.75,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687243",
+    "arTitle": "جزيرة جبل دوقة",
+    "enTitle": null,
+    "latitude": 19.625277777,
+    "longitude": 40.619444444,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687244",
+    "arTitle": "جزيرة جبل ذهبان",
+    "enTitle": null,
+    "latitude": 18.12,
+    "longitude": 41.57,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687245",
+    "arTitle": "جزيرة حاطبة",
+    "enTitle": null,
+    "latitude": 22,
+    "longitude": 38.94,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687257",
+    "arTitle": "جزيرة حصر",
+    "enTitle": null,
+    "latitude": 18.15166667,
+    "longitude": 41.53666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687268",
+    "arTitle": "جزيرة دعامة",
+    "enTitle": null,
+    "latitude": 20.16333333,
+    "longitude": 40.21666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687269",
+    "arTitle": "جزيرة ذو الراكة",
+    "enTitle": null,
+    "latitude": 16.88333333,
+    "longitude": 42.41333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687275",
+    "arTitle": "جزيرة رأس الرصيبب",
+    "enTitle": null,
+    "latitude": 17,
+    "longitude": 41.89166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687278",
+    "arTitle": "جزيرة رقبين",
+    "enTitle": null,
+    "latitude": 17.08166667,
+    "longitude": 41.92166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687282",
+    "arTitle": "جزيرة ريخة",
+    "enTitle": null,
+    "latitude": 26.17944444,
+    "longitude": 36.37666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687285",
+    "arTitle": "جزيرة زبيدة",
+    "enTitle": null,
+    "latitude": 26.90277778,
+    "longitude": 36.0125,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687294",
+    "arTitle": "جزيرة سويحل",
+    "enTitle": null,
+    "latitude": 25.44333333,
+    "longitude": 36.99,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687302",
+    "arTitle": "جزيرة شريفة",
+    "enTitle": null,
+    "latitude": 20.21,
+    "longitude": 40.12,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687306",
+    "arTitle": "جزيرة شورة",
+    "enTitle": null,
+    "latitude": 16.785,
+    "longitude": 42.01305556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687307",
+    "arTitle": "جزيرة شوشة",
+    "enTitle": null,
+    "latitude": 27.93,
+    "longitude": 34.90138889,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687309",
+    "arTitle": "جزيرة شيبارة",
+    "enTitle": "Sheybarah Island",
+    "latitude": 25.40944444,
+    "longitude": 36.88333333,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687311",
+    "arTitle": "جزيرة غراب (جدة)",
+    "enTitle": null,
+    "latitude": 21.34166667,
+    "longitude": 39.11222222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687312",
+    "arTitle": "جزيرة قطنة",
+    "enTitle": null,
+    "latitude": 18.5,
+    "longitude": 41.06805556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687316",
+    "arTitle": "جزيرة مدرة",
+    "enTitle": null,
+    "latitude": 25.59333333,
+    "longitude": 36.91833333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687320",
+    "arTitle": "جزيرة يبوع",
+    "enTitle": null,
+    "latitude": 27.79,
+    "longitude": 35.13,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930547",
+    "arTitle": "جزيرة البينة",
+    "enTitle": null,
+    "latitude": 26.25416667,
+    "longitude": 50.31666667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930595",
+    "arTitle": "جزيرة الحويلات",
+    "enTitle": null,
+    "latitude": 27.11833333,
+    "longitude": 49.60166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930624",
+    "arTitle": "جزيرة الطيور (السعودية)",
+    "enTitle": null,
+    "latitude": 26.34638889,
+    "longitude": 50.23861111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930638",
+    "arTitle": "جزيرة القرمة",
+    "enTitle": null,
+    "latitude": 27.14166667,
+    "longitude": 49.49,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930692",
+    "arTitle": "جزيرة الهيزة",
+    "enTitle": null,
+    "latitude": 27.11833333,
+    "longitude": 49.60166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930723",
+    "arTitle": "جزيرة جذيم",
+    "enTitle": null,
+    "latitude": 25.48333333,
+    "longitude": 50.42222222,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930792",
+    "arTitle": "جزيرة حرقوص",
+    "enTitle": null,
+    "latitude": 27.935299,
+    "longitude": 49.685267,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930808",
+    "arTitle": "جزيرة صياد",
+    "enTitle": null,
+    "latitude": 24.55,
+    "longitude": 51.48333333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930823",
+    "arTitle": "جزيرة عنيبر",
+    "enTitle": null,
+    "latitude": 24.93333333,
+    "longitude": 50.7375,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930854",
+    "arTitle": "جزيرة كرين",
+    "enTitle": null,
+    "latitude": 27.648888888,
+    "longitude": 49.821111111,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930875",
+    "arTitle": "جزيرة كسكوس الجنوبية",
+    "enTitle": null,
+    "latitude": 26.39861111,
+    "longitude": 50.29166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930885",
+    "arTitle": "جزيرة كسكوس الشمالية",
+    "enTitle": null,
+    "latitude": 26.40972222,
+    "longitude": 50.29583333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930900",
+    "arTitle": "جزيرة هذبة",
+    "enTitle": null,
+    "latitude": 24.525,
+    "longitude": 51.44166667,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q28717299",
+    "arTitle": "جزيرة سوق السمك (القطيف)",
+    "enTitle": null,
+    "latitude": 26.55186111,
+    "longitude": 50.02911111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q28746316",
+    "arTitle": "جزيرة المرجان",
+    "enTitle": null,
+    "latitude": 26.48388889,
+    "longitude": 50.10555556,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q32161212",
+    "arTitle": "جزيرة الرمال",
+    "enTitle": null,
+    "latitude": 20.255277777,
+    "longitude": 39.503611111,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q32162018",
+    "arTitle": "جزيرة شربين",
+    "enTitle": null,
+    "latitude": 18.718611111,
+    "longitude": 40.648888888,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q106474320",
+    "arTitle": "جزيرة الظهرة",
+    "enTitle": null,
+    "latitude": 26.153611111,
+    "longitude": 36.446388888,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q598889",
+    "arTitle": "تيران (جزيرة)",
+    "enTitle": "Tiran Island",
+    "latitude": 27.951944444,
+    "longitude": 34.566111111,
+    "region": "منطقة تبوك",
+    "admin": "محافظة جنوب سيناء",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q2000838",
+    "arTitle": "جزيرة صنافير",
+    "enTitle": "Sanafir Island",
+    "latitude": 27.93,
+    "longitude": 34.71,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q4116643",
+    "arTitle": "جزيرة السقيد",
+    "enTitle": "Sajid Island",
+    "latitude": 16.878611111,
+    "longitude": 41.911111111,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q4116644",
+    "arTitle": "جزيرة فرسان",
+    "enTitle": "Farasan Island",
+    "latitude": 16.705833333,
+    "longitude": 41.983333333,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q4214066",
+    "arTitle": "جزيرة كران",
+    "enTitle": null,
+    "latitude": 27.718611111,
+    "longitude": 49.825833333,
+    "region": "المنطقة الشرقية",
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q7425721",
+    "arTitle": "جزيرة ساسوه (توضيح)",
+    "enTitle": "Saso Islands",
+    "latitude": 16.9,
+    "longitude": 41.7,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q12205380",
+    "arTitle": "جزيرة آمنة",
+    "enTitle": null,
+    "latitude": 16.794722222,
+    "longitude": 42.446666666,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q12205441",
+    "arTitle": "جزيرة جبل حسان",
+    "enTitle": null,
+    "latitude": 24.96694444,
+    "longitude": 37.08833333,
+    "region": "منطقة تبوك",
+    "admin": "محافظة أملج",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q16123279",
+    "arTitle": "جزيرة دمسك",
+    "enTitle": "Dumsuk Island",
+    "latitude": 16.540833333,
+    "longitude": 42.050555555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q16123286",
+    "arTitle": "جزيرة دوشك",
+    "enTitle": null,
+    "latitude": 16.652777777,
+    "longitude": 41.865277777,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q16123305",
+    "arTitle": "جزيرة زفاف",
+    "enTitle": null,
+    "latitude": 16.711944444,
+    "longitude": 41.775277777,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q16123353",
+    "arTitle": "جزيرة كيرة",
+    "enTitle": null,
+    "latitude": 16.795833333,
+    "longitude": 41.745833333,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383748",
+    "arTitle": "جزيرة الدسان",
+    "enTitle": null,
+    "latitude": 16.92333333,
+    "longitude": 41.68,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20383974",
+    "arTitle": "جزيرة الجريد",
+    "enTitle": "Juraid Island",
+    "latitude": 27.19833333,
+    "longitude": 49.95666667,
+    "region": "المنطقة الشرقية",
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q20384192",
+    "arTitle": "جزيرة قماح",
+    "enTitle": "Qummah Island",
+    "latitude": 16.633333333,
+    "longitude": 42.018333333,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687150",
+    "arTitle": "جزيرة أبكر",
+    "enTitle": null,
+    "latitude": 16.62277778,
+    "longitude": 41.91944444,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687157",
+    "arTitle": "جزيرة أبو لاحق",
+    "enTitle": null,
+    "latitude": 25.54666667,
+    "longitude": 36.91666667,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687250",
+    "arTitle": "جزيرة حبار",
+    "enTitle": null,
+    "latitude": 16.884722222,
+    "longitude": 42.410833333,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687264",
+    "arTitle": "جزيرة دراكة",
+    "enTitle": null,
+    "latitude": 16.853333333,
+    "longitude": 42.300555555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687274",
+    "arTitle": "جزيرة ذو ثلاث",
+    "enTitle": null,
+    "latitude": 16.423055555,
+    "longitude": 41.905555555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687288",
+    "arTitle": "جزيرة ساسوه الشرقية",
+    "enTitle": null,
+    "latitude": 16.8575,
+    "longitude": 41.604722222,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687289",
+    "arTitle": "جزيرة ساسوه الغربية",
+    "enTitle": null,
+    "latitude": 16.849166666,
+    "longitude": 41.590555555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687292",
+    "arTitle": "جزيرة سلوبة",
+    "enTitle": null,
+    "latitude": 16.593055555,
+    "longitude": 41.980555555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687293",
+    "arTitle": "جزيرة سولين الشمالية",
+    "enTitle": null,
+    "latitude": 16.758333333,
+    "longitude": 42.216388888,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687300",
+    "arTitle": "جزيرة شورى",
+    "enTitle": "Shura Island",
+    "latitude": 25.500881212,
+    "longitude": 36.953429561,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687314",
+    "arTitle": "جزيرة قمعان",
+    "enTitle": null,
+    "latitude": 25.55138889,
+    "longitude": 36.84,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22687318",
+    "arTitle": "جزيرة منظر سجيد",
+    "enTitle": null,
+    "latitude": 16.834722222,
+    "longitude": 42.015833333,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930522",
+    "arTitle": "جزيرة أبو علي",
+    "enTitle": "Abu Ali Island",
+    "latitude": 27.334166666,
+    "longitude": 49.557777777,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930535",
+    "arTitle": "جزيرة الباطنة",
+    "enTitle": null,
+    "latitude": 27.237777777,
+    "longitude": 49.505,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930566",
+    "arTitle": "جزيرة الثميري",
+    "enTitle": null,
+    "latitude": 27.265,
+    "longitude": 49.3375,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930580",
+    "arTitle": "جزيرة الحويصات",
+    "enTitle": null,
+    "latitude": 24.39583333,
+    "longitude": 51.50277778,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930611",
+    "arTitle": "جزيرة الضعينة",
+    "enTitle": null,
+    "latitude": 27.248055555,
+    "longitude": 49.343333333,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930659",
+    "arTitle": "جزيرة المسلمية",
+    "enTitle": null,
+    "latitude": 27.411388888,
+    "longitude": 49.220833333,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930710",
+    "arTitle": "جزيرة الهيلمية",
+    "enTitle": null,
+    "latitude": 27.216388888,
+    "longitude": 49.356388888,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930762",
+    "arTitle": "جزيرة جنة",
+    "enTitle": null,
+    "latitude": 27.369444444,
+    "longitude": 49.302777777,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q22930777",
+    "arTitle": "جزيرة حالة زعل",
+    "enTitle": "Halat Za'al Island",
+    "latitude": 26.659444444,
+    "longitude": 50.1025,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q31876274",
+    "arTitle": "جزيرة الحسني",
+    "enTitle": null,
+    "latitude": 24.977777777,
+    "longitude": 37.083611111,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q32187686",
+    "arTitle": "جزيرة شراع",
+    "enTitle": null,
+    "latitude": 17.043333333,
+    "longitude": 42.303055555,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q32191079",
+    "arTitle": "جزيرة أم سحر",
+    "enTitle": null,
+    "latitude": 24.945277777,
+    "longitude": 37.177777777,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q98359748",
+    "arTitle": "جزيرة أبلح",
+    "enTitle": null,
+    "latitude": 18.583391666,
+    "longitude": 41.063961111,
+    "region": "منطقة مكة المكرمة",
+    "admin": "محافظة القنفذة",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q108304974",
+    "arTitle": "جزيرة ماركا",
+    "enTitle": null,
+    "latitude": 18.230072222,
+    "longitude": 41.3278,
+    "region": "منطقة عسير",
+    "admin": "منطقة عسير",
+    "hasImage": false,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q115604774",
+    "arTitle": "سندالة",
+    "enTitle": "Sindalah",
+    "latitude": 28.046944444,
+    "longitude": 34.713055555,
+    "region": "منطقة تبوك",
+    "admin": "نيوم",
+    "hasImage": true,
+    "kinds": [
+      "island"
+    ]
+  },
+  {
+    "wikidata": "Q3595382",
+    "arTitle": "وادي حنيفة",
+    "enTitle": "Wadi Hanifa",
+    "latitude": 24.589165,
+    "longitude": 46.706053,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q4120550",
+    "arTitle": "وادي الرمة",
+    "enTitle": "Wadi al-Rummah",
+    "latitude": 25.806111111,
+    "longitude": 42.873055555,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q11904604",
+    "arTitle": "وادي الباطن",
+    "enTitle": "Wadi al-Batin",
+    "latitude": 29.10138889,
+    "longitude": 46.55527778,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q12208634",
+    "arTitle": "حلي (مدينة)",
+    "enTitle": null,
+    "latitude": 18.766667,
+    "longitude": 41.383333,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q12250616",
+    "arTitle": "وادي عرنة",
+    "enTitle": "Uranah",
+    "latitude": 21.341944444,
+    "longitude": 39.946111111,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q12250643",
+    "arTitle": "وادي محسر",
+    "enTitle": null,
+    "latitude": 21.394161617,
+    "longitude": 39.906343742,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q22690514",
+    "arTitle": "وادي أبا القور",
+    "enTitle": null,
+    "latitude": 31.2,
+    "longitude": 42.2,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q23960228",
+    "arTitle": "وادي سمنان",
+    "enTitle": null,
+    "latitude": 26.28028233,
+    "longitude": 44.8581097,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q23960231",
+    "arTitle": "وادي الدواسر",
+    "enTitle": null,
+    "latitude": 20.398888888,
+    "longitude": 46.478888888,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q32193987",
+    "arTitle": "وادي البلدة",
+    "enTitle": "Wadi al Baldah",
+    "latitude": 24.316944444,
+    "longitude": 38.436666666,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q32198774",
+    "arTitle": "وادي الحمض",
+    "enTitle": null,
+    "latitude": 24.636111111,
+    "longitude": 39.317777777,
+    "region": "منطقة المدينة المنورة",
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q32207296",
+    "arTitle": "وادي خيبر",
+    "enTitle": null,
+    "latitude": 25.552777777,
+    "longitude": 38.507222222,
+    "region": null,
+    "admin": "السعودية",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q32214586",
+    "arTitle": "وادي صفار",
+    "enTitle": null,
+    "latitude": 24.725679346,
+    "longitude": 46.553442028,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q35246462",
+    "arTitle": "وادي تبل",
+    "enTitle": null,
+    "latitude": 32.01055,
+    "longitude": 40.49638,
+    "region": "منطقة الحدود الشمالية",
+    "admin": "محافظة الأنبار",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q35449178",
+    "arTitle": "وادي الأمغر",
+    "enTitle": null,
+    "latitude": 29.466666666,
+    "longitude": 45.5,
+    "region": "المنطقة الشرقية",
+    "admin": "ناحية البصية",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q141416342",
+    "arTitle": "وادي الهييشة",
+    "enTitle": null,
+    "latitude": 25.020185517,
+    "longitude": 43.554038171,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "wadi"
+    ]
+  },
+  {
+    "wikidata": "Q12217412",
+    "arTitle": "سوق عكاظ",
+    "enTitle": "Souk Okaz",
+    "latitude": 21.473842,
+    "longitude": 40.646147,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "marketplace"
+    ]
+  },
+  {
+    "wikidata": "Q16121126",
+    "arTitle": "سوق القيصرية",
+    "enTitle": "Al-Qaisaryah Market",
+    "latitude": 25.375555555,
+    "longitude": 49.588922222,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "marketplace"
+    ]
+  },
+  {
+    "wikidata": "Q20388069",
+    "arTitle": "سوق المسوكف",
+    "enTitle": null,
+    "latitude": 26.08910801,
+    "longitude": 43.96691205,
+    "region": "منطقة القصيم",
+    "admin": "عنيزة",
+    "hasImage": false,
+    "kinds": [
+      "marketplace"
+    ]
+  },
+  {
+    "wikidata": "Q131538437",
+    "arTitle": "سوق الديرة",
+    "enTitle": "Al Deira Market",
+    "latitude": 24.62808,
+    "longitude": 46.70973,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": false,
+    "kinds": [
+      "marketplace"
+    ]
+  },
+  {
+    "wikidata": "Q189476",
+    "arTitle": "أبراج الساعة",
+    "enTitle": "The Clock Towers",
+    "latitude": 21.418888888,
+    "longitude": 39.826388888,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "tower"
+    ]
+  },
+  {
+    "wikidata": "Q1407285",
+    "arTitle": "برج تلفزيون جدة",
+    "enTitle": "Jeddah TV Tower",
+    "latitude": 21.473,
+    "longitude": 39.1996,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "tower"
+    ]
+  },
+  {
+    "wikidata": "Q1407325",
+    "arTitle": "برج تلفزيون الرياض",
+    "enTitle": "Riyadh TV Tower",
+    "latitude": 24.6433,
+    "longitude": 46.6958,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tower"
+    ]
+  },
+  {
+    "wikidata": "Q20385475",
+    "arTitle": "برج مياه بريدة",
+    "enTitle": null,
+    "latitude": 26.353561,
+    "longitude": 43.955622,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "tower",
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q22932997",
+    "arTitle": "برج مياه (الخرج)",
+    "enTitle": null,
+    "latitude": 24.162844,
+    "longitude": 47.2985,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "tower",
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q22932999",
+    "arTitle": "برج مياه (الرياض)",
+    "enTitle": "Riyadh Water Tower",
+    "latitude": 24.645,
+    "longitude": 46.712222222,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": false,
+    "kinds": [
+      "tower",
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q12196225",
+    "arTitle": "بحيرة الأصفر",
+    "enTitle": "Al-Asfar Lake",
+    "latitude": 25.5252523,
+    "longitude": 49.8086717,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q12196234",
+    "arTitle": "بحيرة المسك",
+    "enTitle": "Al-Musk Lake",
+    "latitude": 21.5878475,
+    "longitude": 39.3189647,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q20383712",
+    "arTitle": "بحيرة دومة الجندل",
+    "enTitle": "Lake Dumat al-Jandal",
+    "latitude": 29.814444444,
+    "longitude": 39.911944444,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q22932982",
+    "arTitle": "بحيرة مدن",
+    "enTitle": "Modon Lake",
+    "latitude": 26.2262584,
+    "longitude": 49.9745076,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q28716565",
+    "arTitle": "سبخة الحمر",
+    "enTitle": null,
+    "latitude": 23.8177694,
+    "longitude": 51.4519605,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q32156161",
+    "arTitle": "روضة أبن هريويل",
+    "enTitle": null,
+    "latitude": 25.604166666,
+    "longitude": 45.066388888,
+    "region": "منطقة الرياض",
+    "admin": "محافظة شقراء",
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q108339491",
+    "arTitle": "بحيرات أم الحيش",
+    "enTitle": null,
+    "latitude": 20.704063888,
+    "longitude": 54.734291666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "lake"
+    ]
+  },
+  {
+    "wikidata": "Q850602",
+    "arTitle": "غار حراء",
+    "enTitle": "Cave of Hira",
+    "latitude": 21.457555555,
+    "longitude": 39.859416666,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q6025084",
+    "arTitle": "غار ثور",
+    "enTitle": null,
+    "latitude": 21.37682,
+    "longitude": 39.85004,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q12241575",
+    "arTitle": "مدائن شعيب",
+    "enTitle": null,
+    "latitude": 28.4874,
+    "longitude": 35.0003,
+    "region": "منطقة تبوك",
+    "admin": "منطقة تبوك",
+    "hasImage": true,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q20413839",
+    "arTitle": "كهف برمة",
+    "enTitle": null,
+    "latitude": 25.019480684,
+    "longitude": 46.926485091,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q106704932",
+    "arTitle": "دحل الهشامي",
+    "enTitle": null,
+    "latitude": 26.436111,
+    "longitude": 47.272222,
+    "region": "منطقة الرياض",
+    "admin": "محافظة رماح",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q106772546",
+    "arTitle": "دحل ذريع",
+    "enTitle": null,
+    "latitude": 23.006944444,
+    "longitude": 42.788888888,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الدوادمي",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q106870252",
+    "arTitle": "دحل أبو سديرة",
+    "enTitle": null,
+    "latitude": 26.479444444,
+    "longitude": 47.318055555,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q106870610",
+    "arTitle": "دحل أبو خرجين",
+    "enTitle": null,
+    "latitude": 26.725833333,
+    "longitude": 47.353333333,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q106886403",
+    "arTitle": "دحل أبا الجرفان",
+    "enTitle": null,
+    "latitude": 26.558333333,
+    "longitude": 47.175,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "cave"
+    ]
+  },
+  {
+    "wikidata": "Q27125",
+    "arTitle": "خيبر",
+    "enTitle": "Khaybar",
+    "latitude": 25.698611111,
+    "longitude": 39.2925,
+    "region": "منطقة المدينة المنورة",
+    "admin": "محافظة خيبر",
+    "hasImage": true,
+    "kinds": [
+      "oasis"
+    ]
+  },
+  {
+    "wikidata": "Q27242",
+    "arTitle": "العلا",
+    "enTitle": "Al-Ula",
+    "latitude": 26.608888888,
+    "longitude": 37.923611111,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "oasis"
+    ]
+  },
+  {
+    "wikidata": "Q68040993",
+    "arTitle": "خم (غدير)",
+    "enTitle": null,
+    "latitude": 22.825,
+    "longitude": 39.075,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "oasis"
+    ]
+  },
+  {
+    "wikidata": "Q276569",
+    "arTitle": "مسجد قباء",
+    "enTitle": "Quba Mosque",
+    "latitude": 24.439166666,
+    "longitude": 39.617222222,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q2334553",
+    "arTitle": "مسجد القبلتين",
+    "enTitle": "Masjid al-Qiblatayn",
+    "latitude": 24.4841,
+    "longitude": 39.5789,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q2628988",
+    "arTitle": "مسجد الملك سعود",
+    "enTitle": "King Saud Mosque",
+    "latitude": 21.521667,
+    "longitude": 39.1825,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q3850811",
+    "arTitle": "مسجد التنعيم",
+    "enTitle": "Masjid at-Taneem",
+    "latitude": 21.46757222,
+    "longitude": 39.80124722,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q6783320",
+    "arTitle": "مسجد ذي الحليفة",
+    "enTitle": "Miqat Dhu al-Hulayfah",
+    "latitude": 24.41361111,
+    "longitude": 39.54277778,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12204235",
+    "arTitle": "جامع الدخيل",
+    "enTitle": "Al Dakheel Mosque",
+    "latitude": 24.79472222,
+    "longitude": 46.73777778,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242714",
+    "arTitle": "مسجد الجعرانة",
+    "enTitle": "Masjid Al-Ji'ranah",
+    "latitude": 21.568240075,
+    "longitude": 39.951210968,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242732",
+    "arTitle": "مسجد الراية",
+    "enTitle": "Al-Rayah Mosque, Mecca",
+    "latitude": 21.431541,
+    "longitude": 39.8291841,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242767",
+    "arTitle": "مسجد العنبرية",
+    "enTitle": "Anbariya Mosque",
+    "latitude": 24.461666666,
+    "longitude": 39.601666666,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242769",
+    "arTitle": "مسجد الغمامة",
+    "enTitle": "Mosque of Al-Ghamama",
+    "latitude": 24.465833333,
+    "longitude": 39.606944444,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242779",
+    "arTitle": "مسجد المشعر الحرام",
+    "enTitle": "Al-Mash'ar al-Haram Mosque",
+    "latitude": 21.386211,
+    "longitude": 39.912486,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242830",
+    "arTitle": "مسجد عبد الله بن عباس بالطائف",
+    "enTitle": "Abd Allah ibn al-Abbas Mosque",
+    "latitude": 21.2703652,
+    "longitude": 40.4084671,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242834",
+    "arTitle": "مسجد عمر بن الخطاب (الجوف)",
+    "enTitle": "Umar ibn al-Khattab Mosque",
+    "latitude": 29.812027,
+    "longitude": 39.867625,
+    "region": "منطقة الجوف",
+    "admin": "منطقة الجوف",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242853",
+    "arTitle": "مسجد نمرة",
+    "enTitle": "Masjid al-Namirah",
+    "latitude": 21.352777777,
+    "longitude": 39.966111111,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20409687",
+    "arTitle": "جامع ابن عثيمين",
+    "enTitle": null,
+    "latitude": 26.092466,
+    "longitude": 43.972078,
+    "region": "منطقة القصيم",
+    "admin": "عنيزة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425043",
+    "arTitle": "مسجد النجدي",
+    "enTitle": null,
+    "latitude": 16.702955,
+    "longitude": 42.116486,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q28714434",
+    "arTitle": "مسجد العريش",
+    "enTitle": "Al-Arish Mosque, Medina",
+    "latitude": 23.775,
+    "longitude": 38.7933,
+    "region": "منطقة المدينة المنورة",
+    "admin": "محافظة بدر",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q37946015",
+    "arTitle": "جامع عائشة الراجحي",
+    "enTitle": null,
+    "latitude": 21.381666666,
+    "longitude": 39.874444444,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q53825710",
+    "arTitle": "مسجد أبي بكر الصديق",
+    "enTitle": "Abu Bakr Mosque",
+    "latitude": 24.466138888,
+    "longitude": 39.606361111,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q55614335",
+    "arTitle": "جامع الإمام تركي بن عبد الله",
+    "enTitle": "Imam Turki bin Abdullah Grand Mosque",
+    "latitude": 24.63055611,
+    "longitude": 46.71055603,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q64681814",
+    "arTitle": "مسجد الكوع",
+    "enTitle": null,
+    "latitude": 21.256991557,
+    "longitude": 40.386861274,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q64681816",
+    "arTitle": "مسجد المدهون",
+    "enTitle": "Al Qantara Mosque",
+    "latitude": 21.256083333,
+    "longitude": 40.391333333,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q64681818",
+    "arTitle": "مسجد الخبزة",
+    "enTitle": null,
+    "latitude": 21.257328304,
+    "longitude": 40.388301133,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q64681826",
+    "arTitle": "مسجد العظام",
+    "enTitle": null,
+    "latitude": 26.624782,
+    "longitude": 37.916112,
+    "region": "منطقة المدينة المنورة",
+    "admin": "العُـلا",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q64681832",
+    "arTitle": "مسجد عداس",
+    "enTitle": "Addas Mosque",
+    "latitude": 21.257680555,
+    "longitude": 40.390936111,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q65683671",
+    "arTitle": "مسجد السريحة",
+    "enTitle": null,
+    "latitude": 24.736914026,
+    "longitude": 46.572678112,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q67173013",
+    "arTitle": "مسجد عمر بن الخطاب (المدينة المنورة)",
+    "enTitle": null,
+    "latitude": 24.464309,
+    "longitude": 39.606649,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q79354148",
+    "arTitle": "مسجد علي بن أبي طالب (المدينة المنورة)",
+    "enTitle": null,
+    "latitude": 24.4762821,
+    "longitude": 39.5955887,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q79401855",
+    "arTitle": "مسجد الهنود (الطائف)",
+    "enTitle": null,
+    "latitude": 21.272274027,
+    "longitude": 40.408968382,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q118904760",
+    "arTitle": "جامع الراجحي",
+    "enTitle": "Al Rajhi Grand Mosque",
+    "latitude": 24.677525,
+    "longitude": 46.779045,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q119852853",
+    "arTitle": "مسجد المحجوب",
+    "enTitle": null,
+    "latitude": 21.268192743,
+    "longitude": 40.400633754,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122233732",
+    "arTitle": "مسجد الزبير بن العوام (نجران)",
+    "enTitle": null,
+    "latitude": 17.488828828,
+    "longitude": 44.132377972,
+    "region": "منطقة نجران",
+    "admin": "منطقة نجران",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122234074",
+    "arTitle": "مسجد الرؤساء (المجمعة)",
+    "enTitle": null,
+    "latitude": 25.900527951,
+    "longitude": 45.334380829,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122234510",
+    "arTitle": "مسجد خيف الحزامي",
+    "enTitle": null,
+    "latitude": 24.022309243,
+    "longitude": 38.933541235,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122234673",
+    "arTitle": "مسجد العودة (الدرعية)",
+    "enTitle": null,
+    "latitude": 24.758215156,
+    "longitude": 46.553224214,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122235157",
+    "arTitle": "المسجد القبلي (الرياض)",
+    "enTitle": "Al-Qibli Mosque (Riyadh)",
+    "latitude": 24.595708909,
+    "longitude": 46.725883107,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122235237",
+    "arTitle": "مسجد الرميلة (الرياض)",
+    "enTitle": null,
+    "latitude": 24.634503987,
+    "longitude": 46.710300739,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122262829",
+    "arTitle": "مسجد الدويد",
+    "enTitle": null,
+    "latitude": 30.227860425,
+    "longitude": 42.294781742,
+    "region": "منطقة الحدود الشمالية",
+    "admin": "منطقة الحدود الشمالية",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122313267",
+    "arTitle": "مسجد أم زرينيق",
+    "enTitle": null,
+    "latitude": 25.361532441,
+    "longitude": 49.580309283,
+    "region": "المنطقة الشرقية",
+    "admin": "المنطقة الشرقية",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122314429",
+    "arTitle": "مسجد الفتح (مكة)",
+    "enTitle": null,
+    "latitude": 21.627171746,
+    "longitude": 39.70010299,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122372475",
+    "arTitle": "مسجد أبو ذر الغفاري (الربذة)",
+    "enTitle": null,
+    "latitude": 24.630880934,
+    "longitude": 41.289635955,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122599153",
+    "arTitle": "مسجد الزرقاء",
+    "enTitle": null,
+    "latitude": 25.127634003,
+    "longitude": 45.482872975,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122599728",
+    "arTitle": "مسجد الداخلة",
+    "enTitle": null,
+    "latitude": 25.618931465,
+    "longitude": 45.560563439,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122600633",
+    "arTitle": "مسجد الظويهرة",
+    "enTitle": null,
+    "latitude": 24.736787643,
+    "longitude": 46.57537605,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q124817870",
+    "arTitle": "جامع الملك خالد",
+    "enTitle": "King Khalid Grand Mosque",
+    "latitude": 24.700833333,
+    "longitude": 46.652222222,
+    "region": "منطقة الرياض",
+    "admin": "منطقة الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q4022355",
+    "arTitle": "مسجد جواثا",
+    "enTitle": "Jawatha Mosque",
+    "latitude": 25.46972222,
+    "longitude": 49.67861111,
+    "region": "المنطقة الشرقية",
+    "admin": "محافظة الأحساء",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q6812533",
+    "arTitle": "مسجد الجن",
+    "enTitle": "Mosque of the Jinn",
+    "latitude": 21.433388888,
+    "longitude": 39.828944444,
+    "region": "منطقة مكة المكرمة",
+    "admin": "محافظة العاصمة المقدسة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12192912",
+    "arTitle": "المساجد السبعة",
+    "enTitle": "The Seven Mosques",
+    "latitude": 24.476747222,
+    "longitude": 39.595808333,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12204321",
+    "arTitle": "جامع حسن عناني",
+    "enTitle": null,
+    "latitude": 21.53111111,
+    "longitude": 39.15722222,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242695",
+    "arTitle": "مسجد الإجابة (المدينة المنورة)",
+    "enTitle": "Al-Ijabah Mosque",
+    "latitude": 24.47194444,
+    "longitude": 39.61833333,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242709",
+    "arTitle": "مسجد البيعة",
+    "enTitle": "Bay'ah Mosque",
+    "latitude": 21.424722222,
+    "longitude": 39.8675,
+    "region": "منطقة مكة المكرمة",
+    "admin": "محافظة العاصمة المقدسة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242727",
+    "arTitle": "مسجد الخيف",
+    "enTitle": "Masjid Al-Khayf",
+    "latitude": 21.4152705,
+    "longitude": 39.8777986,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منى",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242734",
+    "arTitle": "مسجد الرحمة (السعودية)",
+    "enTitle": "Al-Rahmah Mosque",
+    "latitude": 21.648611111,
+    "longitude": 39.100833333,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242742",
+    "arTitle": "مسجد السقيا",
+    "enTitle": "Mosque of As-Saqiya",
+    "latitude": 24.46125833,
+    "longitude": 39.60056944,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12242782",
+    "arTitle": "مسجد المنارتين",
+    "enTitle": "Manartain Mosque",
+    "latitude": 24.45549167,
+    "longitude": 39.5935,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q14921963",
+    "arTitle": "مسجد الجمعة",
+    "enTitle": "Al Jum'ah Mosque",
+    "latitude": 24.445494444,
+    "longitude": 39.615216666,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16120817",
+    "arTitle": "جامع الإمام الحسين (الدمام)",
+    "enTitle": null,
+    "latitude": 26.446972222,
+    "longitude": 50.072305555,
+    "region": "المنطقة الشرقية",
+    "admin": "الدمام",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125276",
+    "arTitle": "مسجد الجزيرة",
+    "enTitle": null,
+    "latitude": 21.59694444,
+    "longitude": 39.10583333,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125284",
+    "arTitle": "مسجد الجفالي",
+    "enTitle": null,
+    "latitude": 21.4925,
+    "longitude": 39.18555556,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125362",
+    "arTitle": "مسجد السجدة",
+    "enTitle": "As-Sajadah Mosque",
+    "latitude": 24.47835,
+    "longitude": 39.61236944,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125427",
+    "arTitle": "مسجد العصبة",
+    "enTitle": null,
+    "latitude": 24.43086111,
+    "longitude": 39.60560833,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125443",
+    "arTitle": "مسجد الفسح",
+    "enTitle": "Fas'h Mosque",
+    "latitude": 24.51016389,
+    "longitude": 39.61283611,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125494",
+    "arTitle": "مسجد الكورنيش",
+    "enTitle": null,
+    "latitude": 21.5075,
+    "longitude": 39.1625,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125593",
+    "arTitle": "مسجد بني بياضة",
+    "enTitle": "Bani Bayadhah Mosque",
+    "latitude": 24.389138888,
+    "longitude": 39.592777777,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125601",
+    "arTitle": "مسجد بني حرام",
+    "enTitle": "Mosque of Bani Haram",
+    "latitude": 24.473138888,
+    "longitude": 39.597277777,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125610",
+    "arTitle": "مسجد بني خدارة",
+    "enTitle": null,
+    "latitude": 24.47544722,
+    "longitude": 39.60548333,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125620",
+    "arTitle": "مسجد بني خطمة",
+    "enTitle": null,
+    "latitude": 24.45341667,
+    "longitude": 39.63494722,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125631",
+    "arTitle": "مسجد بني غفار",
+    "enTitle": null,
+    "latitude": 24.47187778,
+    "longitude": 39.60261944,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125703",
+    "arTitle": "مسجد عتبان بن مالك",
+    "enTitle": "Mosque of Atban Bin Malik",
+    "latitude": 24.44626667,
+    "longitude": 39.61549167,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q16125737",
+    "arTitle": "مسجد مشربة أم إبراهيم",
+    "enTitle": null,
+    "latitude": 24.4519271,
+    "longitude": 39.6327365,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q18020493",
+    "arTitle": "مسجد الفضيخ",
+    "enTitle": "Mosque of Al-Fadeekh",
+    "latitude": 24.44598889,
+    "longitude": 39.63766667,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q18020657",
+    "arTitle": "مسجد الفقير",
+    "enTitle": "Al-Fuqair Mosque",
+    "latitude": 24.44472222,
+    "longitude": 39.63261389,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q18093374",
+    "arTitle": "مسجد الراية (المدينة المنورة)",
+    "enTitle": "Al-Rayah Mosque",
+    "latitude": 24.48024722,
+    "longitude": 39.60322222,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q19728965",
+    "arTitle": "مسجد بني حارثة",
+    "enTitle": "Bani Harithah Mosque",
+    "latitude": 24.49189167,
+    "longitude": 39.60973611,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20422519",
+    "arTitle": "مسجد بنو أنيف",
+    "enTitle": null,
+    "latitude": 24.43568056,
+    "longitude": 39.61555,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20424872",
+    "arTitle": "مسجد أبي بن كعب",
+    "enTitle": null,
+    "latitude": 24.5427089,
+    "longitude": 39.6860893,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20424977",
+    "arTitle": "مسجد الشافعي",
+    "enTitle": "Al-Shafi'i Mosque",
+    "latitude": 21.486111111,
+    "longitude": 39.1875,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425015",
+    "arTitle": "مسجد القبب (أبو عريش)",
+    "enTitle": null,
+    "latitude": 16.966502,
+    "longitude": 42.829621,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425033",
+    "arTitle": "مسجد المعمار",
+    "enTitle": "Al-Mi'mar Mosque",
+    "latitude": 21.484330555,
+    "longitude": 39.186708333,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425069",
+    "arTitle": "مسجد بني زريق",
+    "enTitle": null,
+    "latitude": 24.46664722,
+    "longitude": 39.60809722,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425073",
+    "arTitle": "مسجد بني عبد الأشهل",
+    "enTitle": null,
+    "latitude": 24.470853,
+    "longitude": 39.623,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425096",
+    "arTitle": "مسجد جامعة الملك فهد للبترول والمعادن",
+    "enTitle": null,
+    "latitude": 26.3076,
+    "longitude": 50.1424,
+    "region": "المنطقة الشرقية",
+    "admin": "الظهران",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425167",
+    "arTitle": "مسجد عكاش",
+    "enTitle": null,
+    "latitude": 21.4842,
+    "longitude": 39.1848,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q20425176",
+    "arTitle": "مسجد عينين",
+    "enTitle": null,
+    "latitude": 24.50161389,
+    "longitude": 39.612625,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q22689910",
+    "arTitle": "مسجد التوبة (تبوك)",
+    "enTitle": null,
+    "latitude": 28.38888889,
+    "longitude": 36.5575,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q25550010",
+    "arTitle": "المشعر الحرام",
+    "enTitle": "Al-Mash'ar Al-Haram",
+    "latitude": 21.386111111,
+    "longitude": 39.912222222,
+    "region": "منطقة مكة المكرمة",
+    "admin": "مزدلفة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q52823962",
+    "arTitle": "مسجد الدرع",
+    "enTitle": "Al-Deraa Mosque",
+    "latitude": 24.489166666,
+    "longitude": 39.608611111,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q65069828",
+    "arTitle": "جامع مركز الملك عبد الله المالي",
+    "enTitle": "KAFD Grand Mosque",
+    "latitude": 24.7613125,
+    "longitude": 46.6390625,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q79354137",
+    "arTitle": "جامع سيد الشهداء",
+    "enTitle": "Sayyid Ash-Shuhada Mosque",
+    "latitude": 24.503516666,
+    "longitude": 39.612716666,
+    "region": "منطقة المدينة المنورة",
+    "admin": "المدينة المنورة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q99423059",
+    "arTitle": "مسجد الأمير منصور",
+    "enTitle": null,
+    "latitude": 24.6351253,
+    "longitude": 46.7112756,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q113177878",
+    "arTitle": "مسجد الحزيمي",
+    "enTitle": null,
+    "latitude": 22.292037,
+    "longitude": 46.732961,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الأفلاج",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q119699845",
+    "arTitle": "مسجد الأشراف",
+    "enTitle": null,
+    "latitude": 26.225990093,
+    "longitude": 36.458728345,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122263817",
+    "arTitle": "مسجد الحصن الأسفل",
+    "enTitle": null,
+    "latitude": 18.196744343,
+    "longitude": 42.540997402,
+    "region": null,
+    "admin": "Asir Province",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122271020",
+    "arTitle": "مسجد الحوزة",
+    "enTitle": null,
+    "latitude": 17.662457749,
+    "longitude": 43.507502088,
+    "region": null,
+    "admin": "Asir Province",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q122305753",
+    "arTitle": "مسجد سدوان",
+    "enTitle": null,
+    "latitude": 18.879769624,
+    "longitude": 42.216651033,
+    "region": null,
+    "admin": "Asir Province",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q125481136",
+    "arTitle": "جامع مطار الملك خالد",
+    "enTitle": "King Khalid Airport Mosque",
+    "latitude": 24.9588,
+    "longitude": 46.7014,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q125821411",
+    "arTitle": "مسجد عبد العزيز عبد الله شربتلي",
+    "enTitle": "Abdulaziz Abdullah Sharbatly Mosque",
+    "latitude": 21.75302,
+    "longitude": 39.17536,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q127394239",
+    "arTitle": "مسجد الملك عبد الله",
+    "enTitle": "King Abdullah Mosque",
+    "latitude": 24.7113,
+    "longitude": 46.6744,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q131125164",
+    "arTitle": "مسجد سلام",
+    "enTitle": "Salam Mosque",
+    "latitude": 24.62124,
+    "longitude": 46.7088,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q131437865",
+    "arTitle": "جامع حي السفارات الكبير",
+    "enTitle": "Hayy Assafarat Grand Mosque",
+    "latitude": 24.681944444,
+    "longitude": 46.623055555,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q131686598",
+    "arTitle": "مسجد الأميرة لطيفة بنت سلطان",
+    "enTitle": "Princess Latifa bint Sultan Mosque",
+    "latitude": 24.719166666,
+    "longitude": 46.658611111,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q131686934",
+    "arTitle": "مسجد الملك عبد العزيز (الرياض)",
+    "enTitle": "King Abdulaziz Mosque (Riyadh)",
+    "latitude": 24.645555555,
+    "longitude": 46.709166666,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q131686938",
+    "arTitle": "مسجد المدي",
+    "enTitle": "Al Madi Mosque",
+    "latitude": 24.6475,
+    "longitude": 46.7123,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q135831075",
+    "arTitle": "مضيف آل الصدر",
+    "enTitle": null,
+    "latitude": 32.0066587,
+    "longitude": 44.3339733,
+    "region": null,
+    "admin": "النجف",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q138124535",
+    "arTitle": "مسجد الحديبية",
+    "enTitle": null,
+    "latitude": 21.4232011,
+    "longitude": 39.6320378,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": true,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q138496308",
+    "arTitle": "مسجد راتج",
+    "enTitle": null,
+    "latitude": 24.483370624,
+    "longitude": 39.604320663,
+    "region": "منطقة المدينة المنورة",
+    "admin": "منطقة المدينة المنورة",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q140076687",
+    "arTitle": "الجامع الكبير (الدرعية)",
+    "enTitle": "Al-Jami'u Al-Kabeer",
+    "latitude": 24.722828,
+    "longitude": 46.600238255,
+    "region": "منطقة الرياض",
+    "admin": "الرياض",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q140089243",
+    "arTitle": "مسجد التابوت",
+    "enTitle": null,
+    "latitude": 16.703595914,
+    "longitude": 42.1218523,
+    "region": "منطقة جازان",
+    "admin": "منطقة جازان",
+    "hasImage": false,
+    "kinds": [
+      "mosque"
+    ]
+  },
+  {
+    "wikidata": "Q12215573",
+    "arTitle": "سد السبعين",
+    "enTitle": null,
+    "latitude": 25.61071821,
+    "longitude": 45.553189832,
+    "region": "منطقة الرياض",
+    "admin": "محافظة الرياض",
+    "hasImage": false,
+    "kinds": [
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q118311853",
+    "arTitle": "محطة القاع",
+    "enTitle": null,
+    "latitude": 29.760385354,
+    "longitude": 43.630018619,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q118404908",
+    "arTitle": "محطة الشاحوف",
+    "enTitle": null,
+    "latitude": 29.264264377,
+    "longitude": 43.535861342,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q118434218",
+    "arTitle": "بركة الشيحيات",
+    "enTitle": null,
+    "latitude": 29.094401241,
+    "longitude": 43.473491342,
+    "region": null,
+    "admin": null,
+    "hasImage": false,
+    "kinds": [
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q119921314",
+    "arTitle": "سوق الهجلة",
+    "enTitle": null,
+    "latitude": 21.273517465,
+    "longitude": 40.408823755,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "historic site",
+      "heritage site",
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q240426",
+    "arTitle": "نافورة الملك فهد",
+    "enTitle": "King Fahd's Fountain",
+    "latitude": 21.515556,
+    "longitude": 39.145,
+    "region": "منطقة مكة المكرمة",
+    "admin": "جدة",
+    "hasImage": true,
+    "kinds": [
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q20396498",
+    "arTitle": "قصر الصانع",
+    "enTitle": null,
+    "latitude": 26.774327453,
+    "longitude": 37.944665384,
+    "region": null,
+    "admin": null,
+    "hasImage": true,
+    "kinds": [
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q20403473",
+    "arTitle": "القصر الفريد",
+    "enTitle": "Qasr al-Farid",
+    "latitude": 26.77397,
+    "longitude": 37.96122,
+    "region": "منطقة المدينة المنورة",
+    "admin": "العُـلا",
+    "hasImage": true,
+    "kinds": [
+      "monument"
+    ]
+  },
+  {
+    "wikidata": "Q24951758",
+    "arTitle": "بوابة مكة",
+    "enTitle": "Mecca Gate",
+    "latitude": 21.362361111,
+    "longitude": 39.666722222,
+    "region": "منطقة مكة المكرمة",
+    "admin": "منطقة مكة المكرمة",
+    "hasImage": false,
+    "kinds": [
+      "monument"
+    ]
+  }
+]

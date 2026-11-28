@@ -1,0 +1,2329 @@
+[
+  {
+    "id": "aja-and-salma-mountains",
+    "name": "قلعة أجا وسلمى",
+    "oldImage": "/landmarks/aja-and-salma-mountains.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "al-bassam-heritage-house",
+    "name": "بيت البسام التراثي",
+    "oldImage": "/landmarks/al-bassam-heritage-house.jpg",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "al-dosariyah-castle",
+    "name": "قلعة الدوسرية",
+    "oldImage": "/landmarks/al-dosariyah-castle.jpg",
+    "file": "Zabalcastle1.jpg",
+    "wiki": "ar:قلعة الدوسرية",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Zabalcastle1.jpg/1280px-Zabalcastle1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3500,
+    "height": 2343,
+    "author": "saudipics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zabalcastle1.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed photo that clearly captures the historic castle perched on a rocky hill against a vibrant blue sky."
+    },
+    "status": "review",
+    "use": false,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "قلعة_الدوسرية.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The image clearly shows a historic fortress structure on a hill, but the quality is very low due to heavy grain, blurriness, and poor lighting."
+        }
+      },
+      {
+        "file": "قلعة_الدوسرية_1.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The historical castle structure is clearly visible and identifiable, but the photo suffers from low resolution, heavy grain, poor lighting, and distracting modern elements like the electricity pylon."
+        }
+      }
+    ],
+    "reason": "reviewed: the photo is of Za'abal Castle in Sakaka, not this castle"
+  },
+  {
+    "id": "al-jum-ah-mosque",
+    "name": "مسجد الجمعة",
+    "oldImage": "/landmarks/al-jum-ah-mosque.webp",
+    "file": "Masjid_Jum'ah.jpg",
+    "wiki": "ar:مسجد الجمعة",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Masjid_Jum%27ah.jpg/1280px-Masjid_Jum%27ah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1627,
+    "height": 1071,
+    "author": "Imam Khairul Annas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Jum%27ah.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Clear and well-composed photo of the white mosque with its dome and minaret against a blue sky, suitable for a candidate banner."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "Al-Aqsa_6.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows the Dome of the Rock in Jerusalem, not the Al-Jum'ah Mosque in Medina."
+        }
+      },
+      {
+        "file": "Kaaba_in_macca.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo depicts the Masjid al-Haram and the Kaaba in Mecca, not the Al-Jum'ah Mosque in Medina."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-marjan-island",
+    "name": "جزيرة المرجان",
+    "oldImage": "/landmarks/al-marjan-island.jpg",
+    "file": "جزيرة_المرجان_-_panoramio_(2).jpg",
+    "wiki": null,
+    "distanceKm": 0.6,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86_-_panoramio_%282%29.jpg/1280px-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4272,
+    "height": 2848,
+    "author": "AAlsaiad",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86_-_panoramio_(2).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Clear and well-composed photo showing the distinctive rocky seawall and streetlights of Al Marjan Island, though it lacks vibrant colors or dynamic composition typical of top-tier tourist banners."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "Saudi_Arabia_Topography.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a topographical map of the Arabian Peninsula rather than a photograph of the Al Marjan Island landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-mousokaf-traditional-market",
+    "name": "سوق المسوكف الشعبي",
+    "oldImage": "/landmarks/al-mousokaf-traditional-market.jpg",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "al-muftaha-village",
+    "name": "قرية المفتاحة",
+    "oldImage": "/landmarks/al-muftaha-village.webp",
+    "file": "المفتاحة1.jpg",
+    "wiki": "ar:قرية المفتاحة",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A91.jpg/1280px-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4496,
+    "height": 3000,
+    "author": "Heritage Commission",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A91.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and well-composed photo clearly showing the traditional Asir architecture characteristic of Al-Muftaha Village, though a digital timestamp slightly detracts from its aesthetic appeal as a banner."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "المفتاحة.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows the Northern Arabian Society for Cultural Activities building with clear signage, but this is a different landmark than Al-Muftaha Village."
+        }
+      },
+      {
+        "file": "SuezCanalKantara.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a historical engraving of boats in a canal, not a photo of Al-Muftaha Village in Abha."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-nakheel-park-arar",
+    "name": "منتزه وحديقة النخيل",
+    "oldImage": "/landmarks/al-nakheel-park-arar.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "al-qarah-mountain",
+    "name": "جبل القارة",
+    "oldImage": "/landmarks/al-qarah-mountain.webp",
+    "status": "none",
+    "use": false,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "جبل_القارةW5311.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image depicts an illuminated walkway through rock formations, likely at a different location such as AlUla, rather than the natural mountain landscape of Al-Qarah in Al-Ahsa."
+        }
+      },
+      {
+        "file": "Al-Qarah_Mountain,_Saudi_Arabia.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows rock formations with installed mirrors and street lamps, indicating a man-made tourist installation rather than the natural Al-Qarah Mountain landmark."
+        }
+      },
+      {
+        "file": "ساحة_جبل_القارة_-_panoramio.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The photo shows the characteristic rock formations of Al-Qarah Mountain but is a low-resolution snapshot with a distracting date stamp and poor composition that focuses more on foreground grass than the landmark itself."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-shafa",
+    "name": "الشفا",
+    "oldImage": "/landmarks/al-shafa.jpg",
+    "file": "Alshafa02.JPG",
+    "wiki": "ar:الشفا",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Alshafa02.JPG/1280px-Alshafa02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "author": "Ziyad Alsufyani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alshafa02.JPG",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 3,
+      "reason": "The photo captures a wide mountainous view consistent with the Al-Shafa area in Taif, but the image quality is somewhat hazy and lacks the sharpness and vibrant composition expected of a high-quality tourist banner."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 6,
+    "rejected": [
+      {
+        "file": "Sunflower_in_Alshafa_Taif_Saudi_Arabia.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo is a close-up of a yellow flower that does not depict the mountainous landscape or scenic views associated with Al-Shafa."
+        }
+      },
+      {
+        "file": "Travel_icon-ar.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a graphic illustration of a suitcase rather than a photograph of the natural mountain landmark."
+        }
+      },
+      {
+        "file": "الشفا_-_panoramio.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The photo shows a close-up of a tree that is characteristic of the region, but it lacks the wide scenic composition needed to represent the landmark's natural views effectively."
+        }
+      },
+      {
+        "file": "مطل_الشفا_-_panoramio.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The image depicts a misty mountain landscape consistent with the description, but the heavy haze, low contrast, and visible noise significantly reduce its visual appeal and sharpness for a candidate banner."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-tan-im-mosque",
+    "name": "مسجد التنعيم",
+    "oldImage": "/landmarks/al-tan-im-mosque.jpg",
+    "file": "Masjid_Aisha_(1).jpg",
+    "wiki": "ar:مسجد التنعيم",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Masjid_Aisha_%281%29.jpg/1280px-Masjid_Aisha_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 2448,
+    "author": "Imam Khairul Annas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Aisha_(1).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the Al-Tan'im Mosque with its distinctive architecture and minarets, though the wide-angle perspective from across the street is slightly distant for an ideal candidate banner."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 5,
+    "rejected": [
+      {
+        "file": "La_mecque_pelerinage-ar.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a schematic diagram or map illustrating Hajj rituals rather than a photograph of the Al-Tan'im Mosque landmark."
+        }
+      },
+      {
+        "file": "Masjid_Tan'im_(Umroh_Ramadhan_2023)-5.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The photo shows a water station (Miyah Mubarak) with pilgrims, not the Al-Tan'im Mosque itself, and the framing is cluttered with people in the foreground."
+        }
+      }
+    ]
+  },
+  {
+    "id": "al-ukhdud-archaeological-site",
+    "name": "الأخدود الأثري",
+    "oldImage": "/landmarks/al-ukhdud-archaeological-site.png",
+    "file": "Site_of_al-Ukhdud,_Najran_(22).jpg",
+    "wiki": null,
+    "distanceKm": 0.4,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Site_of_al-Ukhdud%2C_Najran_%2822%29.jpg/1280px-Site_of_al-Ukhdud%2C_Najran_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 2268,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Site_of_al-Ukhdud,_Najran_(22).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Clear and sharp photo of ancient stone masonry with inscriptions, effectively showcasing the archaeological details of the site."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": []
+  },
+  {
+    "id": "al-zal-market",
+    "name": "سوق الزل",
+    "oldImage": "/landmarks/al-zal-market.webp",
+    "file": "Incense_souk_in_downtown_Riyadh_(12754047044).jpg",
+    "wiki": "ar:سوق الزل",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg/1280px-Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5180,
+    "height": 3873,
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incense_souk_in_downtown_Riyadh_(12754047044).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A well-composed, atmospheric shot that clearly captures the traditional market ambiance and cultural details, though lighting conditions are slightly mixed."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 1,
+    "rejected": []
+  },
+  {
+    "id": "alula-oasis",
+    "name": "واحة العلا",
+    "oldImage": "/landmarks/alula-oasis.jpg",
+    "file": "Al_Ula_(6748577917).jpg",
+    "wiki": "en:Al-Ula",
+    "distanceKm": 2.1,
+    "via": "wikipedia-search",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Al_Ula_%286748577917%29.jpg/1280px-Al_Ula_%286748577917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4608,
+    "height": 3072,
+    "author": "Sammy Six",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ula_(6748577917).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed panoramic shot clearly showing the AlUla oasis nestled among historic rock formations and the town, matching the description perfectly."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": []
+  },
+  {
+    "id": "alula-old-town",
+    "name": "البلدة القديمة بالعلا",
+    "oldImage": "/landmarks/alula-old-town.webp",
+    "file": "Al-Ula_Old_Town_2021.jpg",
+    "wiki": null,
+    "distanceKm": 0,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Al-Ula_Old_Town_2021.jpg/1280px-Al-Ula_Old_Town_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Ula_Old_Town_2021.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed wide shot that clearly showcases the distinctive mud-brick architecture of AlUla Old Town against its natural landscape."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": []
+  },
+  {
+    "id": "asir-mountains",
+    "name": "جبال عسير (السودة)",
+    "oldImage": "/landmarks/asir-mountains.png",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "boulevard-city",
+    "name": "بوليفارد سيتي",
+    "oldImage": "/landmarks/boulevard-city.jpg",
+    "file": "The_Boulevard_Riyadh_-_2021.jpg",
+    "wiki": "en:Boulevard City",
+    "distanceKm": 2.2,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/The_Boulevard_Riyadh_-_2021.jpg/1280px-The_Boulevard_Riyadh_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3024,
+    "height": 3024,
+    "author": "Slayym",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Boulevard_Riyadh_-_2021.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and well-composed photo effectively showcasing the modern architecture and vibrant atmosphere of the boulevard, though slightly lacking in dramatic lighting."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 2,
+    "rejected": []
+  },
+  {
+    "id": "buraidah-museum",
+    "name": "متحف بريدة",
+    "oldImage": "/landmarks/buraidah-museum.jpg",
+    "file": "متحف_بريدة.jpg",
+    "wiki": "ar:متحف بريدة",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "author": "اكتشف القصيم",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the Buraidah Museum with its distinctive architecture and signage, though the composition is slightly angled and dominated by foreground road elements."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 2,
+    "rejected": [
+      {
+        "file": "Buraidah_Water_Tower.jpeg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows a water tower, not the Buraidah Museum building or its exhibits."
+        }
+      }
+    ]
+  },
+  {
+    "id": "buraidah-tower",
+    "name": "برج بريدة",
+    "oldImage": "/landmarks/buraidah-tower.webp",
+    "file": "Buraidah_Water_Tower.jpeg",
+    "wiki": null,
+    "distanceKm": 0.1,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Buraidah_Water_Tower.jpeg/1280px-Buraidah_Water_Tower.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2114,
+    "height": 3113,
+    "author": "Slayym",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buraidah_Water_Tower.jpeg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive Buraidah Tower landmark with good composition and lighting, though the foreground fence slightly detracts from the aesthetic."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 2,
+    "rejected": [
+      {
+        "file": "متحف_بريدة.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo shows the Buraidah Museum (as indicated by the sign 'متحف مدينة بريدة'), not the Buraidah Tower."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dadan",
+    "name": "دادان",
+    "oldImage": "/landmarks/dadan.jpg",
+    "file": "Ancient_site_of_Dadan_at_al-Ula,_1st_millenium_BCE,_Saudi_Arabia_4.jpg",
+    "wiki": null,
+    "distanceKm": 0.1,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ancient_site_of_Dadan_at_al-Ula%2C_1st_millenium_BCE%2C_Saudi_Arabia_4.jpg/1280px-Ancient_site_of_Dadan_at_al-Ula%2C_1st_millenium_BCE%2C_Saudi_Arabia_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_site_of_Dadan_at_al-Ula,_1st_millenium_BCE,_Saudi_Arabia_4.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear, well-composed landscape photo showing the distinctive rock formations and ancient stone ruins of Dadan in AlUla."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "Al-Khazneh,_Petra,_Jordan.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 5,
+          "reason": "The image shows the famous Al-Khazneh (The Treasury) in Petra, Jordan, not the Dadan landmark in AlUla, Saudi Arabia."
+        }
+      }
+    ]
+  },
+  {
+    "id": "diriyah",
+    "name": "الدرعية (At-Turaif District)",
+    "oldImage": "/landmarks/diriyah.png",
+    "file": "At-Turaif_District_in_ad-Dir'iyah_(6).jpg",
+    "wiki": null,
+    "distanceKm": 0.3,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/At-Turaif_District_in_ad-Dir%27iyah_%286%29.jpg/1280px-At-Turaif_District_in_ad-Dir%27iyah_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(6).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly displays the distinctive mud-brick architecture and triangular nesting holes characteristic of At-Turaif District, with good lighting and composition suitable for a candidate banner."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": []
+  },
+  {
+    "id": "diriyah-gate",
+    "name": "بوابة الدرعية",
+    "oldImage": "/landmarks/diriyah-gate.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 6,
+    "rejected": [
+      {
+        "file": "Diriyah_Gate_(2021).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image displays general mud-brick architecture of Diriyah but does not feature the specific modern structure known as Diriyah Gate."
+        }
+      },
+      {
+        "file": "Economy.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image displays a cash register, currency symbols, and a financial chart, bearing no resemblance to the Diriyah Gate landmark."
+        }
+      },
+      {
+        "file": "Travel_icon-ar.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a digital illustration of a suitcase with Arabic text, not a photograph of the Diriyah Gate landmark."
+        }
+      },
+      {
+        "file": "사우디_리야드_유적(Old_diriyah)_-_panoramio_-_우한길(HK_Woo).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows traditional mud architecture typical of the region but does not depict the specific modern 'Diriyah Gate' landmark structure."
+        }
+      },
+      {
+        "file": "사우디_리야드_유적(Old_diriyah)_-_panoramio_-_우한길(HK_Woo)_(1).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image shows a narrow alleyway within an old mud-brick settlement rather than the specific architectural landmark known as Diriyah Gate."
+        }
+      },
+      {
+        "file": "사우디_리야드_유적(Old_diriyah)_-_panoramio_-_우한길(HK_Woo)_(4).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image shows a narrow, unfinished mud-brick alleyway under construction rather than the main architectural landmark or gate structure."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dumat-al-jandal-lake",
+    "name": "بحيرة دومة الجندل",
+    "oldImage": "/landmarks/dumat-al-jandal-lake.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 1,
+    "rejected": [
+      {
+        "file": "Walden_Pond,_Massachusetts_on_June_27,_2012.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image depicts a temperate lake surrounded by dense green deciduous and coniferous trees, which contradicts the arid desert landscape of Dumat Al-Jandal in Saudi Arabia."
+        }
+      }
+    ]
+  },
+  {
+    "id": "edge-of-world",
+    "name": "حافة العالم (Edge of the World)",
+    "oldImage": "/landmarks/edge-of-world.png",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "elephant-rock",
+    "name": "صخرة الفيل",
+    "oldImage": "/landmarks/elephant-rock.webp",
+    "file": "Elephant_rock,_Al-'Ula.jpg",
+    "wiki": "en:Elephant Rock (Saudi Arabia)",
+    "distanceKm": 0,
+    "via": "wikipedia-search",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Elephant_rock%2C_Al-%27Ula.jpg/1280px-Elephant_rock%2C_Al-%27Ula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3888,
+    "author": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_rock,_Al-%27Ula.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed photo clearly showing the distinctive elephant-shaped rock formation against a blue sky."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": []
+  },
+  {
+    "id": "faisaliah-tower",
+    "name": "برج الفيصلية",
+    "oldImage": "/landmarks/faisaliah-tower.png",
+    "file": "Al_faisliyah_center_(458038211).jpg",
+    "wiki": "ar:برج الفيصلية",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Al_faisliyah_center_%28458038211%29.jpg/1280px-Al_faisliyah_center_%28458038211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2448,
+    "height": 3264,
+    "author": "Jon Rawlinson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_faisliyah_center_(458038211).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive gold sphere and spire of the Al Faisaliah Tower, though the framing is slightly obstructed by a building on the left."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "Lookin_down_from_the_dome_restaurant_(458038237)_(2).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows an interior view from a high-rise restaurant looking down, but does not depict the exterior of the Faisaliah Tower or its distinctive golden top."
+        }
+      }
+    ]
+  },
+  {
+    "id": "fakieh-aquarium",
+    "name": "فقيه أكواريوم",
+    "oldImage": "/landmarks/fakieh-aquarium.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "farasan-island-beach",
+    "name": "شاطئ جزيرة فرسان",
+    "oldImage": "/landmarks/farasan-island-beach.webp",
+    "status": "none",
+    "use": false,
+    "judged": 1,
+    "rejected": [
+      {
+        "file": "Al-Rifai_House_2021.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image displays an ornate architectural gateway rather than a beach or coastal scenery, which contradicts the landmark name 'Farasan Island Beach'."
+        }
+      }
+    ]
+  },
+  {
+    "id": "farasan-islands",
+    "name": "جزر فرسان",
+    "oldImage": "/landmarks/farasan-islands.avif",
+    "file": "Farasan_Island_3.jpg",
+    "wiki": "en:Farasan Islands",
+    "distanceKm": 10.8,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Farasan_Island_3.jpg/1280px-Farasan_Island_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3213,
+    "height": 1907,
+    "author": "Bandar Yuosef",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farasan_Island_3.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A high-quality, aesthetically pleasing long-exposure landscape photo that perfectly captures the rocky coastline and serene beach environment characteristic of the Farasan Islands."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 8,
+    "rejected": [
+      {
+        "file": "Al-Qandal_Forest,_Farasan_Governorate_in_Saudi_Arabia,_2024.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo is sharp and well-composed, but it depicts a mangrove forest rather than the sandy beaches and open sea described for the Farasan Islands landmark."
+        }
+      },
+      {
+        "file": "Al-Rifai_House_2021.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo shows an ornate architectural gate rather than the beaches and marine environment described for the Farasan Islands landmark."
+        }
+      },
+      {
+        "file": "800px-LocationIndianOcean.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a map of the Indian Ocean rather than a photo of the Farasan Islands landmark."
+        }
+      },
+      {
+        "file": "Anthia_goldfish.JPG",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows underwater marine life and coral rather than the specific landmark or its recognizable coastal environment."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hira-cave",
+    "name": "غار حراء",
+    "oldImage": "/landmarks/hira-cave.webp",
+    "file": "Jabbal_An-Nour_(2024).jpg",
+    "wiki": "en:Jabal al-Nour",
+    "distanceKm": 0.2,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Jabbal_An-Nour_%282024%29.jpg/1280px-Jabbal_An-Nour_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "author": "Kaliper1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabbal_An-Nour_(2024).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Clear and well-composed wide shot of Jabal al-Nour showing the cave entrance and access path, though foreground elements like the road and power lines slightly distract from the natural landmark."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "Baha_1308_IMG_4250.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows a mountainous landscape with a river valley that does not resemble the arid terrain of Jabal al-Nour in Mecca, making it unrecognizable as Hira Cave."
+        }
+      },
+      {
+        "file": "Balcony_Walk,_Jebel_Shams,_Oman_(36729358660).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image depicts a generic deep canyon with steep cliffs that does not resemble the specific appearance of Hira Cave on Jabal al-Nour, and lacks any identifying features or signage."
+        }
+      },
+      {
+        "file": "Great_Mosque_of_Mecca1.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows the Grand Mosque (Masjid al-Haram) and the Kaaba, not Hira Cave on Jabal al-Nour."
+        }
+      }
+    ],
+    "reason": "reviewed: Jabal al-Nour, where Hira cave is"
+  },
+  {
+    "id": "ibrahim-palace",
+    "name": "قصر إبراهيم",
+    "oldImage": "/landmarks/ibrahim-palace.jpg",
+    "file": "DSC_0260بيت_السبيعي1.jpg",
+    "wiki": "ar:قصر إبراهيم",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DSC_0260%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D8%B9%D9%8A1.jpg/1280px-DSC_0260%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D8%B9%D9%8A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4496,
+    "height": 3000,
+    "author": "Heritage Commission",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0260%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D8%B9%D9%8A1.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and clear photo of the landmark with visible signage, though the foreground is dominated by empty pavement and power lines slightly detract from the composition."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "Bosphore_-_Forteresse_Rumeli_Hisari.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image shows the Rumeli Fortress in Istanbul, Turkey (indicated by the Turkish flag and seaside location), not the Ibrahim Palace in Al-Ahsa, Saudi Arabia."
+        }
+      },
+      {
+        "file": "Madain_Saleh_(6730299351).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 5,
+          "reason": "The image shows a rock-cut tomb in Al-Ula (likely Qasr al-Farid), which is a different landmark from Ibrahim Palace in Al-Ahsa."
+        }
+      }
+    ]
+  },
+  {
+    "id": "jabal-al-banat",
+    "name": "جبل البنات",
+    "oldImage": "/landmarks/jabal-al-banat.jpg",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "jabal-al-hada",
+    "name": "جبل الهدا",
+    "oldImage": "/landmarks/jabal-al-hada.png",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "jabal-al-nour",
+    "name": "جبل النور",
+    "oldImage": "/landmarks/jabal-al-nour.webp",
+    "file": "جبل_النور_مكة.jpg",
+    "wiki": "ar:جبل النور",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%86%D9%88%D8%B1_%D9%85%D9%83%D8%A9.jpg/1280px-%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%86%D9%88%D8%B1_%D9%85%D9%83%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4458,
+    "height": 2899,
+    "author": "Unknown",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%86%D9%88%D8%B1_%D9%85%D9%83%D8%A9.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive peak of Jabal Al-Nour rising above the city of Mecca with good composition, though atmospheric haze slightly reduces sharpness."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 8,
+    "rejected": [
+      {
+        "file": "Al-Kadhimiya_Mosque,_Kadhmain_Shrine.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image displays a illuminated mosque with golden domes and minarets at dusk, not the natural mountain landmark Jabal Al-Nor."
+        }
+      }
+    ]
+  },
+  {
+    "id": "jabal-ikmah",
+    "name": "جبل عكمة",
+    "oldImage": "/landmarks/jabal-ikmah.jpg",
+    "file": "Jabal_Ikmah,_ancient_Arabian_rock_art_and_inscription_site;_1st_millenium_BCE;_al-Ula,_Saudi_Arabia_(8).jpg",
+    "wiki": "en:Jabal Ikmah",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jabal_Ikmah%2C_ancient_Arabian_rock_art_and_inscription_site%3B_1st_millenium_BCE%3B_al-Ula%2C_Saudi_Arabia_%288%29.jpg/1280px-Jabal_Ikmah%2C_ancient_Arabian_rock_art_and_inscription_site%3B_1st_millenium_BCE%3B_al-Ula%2C_Saudi_Arabia_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabal_Ikmah,_ancient_Arabian_rock_art_and_inscription_site;_1st_millenium_BCE;_al-Ula,_Saudi_Arabia_(8).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly displays the ancient rock inscriptions characteristic of Jabal Ikmah with good sharpness and detail, though it lacks a wide landscape context."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "The_Matterhorn_as_seen_from_Zermatt.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image shows a snow-covered alpine peak (likely the Matterhorn) with green vegetation, which is geographically and visually inconsistent with the arid, rocky landscape of Jabal Ikmah in Saudi Arabia."
+        }
+      },
+      {
+        "file": "Baha_1308_IMG_4250.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image depicts a mountainous landscape with a river valley that resembles regions like Oman or Yemen rather than the arid rocky terrain of Jabal Ikmah in AlUla, and lacks visible inscriptions."
+        }
+      }
+    ]
+  },
+  {
+    "id": "jabal-thawr",
+    "name": "جبل ثور",
+    "oldImage": "/landmarks/jabal-thawr.webp",
+    "file": "Jabbal_An-Nour_(2024).jpg",
+    "wiki": "en:Jabal al-Nour",
+    "distanceKm": 9.1,
+    "via": "wikipedia-search",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Jabbal_An-Nour_%282024%29.jpg/1280px-Jabbal_An-Nour_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "author": "Kaliper1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabbal_An-Nour_(2024).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear, well-lit photo of the mountain featuring the distinct tunnel entrance to Cave Thawr, though power lines slightly obstruct the view."
+    },
+    "status": "review",
+    "use": false,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "Baha_1308_IMG_4250.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image depicts a mountainous landscape with a river valley that does not match the known rocky, arid topography of Jabal Thawr near Mecca."
+        }
+      },
+      {
+        "file": "Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image displays massive, snow-covered Himalayan peaks with glaciers, which is geographically inconsistent with the arid, rocky landscape of Jabal Thawr near Mecca."
+        }
+      }
+    ],
+    "reason": "reviewed: the photo is of Jabal al-Nour, not Jabal Thawr"
+  },
+  {
+    "id": "jax-district",
+    "name": "حي جاكس",
+    "oldImage": "/landmarks/jax-district.webp",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "jazan-heritage-village",
+    "name": "القرية التراثية بجازان",
+    "oldImage": "/landmarks/jazan-heritage-village.png",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "jeddah-historic",
+    "name": "جدة التاريخية (البلد)",
+    "oldImage": "/landmarks/jeddah-historic.png",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "jubbah-rock-art",
+    "name": "جبة الصخرية",
+    "oldImage": "/landmarks/jubbah-rock-art.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "JUBBAH_17.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows an information sign describing the landmark rather than a direct photograph of the Jubbah Rock Art site itself."
+        }
+      },
+      {
+        "file": "JUBBAH_14.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows an information sign and wooden displays rather than the actual rock art landmark itself."
+        }
+      },
+      {
+        "file": "JUBBAH_05.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image depicts an indoor gathering with people and fruit trays in a decorated room, showing no rock art or archaeological features."
+        }
+      }
+    ]
+  },
+  {
+    "id": "khobar-corniche",
+    "name": "كورنيش الخبر",
+    "oldImage": "/landmarks/khobar-corniche.webp",
+    "file": "Khobar_water_tower.jpg",
+    "wiki": "en:Khobar",
+    "distanceKm": 2.8,
+    "via": "wikipedia-search",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Khobar_water_tower.jpg/1280px-Khobar_water_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5812,
+    "height": 3968,
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khobar_water_tower.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed photo of the iconic Khobar Tower landmark clearly visible against a clear sky and sea."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "A_man_fishing_on_Al_Khobar_beach.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows a generic fishing silhouette at sunset without any distinctive features of the Khobar Corniche to make the location recognizable."
+        }
+      }
+    ]
+  },
+  {
+    "id": "king-abdulaziz-center-for-world-culture-ithra",
+    "name": "مركز الملك عبدالعزيز الثقافي العالمي (إثراء)",
+    "oldImage": "/landmarks/king-abdulaziz-center-for-world-culture-ithra.webp",
+    "file": "King_Abdulaziz_Center_for_World_Culture_(Ithra)_(cropped).png",
+    "wiki": "en:King Abdulaziz Center for World Culture",
+    "distanceKm": 0.1,
+    "via": "wikipedia-search",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/King_Abdulaziz_Center_for_World_Culture_%28Ithra%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1067,
+    "height": 1505,
+    "author": "Ali Lajami",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Abdulaziz_Center_for_World_Culture_(Ithra)_(cropped).png",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed architectural photograph that clearly showcases the distinctive organic forms and textured facade of Ithra against a soft sky."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 4,
+    "rejected": []
+  },
+  {
+    "id": "king-abdulaziz-historical-center",
+    "name": "المركز التاريخي للملك عبدالعزيز",
+    "oldImage": "/landmarks/king-abdulaziz-historical-center.jpg",
+    "file": "Abdulaziz_Historical_Centre_(12754057394).jpg",
+    "wiki": "en:King Abdulaziz Historical Center",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Abdulaziz_Historical_Centre_%2812754057394%29.jpg/1280px-Abdulaziz_Historical_Centre_%2812754057394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4600,
+    "height": 3261,
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdulaziz_Historical_Centre_(12754057394).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive architecture of the King Abdulaziz Historical Center, but the composition is dominated by a parking lot and cars rather than focusing purely on the landmark."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 4,
+    "rejected": []
+  },
+  {
+    "id": "king-abdullah-financial-district",
+    "name": "مركز الملك عبدالله المالي",
+    "oldImage": "/landmarks/king-abdullah-financial-district.jpg",
+    "file": "KAFD_metro_station_2025.jpg",
+    "wiki": "en:King Abdullah Financial District",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/KAFD_metro_station_2025.jpg/1280px-KAFD_metro_station_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5753,
+    "height": 3918,
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAFD_metro_station_2025.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed night shot showcasing the distinctive modern architecture and lighting of the King Abdullah Financial District."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "KAFD駅のホーム（ブルーライン）.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows the interior of a modern metro station platform rather than the exterior architectural landmark or general urban landscape of the King Abdullah Financial District."
+        }
+      },
+      {
+        "file": "Economy.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a generic graphic illustration of financial symbols and a cash register, not a photograph of the King Abdullah Financial District landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "king-abdullah-park",
+    "name": "حديقة الملك عبدالله",
+    "oldImage": "/landmarks/king-abdullah-park.jpg",
+    "file": "King_Abdullah_Park_Riyadh_entrance.jpg",
+    "wiki": "en:King Abdullah Park",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/King_Abdullah_Park_Riyadh_entrance.jpg/1280px-King_Abdullah_Park_Riyadh_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2992,
+    "height": 2992,
+    "author": "Derivator2017",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Abdullah_Park_Riyadh_entrance.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the entrance to King Abdullah Park with visible signage and palm trees, but the night lighting creates high contrast and reflections that slightly reduce overall sharpness."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 6,
+    "rejected": [
+      {
+        "file": "KSP_Landscape.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "This appears to be a digital architectural rendering or artist's concept rather than a real photograph of the landmark."
+        }
+      },
+      {
+        "file": "Secretary_Kerry_Departs_King_Salman's_Family_Home_in_Riyadh_After_Visit_to_Saudi_Arabia_(16537123248).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image depicts a diplomatic visit to a building entrance rather than the King Abdullah Park natural landmark or its recreational features."
+        }
+      },
+      {
+        "file": "President_and_First_Lady_Obama,_With_Saudi_King_Salman,_Shake_Hands_With_Members_of_the_Saudi_Royal_Family.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image depicts an indoor diplomatic meeting between dignitaries rather than the outdoor King Abdullah Park landmark."
+        }
+      },
+      {
+        "file": "Secretary_Pompeo_Meets_With_King_Salman_(43543762390).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image is a clear indoor photo of King Salman meeting a guest, but it depicts a formal event rather than the exterior or landscape of King Abdullah Park."
+        }
+      }
+    ]
+  },
+  {
+    "id": "king-fahd-s-fountain",
+    "name": "نافورة الملك فهد",
+    "oldImage": "/landmarks/king-fahd-fountain.jpg",
+    "file": "King_Fahd’s_Fountain.jpg",
+    "wiki": "en:King Fahd's Fountain",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/King_Fahd%E2%80%99s_Fountain.jpg/1280px-King_Fahd%E2%80%99s_Fountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2336,
+    "height": 3504,
+    "author": "Ferdinand Reus from Arnhem, Holland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Fahd%E2%80%99s_Fountain.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly captures the iconic King Fahd Fountain with its massive illuminated water jet and the distinctive sword-shaped structure at the base, making it easily recognizable as a landmark, though the long exposure creates a soft, misty effect rather than sharp detail."
+    },
+    "status": "ok",
+    "use": false,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "Travel_icon-ar.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a graphic illustration of a suitcase, not a photograph of the King Fahd Fountain or any related landmark."
+        }
+      }
+    ],
+    "reason": "reviewed: blurry"
+  },
+  {
+    "id": "king-salman-park",
+    "name": "حديقة الملك سلمان",
+    "oldImage": "/landmarks/king-salman-park.png",
+    "file": "KSP_Landscape.jpg",
+    "wiki": "en:King Salman Park",
+    "distanceKm": 0.8,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/KSP_Landscape.jpg/1280px-KSP_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5000,
+    "height": 2813,
+    "author": "King Salman Park",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KSP_Landscape.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "It is a clear, high-quality architectural rendering of the park with good composition, though it appears to be a digital visualization rather than a photograph of the built landmark."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 5,
+    "rejected": [
+      {
+        "file": "Earth_from_Space-_Riyadh,_Saudi_Arabia_ESA502576.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a satellite map view of a city rather than a photograph of the specific park landmark."
+        }
+      },
+      {
+        "file": "Riyadh_Air_Base_1966.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a black-and-white satellite or aerial view showing construction outlines rather than a recognizable tourist photo of the landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "kingdom-tower",
+    "name": "برج المملكة",
+    "oldImage": "/landmarks/kingdom-tower.png",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "madain-saleh",
+    "name": "مدائن صالح (الحِجْر)",
+    "oldImage": "/landmarks/madain-saleh.png",
+    "file": "مدائن_صالح_2.jpg",
+    "wiki": null,
+    "distanceKm": 1,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D9%85%D8%AF%D8%A7%D8%A6%D9%86_%D8%B5%D8%A7%D9%84%D8%AD_2.jpg/1280px-%D9%85%D8%AF%D8%A7%D8%A6%D9%86_%D8%B5%D8%A7%D9%84%D8%AD_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 2448,
+    "author": "Imam Khairul Annas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D8%A7%D8%A6%D9%86_%D8%B5%D8%A7%D9%84%D8%AD_2.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the iconic rock-cut tombs of Mada'in Saleh with good sharpness and lighting, though the composition is slightly tilted."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 2,
+    "rejected": []
+  },
+  {
+    "id": "makkah-gate",
+    "name": "باب مكة",
+    "oldImage": "/landmarks/makkah-gate.jpg",
+    "file": "Bab_Makkah_6.jpg",
+    "wiki": null,
+    "distanceKm": 0,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bab_Makkah_6.jpg/1280px-Bab_Makkah_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1152,
+    "author": "Tahir mq",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bab_Makkah_6.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The Makkah Gate is clearly visible and recognizable, though the photo has flat lighting and includes a distracting modern building in the background."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": []
+  },
+  {
+    "id": "marid-castle",
+    "name": "قلعة مارد",
+    "oldImage": "/landmarks/marid-castle.webp",
+    "file": "قلعة_مارد_الأثرية.jpg",
+    "wiki": "en:Marid Castle",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D9%82%D9%84%D8%B9%D8%A9_%D9%85%D8%A7%D8%B1%D8%AF_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9.jpg/1280px-%D9%82%D9%84%D8%B9%D8%A9_%D9%85%D8%A7%D8%B1%D8%AF_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3446,
+    "author": "وكالة الأنباء السعودية",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D9%85%D8%A7%D8%B1%D8%AF_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed photograph clearly showcasing the distinctive mud-brick towers and rocky terrain of Marid Castle under a bright sky."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": []
+  },
+  {
+    "id": "masjid-al-haram",
+    "name": "المسجد الحرام",
+    "oldImage": "/landmarks/masjid-al-haram.jpeg",
+    "file": "A_packed_house_-_Flickr_-_Al_Jazeera_English.jpg",
+    "wiki": "ar:المسجد الحرام",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_packed_house_-_Flickr_-_Al_Jazeera_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "author": "Al Jazeera English",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_packed_house_-_Flickr_-_Al_Jazeera_English.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed aerial night shot that clearly captures the Kaaba, the surrounding mosque architecture, and the massive crowd of pilgrims."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "1018_of_'(The_Gallery_of_Geography,_a_pictorial_and_descriptive_tour_of_the_world.)'_(11284997903).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "This is a schematic floor plan diagram of the Prophet's Mosque, not a photo of Masjid al-Haram, and it depicts a different landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "masmak-fortress",
+    "name": "قصر المصمك",
+    "oldImage": "/landmarks/masmak-fortress.jpg",
+    "file": "Masmak_Fort_(12753717253).jpg",
+    "wiki": "en:Al Masmak Palace",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Masmak_Fort_%2812753717253%29.jpg/1280px-Masmak_Fort_%2812753717253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6016,
+    "height": 4000,
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed photo clearly showing the Masmak Fortress's distinctive towers and walls under a bright blue sky with the Saudi flag."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "Masmak_Citadel,_Riyadh_(14374730992).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows a scale model of the fortress inside a display case rather than the actual landmark itself."
+        }
+      },
+      {
+        "file": "DSC_0260بيت_السبيعي1.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 8,
+          "reason": "The sign on the building identifies it as Al-Suqai Historic Palace, which is a different landmark than Masmak Fortress."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount-uhud",
+    "name": "جبل أحد",
+    "oldImage": "/landmarks/mount-uhud.png",
+    "file": "Jabal-e-Uhud.jpg",
+    "wiki": "en:Mount Uhud",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jabal-e-Uhud.jpg/1280px-Jabal-e-Uhud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "author": "Bintladen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabal-e-Uhud.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive reddish mountains of Mount Uhud in the background behind the plaza and buildings of Medina, with good composition and sharpness."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 8,
+    "rejected": [
+      {
+        "file": "Baha_1308_IMG_4250.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image depicts a lush valley with a river and green vegetation, which is inconsistent with the arid, rocky landscape of Mount Uhud in Medina."
+        }
+      },
+      {
+        "file": "Kaaba_in_macca.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image shows the Kaaba in Mecca, not Mount Uhud in Medina."
+        }
+      },
+      {
+        "file": "Al-Kadhimiya_Mosque,_Kadhmain_Shrine.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 5,
+          "reason": "The photo shows the Prophet's Mosque (Al-Masjid an-Nabawi) with its iconic green and gold domes and minarets, not the natural landmark of Mount Uhud."
+        }
+      }
+    ]
+  },
+  {
+    "id": "murabba-palace",
+    "name": "قصر المربع",
+    "oldImage": "/landmarks/murabba-palace.webp",
+    "file": "Murabba_Palace_(1).jpg",
+    "wiki": "en:Murabba Palace",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Murabba_Palace_%281%29.jpg/1280px-Murabba_Palace_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murabba_Palace_(1).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and well-composed photo showcasing the distinctive textured walls and architecture of Murabba Palace, though the perspective is slightly angled rather than a direct frontal view."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": []
+  },
+  {
+    "id": "naseef-house",
+    "name": "بيت نصيف",
+    "oldImage": "/landmarks/naseef-house.jpg",
+    "file": "Bayt_Nasif,_1872,_old_Jeddah,_Saudi_Arabia_(5)_(50703484406).jpg",
+    "wiki": "en:Nasseef House",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bayt_Nasif%2C_1872%2C_old_Jeddah%2C_Saudi_Arabia_%285%29_%2850703484406%29.jpg/1280px-Bayt_Nasif%2C_1872%2C_old_Jeddah%2C_Saudi_Arabia_%285%29_%2850703484406%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayt_Nasif,_1872,_old_Jeddah,_Saudi_Arabia_(5)_(50703484406).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear and well-composed shot capturing the distinctive traditional architecture and wooden mashrabiya of Naseef House, though the framing is slightly obstructed by a tree and foreground elements."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 5,
+    "rejected": [
+      {
+        "file": "Ibn_Saud.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image is a portrait of a person rather than a photograph of the architectural landmark itself."
+        }
+      }
+    ]
+  },
+  {
+    "id": "national-museum-of-saudi-arabia",
+    "name": "المتحف الوطني السعودي",
+    "oldImage": "/landmarks/national-museum-of-saudi-arabia.jpg",
+    "file": "National_Museum_Riyadh_(6781666263).jpg",
+    "wiki": "en:National Museum of Saudi Arabia",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/National_Museum_Riyadh_%286781666263%29.jpg/1280px-National_Museum_Riyadh_%286781666263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4608,
+    "height": 3072,
+    "author": "Sammy Six",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_Riyadh_(6781666263).jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A sharp and well-composed night shot that clearly showcases the distinctive architecture of the National Museum of Saudi Arabia with good lighting."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 6,
+    "rejected": [
+      {
+        "file": "Hand_written_Quran_in_Saudi_Arabia.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows a specific artifact inside the museum rather than the landmark building itself or its exterior."
+        }
+      },
+      {
+        "file": "Kitab_al-Tawhid_by_ibn_al-Wahhab,_Riyadh_Museum.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows a close-up of an artifact inside a display case rather than the exterior or recognizable architectural features of the National Museum of Saudi Arabia landmark."
+        }
+      },
+      {
+        "file": "دينار_عباسي_ذهبي_عُثر_عليه_في_موقع_الربذة_بمنطقة_المدينة_المنورة_ويعود_إلى_القرن_الثالث_الهجري.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image displays historical coins rather than the National Museum of Saudi Arabia building or exterior, making it unsuitable as a landmark banner photo."
+        }
+      }
+    ]
+  },
+  {
+    "id": "prophet-s-mosque",
+    "name": "المسجد النبوي",
+    "oldImage": "/landmarks/prophet-s-mosque.jpg",
+    "file": "Masjid_Nabawi_The_Prophet's_Mosque,_Madina.jpg",
+    "wiki": "en:Prophet's Mosque",
+    "distanceKm": 0.1,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg/1280px-Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2511,
+    "height": 2593,
+    "author": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_The_Prophet%27s_Mosque,_Madina.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed aerial shot clearly showcasing the iconic Green Dome and minarets of the Prophet's Mosque against the mountain backdrop."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 6,
+    "rejected": [
+      {
+        "file": "'Madinah_Sharif'_Indian_token.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows a coin or medallion with an engraving of a building rather than a direct photograph of the actual Prophet's Mosque landmark."
+        }
+      },
+      {
+        "file": "Al-Aqsa_6.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows the Dome of the Rock in Jerusalem, not the Prophet's Mosque in Medina."
+        }
+      }
+    ]
+  },
+  {
+    "id": "qaisariyah-souq",
+    "name": "سوق القيصرية",
+    "oldImage": "/landmarks/qaisariyah-souq.jpg",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "qiblatain-mosque",
+    "name": "مسجد القبلتين",
+    "oldImage": "/landmarks/qiblatain-mosque.jpg",
+    "file": "Masjid_al-Qiblatain.jpg",
+    "wiki": "ar:مسجد القبلتين",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Masjid_al-Qiblatain.jpg/1280px-Masjid_al-Qiblatain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1989,
+    "height": 1491,
+    "author": "Aiman titi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_al-Qiblatain.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly shows the distinctive two minarets of Qiblatain Mosque, but the composition is slightly obstructed by a street lamp and trees, and the lighting is somewhat flat."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "Al-Aqsa_6.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo shows the Dome of the Rock in Jerusalem, not the Qiblatain Mosque in Medina."
+        }
+      },
+      {
+        "file": "Al-Kadhimiya_Mosque,_Kadhmain_Shrine.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo depicts the Al-Masjid al-Nabawi (Prophet's Mosque) with its distinctive green domes and minarets, not the Qiblatain Mosque."
+        }
+      }
+    ]
+  },
+  {
+    "id": "quba-mosque",
+    "name": "مسجد قباء",
+    "oldImage": "/landmarks/quba-mosque.jpg",
+    "file": "Masjid_Quba_Mosque.jpg",
+    "wiki": "en:Quba Mosque",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Masjid_Quba_Mosque.jpg/1280px-Masjid_Quba_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2800,
+    "height": 2394,
+    "author": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Quba_Mosque.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed photo clearly showing the distinctive white architecture and minarets of Quba Mosque against a blue sky."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 8,
+    "rejected": [
+      {
+        "file": "Kaaba_in_macca.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image shows the Kaaba in Masjid al-Haram, Mecca, not the Quba Mosque in Medina."
+        }
+      },
+      {
+        "file": "MasjidNabawi.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 5,
+          "reason": "The photo shows the Prophet's Mosque (Al-Masjid an-Nabawi) with its distinctive green dome, not Quba Mosque."
+        }
+      },
+      {
+        "file": "Masjid_Quba_(Umroh_Ramadhan_2023)-4.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo shows the interior of a mosque with worshippers but lacks specific architectural identifiers to confirm it is Quba Mosque, making it unsuitable as a landmark banner."
+        }
+      },
+      {
+        "file": "Mezquita_de_Quba,_Medina,_Arabia_Saudita,_2025-05-22,_DD_13-15_HDR.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image depicts the Prophet's Mosque (Al-Masjid an-Nabawi) in Medina, identifiable by its distinctive green domes and specific minaret architecture, rather than Quba Mosque."
+        }
+      },
+      {
+        "file": "Al-Aqsa_6.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows the Dome of the Rock in Jerusalem, not the Quba Mosque in Medina."
+        }
+      },
+      {
+        "file": "Al-Kadhimiya_Mosque,_Kadhmain_Shrine.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo depicts the Prophet's Mosque (Al-Masjid an-Nabawi) with its distinctive green domes and minarets, not Quba Mosque."
+        }
+      }
+    ]
+  },
+  {
+    "id": "raghadan-forest",
+    "name": "غابة رغدان",
+    "oldImage": "/landmarks/raghadan-forest.webp",
+    "file": "الباحة_-_1.jpeg",
+    "wiki": "en:Raghadan Forest",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9_-_1.jpeg/1280px-%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9_-_1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1920,
+    "author": "مجووود العدواني",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9_-_1.jpeg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo captures a dramatic mountain landscape with clouds typical of the Abha region, though it lacks distinct dense forest features and has noticeable grain."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 7,
+    "rejected": [
+      {
+        "file": "Welcome_Sign_-_Raghdan_Forest_1.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows an information sign rather than the natural forest landmark itself."
+        }
+      },
+      {
+        "file": "Welcome_Sign_-_Raghdan_Forest_2.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The photo shows an information sign rather than the natural landmark itself, and the text appears to read 'Rahman bin Awf' instead of 'Raghadan Forest'."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rajajil-columns",
+    "name": "أعمدة الرجاجيل",
+    "oldImage": "/landmarks/rajajil-columns.webp",
+    "status": "none",
+    "use": false,
+    "judged": 2,
+    "rejected": [
+      {
+        "file": "Rajajil.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows an information sign about the landmark rather than the stone pillars themselves."
+        }
+      },
+      {
+        "file": "Rajalil2.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo is dominated by a chain-link fence that obscures the view, making the ancient stone columns in the background barely visible and unrecognizable as a landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "red-sea",
+    "name": "البحر الأحمر",
+    "oldImage": "/landmarks/red-sea.png",
+    "file": "Anthia_goldfish.JPG",
+    "wiki": "ar:البحر الأحمر",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Anthia_goldfish.JPG/1280px-Anthia_goldfish.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "author": "Photo2222 at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthia_goldfish.JPG",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "The photo clearly displays the coral reefs mentioned in the description, but as an underwater shot without surface context, it functions better as a detail image than a comprehensive landmark banner."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 5,
+    "rejected": [
+      {
+        "file": "Red_Sea_37.95521E_21.41271N.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a satellite map view of the Red Sea region rather than a photograph of the specific beach landmark."
+        }
+      },
+      {
+        "file": "800px-LocationIndianOcean.png",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a map showing the Indian Ocean region rather than a photograph of the specific beach landmark in Amluj."
+        }
+      },
+      {
+        "file": "AqabaVueDeLaMer.JPG",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo depicts a hazy coastal city with a flagpole and mountains, likely Aqaba in Jordan, rather than the pristine coral reefs and beaches of AlUla's Red Sea coast described in the prompt."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rijal-almaa-heritage-village",
+    "name": "قرية رجال ألمع التراثية",
+    "oldImage": "/landmarks/rijal-almaa-heritage-village.png",
+    "file": "Rijal_Almaa_village_2021.jpg",
+    "wiki": "en:Rijal Almaa",
+    "distanceKm": 0,
+    "via": "wikipedia-search",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rijal_Almaa_village_2021.jpg/1280px-Rijal_Almaa_village_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rijal_Almaa_village_2021.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear, wide-angle shot showcasing the distinctive stone architecture and mountainous setting of Rijal Almaa, though the lighting is somewhat flat due to overcast weather."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 2,
+    "rejected": []
+  },
+  {
+    "id": "salwa-palace",
+    "name": "قصر سلوى",
+    "oldImage": "/landmarks/salwa-palace.webp",
+    "status": "none",
+    "reason": "landmark has no coordinates to check a match against",
+    "use": false
+  },
+  {
+    "id": "saqifah-bani-sa-idah",
+    "name": "سقيفة بني ساعدة",
+    "oldImage": "/landmarks/saqifah-bani-sa-idah.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "Madina_trip_163.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The photo shows a generic street scene with crowds and modern buildings but fails to clearly depict or identify the specific historical landmark Saqifah Bani Sa'idah."
+        }
+      },
+      {
+        "file": "Madina_trip_219.jpg",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The photo captures the landmark building but is poorly composed with significant construction clutter in the foreground and a distracting view from inside a vehicle."
+        }
+      },
+      {
+        "file": "Mohammad_adil-Rashidun-empire-at-its-peak-close.PNG",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "The image is a map showing a historical territory rather than a photograph of the physical landmark."
+        }
+      },
+      {
+        "file": "Saqifa_Bani_Saeda.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image shows an information sign describing the landmark rather than a photo of the Saqifah Bani Sa'idah structure itself."
+        }
+      }
+    ]
+  },
+  {
+    "id": "shada-palace",
+    "name": "قصر شدا",
+    "oldImage": "/landmarks/shada-palace.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 2,
+    "rejected": [
+      {
+        "file": "DSC_0260بيت_السبيعي1.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo clearly shows a historic palace, but the sign identifies it as AlSUBAIE Historic Palace, which contradicts the user's description of Shada Palace in Abha."
+        }
+      },
+      {
+        "file": "Madain_Saleh_(6730299351).jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 5,
+          "reason": "The image shows a rock-cut tomb in AlUla (likely Qasr al-Farid), which is a different location and type of landmark than the Shada Palace in Abha."
+        }
+      }
+    ]
+  },
+  {
+    "id": "shubra-palace",
+    "name": "قصر شبرا",
+    "oldImage": "/landmarks/shubra-palace.jpg",
+    "file": "قصر_شبرا.jpg",
+    "wiki": "en:Shubra Palace",
+    "distanceKm": 0.1,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%D9%82%D8%B5%D8%B1_%D8%B4%D8%A8%D8%B1%D8%A7.jpg/1280px-%D9%82%D8%B5%D8%B1_%D8%B4%D8%A8%D8%B1%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4496,
+    "height": 3000,
+    "author": "Heritage Commission",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%B4%D8%A8%D8%B1%D8%A7.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "Sharp, well-composed photo showcasing the distinctive white architecture and wooden mashrabiya of Shubra Palace against a clear blue sky."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 4,
+    "rejected": []
+  },
+  {
+    "id": "souq-okaz",
+    "name": "سوق عكاظ",
+    "oldImage": "/landmarks/souq-okaz.webp",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "tabuk-castle",
+    "name": "قلعة تبوك",
+    "oldImage": "/landmarks/tabuk-castle.jpg",
+    "file": "Tabuk_Fortress_2022.jpg",
+    "wiki": "en:Tabuk Castle",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tabuk_Fortress_2022.jpg/1280px-Tabuk_Fortress_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3888,
+    "author": "amanderson2",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabuk_Fortress_2022.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear, well-lit photo of the historic stone fortress showing its architectural details and entrance, though the framing includes some distracting foreground pavement."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "Display_in_Castle_of_Tabuk.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows an information sign with a map rather than a direct photograph of the Tabuk Castle landmark itself."
+        }
+      },
+      {
+        "file": "West_Asia_non_political_with_water_system.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 1,
+          "reason": "This is a topographical map of the Middle East rather than a photo of the Tabuk Castle landmark."
+        }
+      }
+    ]
+  },
+  {
+    "id": "thawr-cave",
+    "name": "غار ثور",
+    "oldImage": "/landmarks/thawr-cave.jpg",
+    "file": "Mecca_9.jpg",
+    "wiki": "ar:غار ثور",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mecca_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "author": "Abdelrhman 1990",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mecca_9.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 3,
+      "reason": "The photo clearly shows the interior entrance of Thawr Cave with its distinctive green painted calligraphy and a person entering, confirming the landmark, but the composition is tight and the lighting is somewhat dim."
+    },
+    "status": "ok",
+    "use": false,
+    "judged": 5,
+    "rejected": [
+      {
+        "file": "Al-Kadhimiya_Mosque,_Kadhmain_Shrine.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The photo shows a brightly lit mosque with golden domes and minarets at dusk, likely in Medina, rather than the Thawr Cave on Mount Thaur in Mecca."
+        }
+      },
+      {
+        "file": "Grave_of_Ja’far_ibn_Abi_Talib.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 4,
+          "reason": "The image shows an interior shrine or monument rather than the exterior of Thawr Cave on Jabal Thour itself, making it unsuitable as a landmark banner photo."
+        }
+      },
+      {
+        "file": "Imam_reza_shrine_in_Mashhad.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 2,
+          "reason": "The image displays a mosque with golden domes and intricate tilework, likely in Iran or Iraq, rather than the natural cave landscape of Thawr Cave in Mecca."
+        }
+      }
+    ],
+    "reason": "reviewed: close-up of painted writing"
+  },
+  {
+    "id": "thee-ain-heritage-village",
+    "name": "قرية ذي عين التراثية",
+    "oldImage": "/landmarks/thee-ain-heritage-village.jpg",
+    "file": "Thi_Ain_village,_Baha_Region,_Saudi_Arabia.jpg",
+    "wiki": null,
+    "distanceKm": 0,
+    "via": "commons-nearby",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Thi_Ain_village%2C_Baha_Region%2C_Saudi_Arabia.jpg/1280px-Thi_Ain_village%2C_Baha_Region%2C_Saudi_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3024,
+    "height": 4032,
+    "author": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thi_Ain_village,_Baha_Region,_Saudi_Arabia.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and well-composed photo highlighting the traditional stone architecture and wooden door characteristic of the heritage village."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": []
+  },
+  {
+    "id": "umar-ibn-al-khattab-mosque",
+    "name": "مسجد عمر بن الخطاب بدومة الجندل",
+    "oldImage": "/landmarks/umar-ibn-al-khattab-mosque.jpg",
+    "file": "مسجد_عمر_بن_الخطاب_بدومة_الجندل_1.jpg",
+    "wiki": "en:Umar ibn al-Khattab Mosque",
+    "distanceKm": 0,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8_%D8%A8%D8%AF%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84_1.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8_%D8%A8%D8%AF%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 2448,
+    "author": "Imam Khairul Annas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8_%D8%A8%D8%AF%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84_1.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "A clear, well-composed shot of the historic minaret and ruins under a bright sky, effectively showcasing the landmark's architecture."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 6,
+    "rejected": []
+  },
+  {
+    "id": "wadi-hanifah",
+    "name": "وادي حنيفة",
+    "oldImage": "/landmarks/wadi-hanifah.jpg",
+    "file": "Sad_Elab_10.JPG",
+    "wiki": "ar:وادي حنيفة",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sad_Elab_10.JPG/1280px-Sad_Elab_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 4928,
+    "author": "haitham alfalah",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sad_Elab_10.JPG",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 4,
+      "reason": "Sharp and well-composed photo of a landscaped walkway typical of Wadi Hanifah parks, though it lacks the dramatic natural canyon views usually associated with the landmark."
+    },
+    "status": "ok",
+    "use": true,
+    "judged": 4,
+    "rejected": [
+      {
+        "file": "അൽ_എൽബ്_അണക്കെട്ട്.JPG",
+        "qwen": {
+          "shows_landmark": true,
+          "quality": 2,
+          "reason": "The photo shows a dam structure within the wadi but is blurry, poorly framed with a distracting foreground element, and lacks the sharpness and composition of a high-quality landmark banner."
+        }
+      }
+    ]
+  },
+  {
+    "id": "yanbu-sharm",
+    "name": "شرم ينبع",
+    "oldImage": "/landmarks/yanbu-sharm.jpg",
+    "status": "none",
+    "use": false,
+    "judged": 0,
+    "rejected": []
+  },
+  {
+    "id": "za-abal-castle",
+    "name": "قلعة زعبل",
+    "oldImage": "/landmarks/za-abal-castle.webp",
+    "file": "Zabalcastle1.jpg",
+    "wiki": "ar:قلعة زعبل",
+    "distanceKm": null,
+    "via": "wikipedia-title",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Zabalcastle1.jpg/1280px-Zabalcastle1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3500,
+    "height": 2343,
+    "author": "saudipics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zabalcastle1.jpg",
+    "qwen": {
+      "shows_landmark": true,
+      "quality": 5,
+      "reason": "A sharp, well-composed photo that clearly showcases the historic castle perched atop a rocky hill against a vibrant blue sky."
+    },
+    "status": "review",
+    "use": true,
+    "judged": 3,
+    "rejected": [
+      {
+        "file": "ZABAL_CASTLE.jpg",
+        "qwen": {
+          "shows_landmark": false,
+          "quality": 3,
+          "reason": "The image is dominated by an information sign identifying the location rather than showing the castle landmark itself."
+        }
+      }
+    ],
+    "reason": "reviewed: correct photo"
+  }
+]

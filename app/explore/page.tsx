@@ -10,6 +10,9 @@ import { Landmark } from "@/lib/types";
 import { getCityTemperature } from "@/lib/weather";
 import { FilterCategory, FILTER_LABELS, filterLabel, TAG_LABELS } from "@/lib/categories";
 import { useLang } from "@/lib/i18n";
+
+// Results per "page" of the grid.
+const PAGE_SIZE = 24;
 import { localizeLandmarks } from "@/lib/landmark-i18n";
 import { useFavorites } from "@/lib/favorites";
 
@@ -28,6 +31,9 @@ function ExplorePageInner() {
     (searchParams.get("category") as FilterCategory) || "all"
   );
   const [city, setCity] = useState<string>("all");
+  // How many results are shown; "show more" adds a page at a time, and any
+  // change of filter starts again from the first page.
+  const [shown, setShown] = useState(PAGE_SIZE);
   const { favoriteIds, toggleFavorite, signedIn } = useFavorites();
 
   useEffect(() => {
@@ -48,7 +54,10 @@ function ExplorePageInner() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [landmarks]);
 
-  const cities = useMemo(() => [...new Set(landmarks.map((l) => l.city))], [landmarks]);
+  const cities = useMemo(
+    () => [...new Set(landmarks.map((l) => l.city))].sort((a, b) => a.localeCompare(b, lang)),
+    [landmarks, lang]
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim();
@@ -66,7 +75,10 @@ function ExplorePageInner() {
       const matchesCategory = category === "all" || l.category === category;
       const matchesCity = city === "all" || l.city === city;
       return matchesQuery && matchesCategory && matchesCity;
-    });
+    })
+      // Landmarks with a photo first: a page of placeholder gradients is
+      // a poor first impression.
+      .sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)));
   }, [landmarks, query, category, city]);
 
   return (
@@ -89,7 +101,10 @@ function ExplorePageInner() {
               <input
                 type="text"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setShown(PAGE_SIZE);
+                }}
                 placeholder={t("ابحث عن معلم، مدينة، أو تجربة سياحية...", "Search for a landmark, city or experience...")}
                 className="w-full bg-transparent text-sm outline-none placeholder:text-zinc-500"
               />
@@ -97,7 +112,10 @@ function ExplorePageInner() {
 
             <select
               value={city}
-              onChange={(e) => setCity(e.target.value)}
+              onChange={(e) => {
+                setCity(e.target.value);
+                setShown(PAGE_SIZE);
+              }}
               className="rounded-xl border px-4 py-2.5 text-sm"
               style={{ borderColor: "var(--brand-line)", background: "var(--surface)", color: "var(--foreground)" }}
             >
@@ -113,7 +131,10 @@ function ExplorePageInner() {
           {/* category chips */}
           <div className="mt-4 flex flex-wrap gap-2">
             <button
-              onClick={() => setCategory("all")}
+              onClick={() => {
+                setCategory("all");
+                setShown(PAGE_SIZE);
+              }}
               className="rounded-full border px-4 py-1.5 text-sm font-semibold"
               style={
                 category === "all"
@@ -126,7 +147,10 @@ function ExplorePageInner() {
             {(Object.keys(FILTER_LABELS) as FilterCategory[]).map((c) => (
               <button
                 key={c}
-                onClick={() => setCategory(c)}
+                onClick={() => {
+                  setCategory(c);
+                  setShown(PAGE_SIZE);
+                }}
                 className="rounded-full border px-4 py-1.5 text-sm font-semibold"
                 style={
                   category === c
@@ -143,12 +167,17 @@ function ExplorePageInner() {
           <div className="mt-8">
             {loading && <p className="text-sm" style={{ color: "var(--text-muted)" }}>{t("جارٍ تحميل الوجهات...", "Loading destinations...")}</p>}
             {error && <p className="text-sm text-red-400">{t("تعذّر تحميل الوجهات. تحقق من اتصالك ثم أعد تحميل الصفحة.", "Couldn't load destinations. Check your connection and reload the page.")}</p>}
+            {!loading && !error && filtered.length > 0 && (
+              <p className="mb-4 text-sm font-semibold" style={{ color: "var(--text-muted)" }}>
+                {t(`${filtered.length} وجهة`, `${filtered.length} destinations`)}
+              </p>
+            )}
             {!loading && !error && filtered.length === 0 && (
               <p className="text-sm" style={{ color: "var(--text-muted)" }}>{t("لا توجد نتائج مطابقة لبحثك.", "No results match your search.")}</p>
             )}
 
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {filtered.map((landmark) => (
+              {filtered.slice(0, shown).map((landmark) => (
                 <DestinationCard
                   key={landmark.id}
                   landmark={landmark}
@@ -159,6 +188,18 @@ function ExplorePageInner() {
                 />
               ))}
             </div>
+
+            {filtered.length > shown && (
+              <div className="mt-10 flex justify-center">
+                <button
+                  onClick={() => setShown((n) => n + PAGE_SIZE)}
+                  className="rounded-full border px-8 py-3 text-sm font-bold transition hover:scale-105 hover:border-[var(--brand-gold)]"
+                  style={{ borderColor: "var(--brand-line)", background: "var(--surface)", boxShadow: "var(--shadow-card)" }}
+                >
+                  {t(`عرض المزيد (${filtered.length - shown} وجهة أخرى)`, `Show more (${filtered.length - shown} more)`)}
+                </button>
+              </div>
+            )}
           </div>
         </div>
       </main>

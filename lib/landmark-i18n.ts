@@ -218,10 +218,10 @@ export function localizeLandmark<T extends Landmark>(landmark: T, lang: Lang): T
   return {
     ...landmark,
     name: englishName(landmark) || landmark.name,
-    city: CITY_EN[landmark.city] || landmark.city,
+    city: CITY_EN[landmark.city] || landmark.cityEn || landmark.city,
     region: REGION_EN[landmark.region] || landmark.region,
-    summary: english?.summary || landmark.summary,
-    facts: english?.facts || english?.summary || landmark.facts,
+    summary: english?.summary || landmark.summaryEn || landmark.summary,
+    facts: english?.facts || english?.summary || landmark.factsEn || landmark.summaryEn || landmark.facts,
   };
 }
 

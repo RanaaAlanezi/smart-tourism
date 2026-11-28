@@ -1,9 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { AgeGroup, ChatSource, ChatStreamEvent, Lang, Landmark, LandmarkContext } from "@/lib/types";
-import { afterLastCjk, askQwenStream, ChatMessage, RETRY_TEMPERATURES } from "@/lib/services/aiService";
+import { afterLastCjk, askQwen, askQwenStream, ChatMessage, RETRY_TEMPERATURES, webSourceChars, withoutCjkAside } from "@/lib/services/aiService";
 import { getLandmarks } from "@/lib/landmarks";
 import { arabicName, findRelevantLandmarks, landmarksMentionedIn, placeAskedAbout } from "@/lib/landmarkSearch";
 import { CITY_EN, REGION_EN, localizeLandmarks } from "@/lib/landmark-i18n";
+import { landmarkArticle, searchArticles, WebSource } from "@/lib/wikipedia";
+import { getEvents, isUpcoming } from "@/lib/events";
 
 const AGE_STYLE: Record<AgeGroup, string> = {
   child: "Explain things in very simple words suitable for a 6-9 year old child, with short sentences and no complex terms.",
@@ -114,14 +116,91 @@ function buildSystemPrompt(ageGroup: AgeGroup, singleLandmark: boolean, lang: La
 
   return (
     `You are the assistant of "Smart Tourism", a guide to travel and landmarks in Saudi Arabia. ${scope} ` +
-    `Base your answer only on the facts given; do not invent names, dates, or facts that aren't there. ` +
+    `A message may also come with "Web sources": Wikipedia articles fetched for the question. The landmark facts come first; use the web sources for what the facts don't cover, and never to contradict them. Do not write links or mention where the information came from — the sources are shown under your answer. ` +
+    `Base your answer only on the facts and web sources given; do not invent names, dates, or facts that aren't there. ` +
     (singleLandmark
-      ? `If the facts do not answer the visitor's question (e.g. its historical importance, opening hours, prices, suitability for families or children), never guess: reply with exactly ${NOT_COVERED} and nothing else. When the facts do answer the question, answer it normally and do not mention what is missing. `
-      : `If asked about something the facts don't state (e.g. opening hours, prices, suitability for families or children), say there is no confirmed information on that instead of guessing. `) +
-    `Never state a superlative (e.g. "the tallest", "the largest", "the oldest", "the first", "the only") about anything unless that exact claim is written in the facts — superlatives go out of date and are the most common way you get facts wrong. ` +
+      ? `If neither the facts nor the web sources answer the visitor's question (e.g. opening hours, prices, suitability for families or children), never guess: reply with exactly ${NOT_COVERED} and nothing else. When they do answer the question, answer it normally and do not mention what is missing. `
+      : `If asked about something neither the facts nor the web sources state (e.g. opening hours, prices, suitability for families or children), say there is no confirmed information on that instead of guessing. `) +
+    `Never state a superlative (e.g. "the tallest", "the largest", "the oldest", "the first", "the only") about anything unless that exact claim is written in the facts or web sources — superlatives go out of date and are the most common way you get facts wrong. ` +
     `${AGE_STYLE[ageGroup]} Keep the answer short and focused. Write plain text with no markdown symbols such as ** or #. ` +
     language
   );
+}
+
+// For a general question that names none of the platform's landmarks, Qwen
+// decides what to look up: a short Wikipedia search, or nothing when the
+// platform's records are all the question needs (recommendations, a trip
+// plan). Searching the visitor's whole sentence finds poor matches.
+async function webSearchQuery(question: string, previous: string | undefined, lang: Lang, signal: AbortSignal): Promise<string | null> {
+  const prompt =
+    `A visitor to a Saudi Arabia tourism app asked: "${question}"` +
+    (previous ? ` (their previous question was: "${previous}")` : "") +
+    `\nIf answering needs general knowledge (history, a place, a person, an event, culture, food, customs), reply with a short Wikipedia search query of 2 to 5 words in ${lang === "en" ? "English" : "Arabic"} and nothing else (not the word "Wikipedia" itself). ` +
+    `If the visitor only wants recommendations, places to visit, or a trip plan, reply with exactly NONE.`;
+  try {
+    const { content } = await askQwen([{ role: "user", content: prompt }], { temperature: 0, maxTokens: 30, signal });
+    // Asked for a "Wikipedia search", Qwen still sometimes adds the word
+    // (misspelled, too: "ويكيبديا"), and the search then finds articles
+    // about anything but the question.
+    const query = withoutCjkAside(content)
+      ?.split("\n")[0]
+      .replace(/["'«»]/g, "")
+      .replace(/ويكيب[ي]?ديا|wikipedia/gi, "")
+      .trim();
+    return query && !/^NONE\b/i.test(query) && query.length <= 60 ? query : null;
+  } catch {
+    return null;
+  }
+}
+
+// The Wikipedia text handed to the model alongside the platform's records:
+// the article about the landmark whose page the visitor is on, or about the
+// landmarks the question names, or otherwise what Qwen chose to search for.
+async function findWebSources(
+  question: string,
+  history: ChatTurn[],
+  landmarkContext: LandmarkContext | undefined,
+  relevant: Landmark[],
+  lang: Lang,
+  signal: AbortSignal
+): Promise<WebSource[]> {
+  const maxChars = webSourceChars();
+  if (landmarkContext?.name) {
+    const article = await landmarkArticle(landmarkContext, maxChars);
+    return article ? [article] : [];
+  }
+  const named = landmarksMentionedIn(question, relevant).slice(0, 2);
+  if (named.length) {
+    const articles = await Promise.all(named.map((l) => landmarkArticle(l, Math.floor(maxChars / named.length))));
+    return articles.filter((a): a is WebSource => a !== null);
+  }
+  const previous = history.findLast((m) => m.role === "user")?.content;
+  const query = await webSearchQuery(question, previous, lang, signal);
+  // Only the top result: further down, a search for "غزوة أحد" finds the
+  // other battles, and one for "Diriyah history" finds Diriyah Club — sources
+  // that would be linked under an answer they had nothing to do with.
+  return query ? searchArticles(query, lang, maxChars, 1) : [];
+}
+
+// A question about what's on: the upcoming events added from the admin page
+// are handed over, so the answer can name them with their dates.
+const ASKS_ABOUT_EVENTS = /فعالي|مهرجان|موسم|حفل|معرض|event|festival|season|concert|exhibition/i;
+const MAX_EVENTS = 8;
+
+async function eventsBlock(question: string, history: ChatTurn[]): Promise<string> {
+  const previous = history.findLast((m) => m.role === "user")?.content ?? "";
+  if (!ASKS_ABOUT_EVENTS.test(question) && !ASKS_ABOUT_EVENTS.test(previous)) return "";
+  try {
+    const events = (await getEvents()).filter(isUpcoming).slice(0, MAX_EVENTS);
+    if (!events.length) return "Events: the app has no upcoming events listed right now.\n\n";
+    const lines = events.map(
+      (e) => `- ${e.title} | City: ${e.city} | Dates: ${e.startDate}${e.endDate !== e.startDate ? ` to ${e.endDate}` : ""}${e.description ? ` | ${e.description}` : ""}`
+    );
+    return `Events (the app's list of upcoming events; mention only these, with their dates):\n${lines.join("\n")}\n\n`;
+  } catch {
+    // Events can't be read (e.g. Firestore rules) — answer without them.
+    return "";
+  }
 }
 
 function toSource({ id, name, city, category, image }: Landmark): ChatSource {
@@ -175,6 +254,13 @@ export async function POST(req: NextRequest) {
       // Firestore unavailable — fall back to the model's general knowledge.
     }
   }
+  // Looked up with the Arabic records, before they're localized.
+  const web = await findWebSources(lastQuestion, history, landmarkContext, relevant, lang, req.signal);
+  const eventsInfo = landmarkContext?.name ? "" : await eventsBlock(lastQuestion, history);
+  const webBlock = web.length
+    ? `Web sources:\n${web.map((s) => `- Wikipedia, "${s.title}": ${s.text}`).join("\n")}\n\n`
+    : "";
+
   // Matched against the Arabic records (the search understands English
   // questions too); handed to the model, and linked under the answer, in
   // the visitor's language.
@@ -191,7 +277,7 @@ export async function POST(req: NextRequest) {
       role: m.role,
       content: m.content.slice(0, MAX_HISTORY_CHARS),
     })),
-    { role: "user", content: `${landmarksBlock}Question: ${lastQuestion}` },
+    { role: "user", content: `${landmarksBlock}${eventsInfo}${webBlock}Question: ${lastQuestion}` },
   ];
 
   const encoder = new TextEncoder();
@@ -216,7 +302,7 @@ export async function POST(req: NextRequest) {
         // own names and descriptions don't contain is the model slipping
         // into transliteration. (Words such as "Sky Bridge" that do appear
         // in a description are fine.)
-        const arabicSource = grounding.map((l) => `${l.name} ${l.facts}`).join(" ");
+        const arabicSource = [...grounding.map((l) => `${l.name} ${l.facts}`), ...web.map((s) => s.text)].join(" ");
         const hasStrayLatin = (text: string) =>
           lang === "ar" &&
           (text.replace(NOT_COVERED_PATTERN, "").match(/[A-Za-z]{3,}/g) || []).some((word) => !arabicSource.includes(word));
@@ -302,7 +388,11 @@ export async function POST(req: NextRequest) {
           // A short answer that never outgrew the held-back opening.
           send({ type: "delta", text: held });
         }
-        send({ type: "done", sources: landmarksMentionedIn(reply, relevant).map(toSource) });
+        send({
+          type: "done",
+          sources: landmarksMentionedIn(reply, relevant).map(toSource),
+          web: NOT_COVERED_PATTERN.test(reply) ? [] : web.map(({ title, url }) => ({ title, url })),
+        });
       } catch (err) {
         if (!req.signal.aborted) {
           console.error("chat: model request failed", err);

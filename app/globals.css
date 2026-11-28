@@ -1,20 +1,25 @@
 @import "tailwindcss";
 
-/* Smart Tourism commits to one dark, premium look — not a light/dark
-   toggle — so these tokens are fixed rather than gated behind
-   prefers-color-scheme. */
+/* Smart Tourism commits to one bright "Saudi daylight" look — warm ivory
+   pages, white cards, Saudi green and gold — rather than a light/dark
+   toggle, so these tokens are fixed rather than gated behind
+   prefers-color-scheme. Photos stay the darkest thing on the page. */
 :root {
-  --background: #0D1A15;
-  --foreground: #F1EDE1;
-  --surface: #142821;
-  --surface-2: #1B332A;
+  --background: #F7F3EA;
+  --foreground: #1B2621;
+  --surface: #FFFFFF;
+  --surface-2: #F2ECDF;
   --brand-green: #0B5D48;
   --brand-green-dark: #05100C;
   --brand-gold: #C79A45;
-  --brand-gold-light: #E4C892;
+  /* Gold for text and icons on the page's light surfaces. */
+  --brand-gold-light: #8C5F17;
+  /* Gold for text over photos and dark overlays (the hero, image banners). */
+  --gold-on-dark: #E4C892;
   --brand-cream: #FBF8F2;
-  --brand-line: #24392F;
-  --text-muted: #A7B3AB;
+  --brand-line: #E6DDCB;
+  --text-muted: #5E6A64;
+  --shadow-card: 0 1px 2px rgba(27, 38, 33, 0.05), 0 8px 24px -12px rgba(27, 38, 33, 0.18);
 }
 
 @theme inline {
@@ -169,5 +174,185 @@ html[dir="ltr"] .spotlight-progress {
 @media (prefers-reduced-motion: reduce) {
   .typing-dot {
     animation: none;
+  }
+}
+
+/* ---- Fun layer: confetti, passport stamps, the destination spinner ---- */
+
+/* One piece of a burstConfetti() burst: flies out from the origin by
+   (--dx, --dy), spinning, then falls and fades. */
+@keyframes confetti-fly {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), calc(var(--dy) + 260px)) rotate(var(--spin)) scale(0.7);
+  }
+}
+
+.confetti-piece {
+  position: absolute;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  animation: confetti-fly 1.6s cubic-bezier(0.15, 0.6, 0.35, 1) both;
+}
+
+/* A passport stamp being pressed onto the page: drops in large and
+   tilted, lands with a thud, settles. */
+@keyframes stamp-press {
+  0% {
+    opacity: 0;
+    transform: scale(2.4) rotate(-28deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(0.92) rotate(-10deg);
+  }
+  75% {
+    transform: scale(1.06) rotate(-12deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-12deg);
+  }
+}
+
+.stamp-press {
+  animation: stamp-press 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* The spinner's photo flicking from one landmark to the next. */
+@keyframes spin-flick {
+  from {
+    opacity: 0.4;
+    transform: translateY(-14%) scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.spin-flick {
+  animation: spin-flick 0.12s ease-out both;
+}
+
+/* The result card popping up when the spinner lands. */
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(10px);
+  }
+  70% {
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.pop-in {
+  animation: pop-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* A gentle bob for playful icons and buttons. */
+@keyframes float-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.float-bob {
+  animation: float-bob 3.2s ease-in-out infinite;
+}
+
+/* Cards that lean toward the pointer (see the tilt handlers in
+   DestinationCard): --rx / --ry are set from the pointer position. */
+.tilt-card {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.25s ease-out, translate 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-press,
+  .spin-flick,
+  .pop-in,
+  .float-bob {
+    animation: none;
+  }
+
+  .tilt-card {
+    transform: none;
+  }
+}
+
+/* ---- The passport booklet (see PassportBook) ----
+   Each leaf is one sheet of the booklet with a page on each face. Leaves
+   turn on the spine: in Arabic the spine is on the right and pages turn
+   rightward; in English it's mirrored. */
+.book {
+  perspective: 2200px;
+}
+
+.book-leaf {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(0.45, 0.05, 0.25, 1);
+}
+
+.book-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.book-face-back {
+  transform: rotateY(180deg);
+}
+
+/* The faint shadow a turning page casts toward the spine. */
+.book-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.12), transparent 9%);
+}
+
+html[dir="ltr"] .book-face::after {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.12), transparent 9%);
+}
+
+.book-face-back::after {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.12), transparent 9%);
+}
+
+html[dir="ltr"] .book-face-back::after {
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.12), transparent 9%);
+}
+
+.book-face.no-crease::after {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-leaf {
+    transition: none;
   }
 }

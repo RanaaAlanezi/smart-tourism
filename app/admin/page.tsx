@@ -9,6 +9,7 @@ import { AdminGate } from "@/lib/components/AdminGate";
 import { db } from "@/lib/firebase";
 import { uploadLandmarkImage, describeUploadError } from "@/lib/storage";
 import { BulkImageUpload } from "@/lib/components/BulkImageUpload";
+import { AdminEvents } from "@/lib/components/AdminEvents";
 import { getLandmarks } from "@/lib/landmarks";
 import { Landmark } from "@/lib/types";
 import { CATEGORY_LABEL } from "@/lib/categories";
@@ -448,6 +449,8 @@ function AdminLandmarks() {
               ))}
             </div>
           )}
+
+          <AdminEvents landmarks={landmarks} />
         </div>
       </main>
     </>

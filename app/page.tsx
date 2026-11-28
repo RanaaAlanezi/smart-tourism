@@ -21,6 +21,12 @@ import { Navbar } from "@/lib/components/Navbar";
 import { DestinationCard } from "@/lib/components/DestinationCard";
 import { MapExplorer } from "@/lib/components/MapExplorer";
 import { CountUp, Reveal } from "@/lib/components/Motion";
+import { MoodPicker } from "@/lib/components/MoodPicker";
+import { PassportTeaser } from "@/lib/components/PassportTeaser";
+import { EventCard } from "@/lib/components/EventCard";
+import { getEvents, isUpcoming } from "@/lib/events";
+import { TourismEvent } from "@/lib/types";
+import { SurpriseMe } from "@/lib/components/SurpriseMe";
 import { getLandmarks } from "@/lib/landmarks";
 import { Landmark } from "@/lib/types";
 import { getCityTemperature } from "@/lib/weather";
@@ -74,6 +80,14 @@ export default function Home() {
   const [spotlight, setSpotlight] = useState(0);
   const [temps, setTemps] = useState<Record<string, number>>({});
   const { favoriteIds, toggleFavorite, signedIn } = useFavorites();
+  const [events, setEvents] = useState<TourismEvent[]>([]);
+
+  useEffect(() => {
+    // A bonus section: hidden when there are none or they can't be loaded.
+    getEvents().then(setEvents).catch(() => setEvents([]));
+  }, []);
+  const upcomingEvents = useMemo(() => events.filter(isUpcoming).slice(0, 4), [events]);
+  const landmarkNames = useMemo(() => new Map(landmarks.map((l) => [l.id, l.name])), [landmarks]);
 
   useEffect(() => {
     getLandmarks()
@@ -142,7 +156,7 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section className="relative overflow-hidden min-h-[640px] flex flex-col md:min-h-[760px]">
+      <section className="relative flex min-h-[640px] flex-col overflow-hidden rounded-b-[2rem] md:min-h-[760px] md:rounded-b-[3rem]">
         {/* hero-clean.jpg is hero.png with its painted-in headline removed —
             the headline is real text below, so it can be correct, animated
             and readable at every screen size. */}
@@ -167,7 +181,7 @@ export default function Home() {
         <div className="relative flex flex-1 flex-col items-center justify-center px-6 pb-10 pt-28 text-center">
           <span
             className="fade-up mb-5 flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-bold backdrop-blur"
-            style={{ borderColor: "rgba(228,200,146,0.45)", background: "rgba(5,16,12,0.45)", color: "var(--brand-gold-light)" }}
+            style={{ borderColor: "rgba(228,200,146,0.45)", background: "rgba(5,16,12,0.45)", color: "var(--gold-on-dark)" }}
           >
             <Sparkles size={13} />
             {t("دليلك الذكي لمعالم المملكة", "Your smart guide to the Kingdom's landmarks")}
@@ -177,7 +191,7 @@ export default function Home() {
             style={{ animationDelay: "120ms" }}
           >
             {t("اكتشف السعودية", "Discover Saudi Arabia")}{" "}
-            <span style={{ color: "var(--brand-gold-light)" }}>{t("بذكاء", "Smartly")}</span>
+            <span style={{ color: "var(--gold-on-dark)" }}>{t("بذكاء", "Smartly")}</span>
           </h1>
           <p
             className="fade-up mt-4 text-base font-medium text-white/85 drop-shadow md:text-xl"
@@ -259,6 +273,7 @@ export default function Home() {
               <Compass size={16} />
               {t("ابدأ الاستكشاف", "Start exploring")}
             </Link>
+            <SurpriseMe landmarks={landmarks} />
             <Link
               href="/games"
               className="flex items-center gap-2 rounded-full border border-white/40 bg-white/10 px-7 py-3 text-sm font-bold text-white backdrop-blur transition hover:scale-105 hover:bg-white/20"
@@ -279,7 +294,7 @@ export default function Home() {
             {stats.map((stat) => (
               <div key={stat.label} className="flex flex-col-reverse">
                 <dt className="mt-0.5 text-xs font-semibold text-white/70">{stat.label}</dt>
-                <dd className="text-3xl font-black md:text-4xl" style={{ color: "var(--brand-gold-light)" }}>
+                <dd className="text-3xl font-black md:text-4xl" style={{ color: "var(--gold-on-dark)" }}>
                   <CountUp value={stat.value} />
                 </dd>
               </div>
@@ -315,7 +330,7 @@ export default function Home() {
                   </span>
                 )}
                 <span className="min-w-0">
-                  <span className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: "var(--brand-gold-light)" }}>
+                  <span className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: "var(--gold-on-dark)" }}>
                     <MapPin size={12} />
                     {spotlightLandmark.name} · {spotlightLandmark.city}
                   </span>
@@ -352,6 +367,23 @@ export default function Home() {
       </section>
 
       <main className="flex-1" style={{ background: "var(--background)" }}>
+        {/* وش مزاجك اليوم؟ */}
+        <Reveal className="mx-auto max-w-7xl px-6 pt-14 md:px-10">
+          <div className="mb-7 text-center">
+            <span className="float-bob mb-2 inline-block text-4xl">🧭</span>
+            <h2 className="text-3xl font-black md:text-4xl">{t("وش مزاجك اليوم؟", "What's your mood today?")}</h2>
+            <p className="mt-2 text-sm" style={{ color: "var(--text-muted)" }}>
+              {t("اختر مزاجك ونقترح لك وجهات تناسبه", "Pick a mood and we'll suggest places that fit it")}
+            </p>
+          </div>
+          <MoodPicker landmarks={landmarks} />
+        </Reveal>
+
+        {/* جواز السفر الرقمي */}
+        <Reveal className="mx-auto max-w-7xl px-6 pt-14 md:px-10">
+          <PassportTeaser landmarks={landmarks} />
+        </Reveal>
+
         {/* استكشف حسب النوع */}
         <Reveal className="mx-auto max-w-7xl px-6 pt-12 md:px-10">
           <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
@@ -369,7 +401,7 @@ export default function Home() {
                   key={category}
                   href={`/explore?category=${category}`}
                   className="glow-tile flex flex-col items-center gap-2 rounded-2xl border p-5 text-center"
-                  style={{ background: "var(--surface)", borderColor: "var(--brand-line)" }}
+                  style={{ background: "var(--surface)", borderColor: "var(--brand-line)", boxShadow: "var(--shadow-card)" }}
                 >
                   <span
                     className="flex h-12 w-12 items-center justify-center rounded-full"
@@ -438,7 +470,11 @@ export default function Home() {
         <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">
           <div
             className="grid gap-8 rounded-2xl border p-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] md:items-center md:p-10"
-            style={{ borderColor: "var(--brand-line)", background: "linear-gradient(135deg, var(--surface) 0%, #0B3A2E 100%)" }}
+            style={{
+              borderColor: "var(--brand-line)",
+              background: "linear-gradient(135deg, var(--surface) 0%, #E4EFE8 100%)",
+              boxShadow: "var(--shadow-card)",
+            }}
           >
             <div>
               <span
@@ -469,7 +505,7 @@ export default function Home() {
                   key={game.title[0]}
                   href="/games"
                   className="glow-tile flex flex-col gap-2 rounded-2xl border p-4"
-                  style={{ borderColor: "var(--brand-line)", background: "var(--surface-2)" }}
+                  style={{ borderColor: "var(--brand-line)", background: "var(--surface)" }}
                 >
                   <game.icon size={22} color="var(--brand-gold-light)" />
                   <span className="text-sm font-extrabold">{t(...game.title)}</span>
@@ -504,6 +540,21 @@ export default function Home() {
           </div>
         </Reveal>
 
+        {/* فعاليات قادمة */}
+        {upcomingEvents.length > 0 && (
+          <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">
+            <h2 className="text-2xl font-extrabold md:text-3xl">🎪 {t("فعاليات قادمة", "Upcoming events")}</h2>
+            <p className="mb-6 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
+              {t("لا تفوّتها — فعاليات قريبة من معالم المملكة", "Don't miss them — events near the Kingdom's landmarks")}
+            </p>
+            <div className="grid gap-4 md:grid-cols-2">
+              {upcomingEvents.map((ev) => (
+                <EventCard key={ev.id} event={ev} landmarkName={ev.landmarkId ? landmarkNames.get(ev.landmarkId) : undefined} />
+              ))}
+            </div>
+          </Reveal>
+        )}
+
         {/* AI teaser */}
         <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">
           <div className="relative overflow-hidden rounded-2xl">
@@ -518,7 +569,7 @@ export default function Home() {
                   className="mb-4 flex h-12 w-12 items-center justify-center rounded-full"
                   style={{ background: "rgba(241,237,225,0.15)" }}
                 >
-                  <Sparkles size={22} color="var(--brand-gold-light)" />
+                  <Sparkles size={22} color="var(--gold-on-dark)" />
                 </span>
                 <h2 className="text-2xl font-extrabold text-white md:text-3xl">{t("لست متأكدًا إلى أين تذهب؟", "Not sure where to go?")}</h2>
                 <p className="mt-2 max-w-md text-white/75">

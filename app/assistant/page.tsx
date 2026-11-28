@@ -6,8 +6,9 @@ import Link from "next/link";
 import { MapPin, RotateCcw, Send, Sparkles } from "lucide-react";
 import { Navbar } from "@/lib/components/Navbar";
 import { DiscoverJourney } from "@/lib/components/DiscoverJourney";
+import { WebSourceLinks } from "@/lib/components/WebSourceLinks";
 import { streamChat } from "@/lib/chatClient";
-import { AgeGroup, ChatSource } from "@/lib/types";
+import { AgeGroup, ChatSource, WebLink } from "@/lib/types";
 import { useLang } from "@/lib/i18n";
 
 // Labels and questions below are [Arabic, English] pairs.
@@ -39,8 +40,10 @@ function AssistantAvatar() {
 interface Message {
   role: "user" | "assistant";
   content: string;
-  // Landmarks the answer mentions, linked under it once it's complete.
+  // Landmarks the answer mentions, and the web pages it was written from,
+  // linked under it once it's complete.
   sources?: ChatSource[];
+  web?: WebLink[];
 }
 
 function AssistantPageInner() {
@@ -72,14 +75,14 @@ function AssistantPageInner() {
 
     try {
       let reply = "";
-      const sources = await streamChat(
+      const { sources, web } = await streamChat(
         { messages: nextMessages.map(({ role, content }) => ({ role, content })), ageGroup, lang },
         (replySoFar) => {
           reply = replySoFar;
           setMessages(reply ? [...nextMessages, { role: "assistant", content: reply }] : nextMessages);
         }
       );
-      setMessages([...nextMessages, { role: "assistant", content: reply, sources }]);
+      setMessages([...nextMessages, { role: "assistant", content: reply, sources, web }]);
     } catch (err) {
       // Drop a half-written answer rather than leave it in the conversation
       // as if it were complete.
@@ -235,6 +238,7 @@ function AssistantPageInner() {
                       ))}
                     </div>
                   )}
+                  <WebSourceLinks links={m.web} />
                 </div>
               </div>
             ))}

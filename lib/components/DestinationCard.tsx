@@ -29,14 +29,31 @@ export function DestinationCard({
   const { lang, t } = useLang();
   const image = landmark.image;
 
+  // Leans the card toward the pointer, a few degrees at most.
+  function tilt(e: React.PointerEvent<HTMLAnchorElement>) {
+    if (e.pointerType !== "mouse") return;
+    const box = e.currentTarget.getBoundingClientRect();
+    const x = (e.clientX - box.left) / box.width - 0.5;
+    const y = (e.clientY - box.top) / box.height - 0.5;
+    e.currentTarget.style.setProperty("--ry", `${x * 8}deg`);
+    e.currentTarget.style.setProperty("--rx", `${-y * 8}deg`);
+  }
+
+  function untilt(e: React.PointerEvent<HTMLAnchorElement>) {
+    e.currentTarget.style.setProperty("--ry", "0deg");
+    e.currentTarget.style.setProperty("--rx", "0deg");
+  }
+
   return (
     <Link
       href={`/landmarks/${landmark.id}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border transition hover:-translate-y-1"
-      style={{ borderColor: "var(--brand-line)", background: "var(--surface)" }}
+      onPointerMove={tilt}
+      onPointerLeave={untilt}
+      className="tilt-card group flex flex-col overflow-hidden rounded-3xl border hover:-translate-y-1.5 hover:shadow-[0_24px_48px_-24px_rgba(27,38,33,0.45)]"
+      style={{ borderColor: "var(--brand-line)", background: "var(--surface)", boxShadow: "var(--shadow-card)" }}
     >
       <div
-        className="relative flex h-36 items-end overflow-hidden p-3"
+        className="relative flex h-48 items-end overflow-hidden p-3"
         style={image ? undefined : { background: CATEGORY_GRADIENT[landmark.category] }}
       >
         {image && (
@@ -46,9 +63,9 @@ export function DestinationCard({
               alt={landmark.name}
               fill
               sizes="(max-width: 768px) 100vw, 25vw"
-              className="object-cover transition group-hover:scale-105"
+              className="object-cover transition duration-700 ease-out group-hover:scale-110"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           </>
         )}
         {onToggleFavorite && (
@@ -97,10 +114,10 @@ export function DestinationCard({
 
         <span
           className="mt-auto inline-flex w-fit items-center gap-1 text-sm font-semibold"
-          style={{ color: "var(--brand-gold-light)" }}
+          style={{ color: "var(--brand-green)" }}
         >
           {t("عرض التفاصيل", "View details")}
-          <ArrowLeft size={14} />
+          <ArrowLeft size={14} className="transition group-hover:-translate-x-1" />
         </span>
       </div>
     </Link>

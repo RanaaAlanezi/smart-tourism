@@ -31,6 +31,8 @@ Most tourism content is one-size-fits-all: the same paragraph for a curious chil
 - **Explore by Category** — Browse landmarks grouped by type: heritage sites, natural landmarks, historic districts.
 - **Personalized AI Explanation** — Qwen generates an explanation adapted to the selected audience: Child, Teenager, or Adult.
 - **AI Tourism Assistant** — Ask an open-ended question and get pointed toward landmarks that match your interests.
+- **Web-Grounded Answers** — When the platform's own records don't cover a question, the assistant fetches the relevant Wikipedia article (Arabic or English) and Qwen answers from it, with the source linked under the answer. A landmark's article is matched by name and checked against the landmark's coordinates; for general questions Qwen decides what to search for, or that the platform's records are enough (retrieval-augmented generation).
+- **Qwen-Selected Photos** — Landmark photos come from Wikimedia Commons. `scripts/propose-landmark-images.mjs` gathers candidate photos from each landmark's Wikipedia article and geotagged Commons photos near it; a Qwen vision model rejects signs, maps, satellite views and photos of other places, rates the rest, and picks the best. Each photo is shown with its author and license.
 
 ---
 
@@ -42,7 +44,8 @@ Most tourism content is one-size-fits-all: the same paragraph for a curious chil
 | Backend Services | Firebase |
 | Database | Firestore |
 | Authentication | Firebase Authentication |
-| AI Integration | OpenRouter (Qwen) |
+| AI Integration | OpenRouter (Qwen3 for answers, Qwen vision for photos); Ollama (Qwen2.5 7B) locally |
+| Web Sources | Wikipedia and Wikimedia Commons APIs |
 | Source Control | GitHub |
 | Deployment | Vwrcel |
 
