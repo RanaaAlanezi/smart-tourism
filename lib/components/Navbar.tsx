@@ -113,6 +113,9 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
       }
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
+        {/* The logo and the links together on the reading side (the right, in
+            Arabic), the tools on the other. */}
+        <div className="flex min-w-0 items-center gap-6">
         <Link href="/" className="group flex shrink-0 items-center gap-2.5">
           <span className="transition duration-300 group-hover:-rotate-3 group-hover:scale-110">
             <Logo />
@@ -179,6 +182,7 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
             );
           })}
         </nav>
+        </div>
 
         <div className="flex items-center gap-2">
           <button
