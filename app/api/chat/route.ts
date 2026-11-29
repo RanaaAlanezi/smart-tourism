@@ -26,6 +26,9 @@ const MAX_HISTORY_CHARS = 600;
 // tacks the refusal onto answers that needed none.
 const NOT_COVERED = "NO_DETAILS";
 const NOT_COVERED_PATTERN = /NO[_\s-]?DETAILS\.?/i;
+// The model's own wording of "the information doesn't say".
+const REFUSAL_PATTERN =
+  /(لا|ليس)\s+(يوجد|توجد|تتوفر|يتوفر|تذكر|يذكر|تحتوي|هناك)[^.]{0,40}(معلومات|المعلومات|الحقائق|المصادر|تفاصيل)|not (mentioned|stated|provided|covered)|no (information|details) (about|on)|(information|facts|sources) (do|does) not/i;
 
 const NO_DETAILS: Record<Lang, string> = {
   ar: "لا تتوفر في المنصة تفاصيل موثّقة عن هذه النقطة حتى الآن.",
@@ -378,7 +381,13 @@ export async function POST(req: NextRequest) {
         }
         if (!reply) throw new Error("model output kept drifting out of the requested language");
 
-        if (NOT_COVERED_PATTERN.test(reply)) {
+        // On a landmark's page the model is asked for the NOT_COVERED marker
+        // when it can't answer, but sometimes words the refusal itself
+        // ("لا يوجد في المعلومات ما يشير إلى..."); a short reply like that
+        // is handled the same way.
+        const notCovered =
+          NOT_COVERED_PATTERN.test(reply) || (Boolean(landmarkContext?.name) && reply.length < 200 && REFUSAL_PATTERN.test(reply));
+        if (notCovered) {
           // Say what the record does hold, then that this point isn't covered.
           const known = landmarkContext?.summary || landmarkContext?.facts || "";
           startOver();
@@ -391,7 +400,8 @@ export async function POST(req: NextRequest) {
         send({
           type: "done",
           sources: landmarksMentionedIn(reply, relevant).map(toSource),
-          web: NOT_COVERED_PATTERN.test(reply) ? [] : web.map(({ title, url }) => ({ title, url })),
+          // Sources that didn't answer the question aren't shown as if they had.
+          web: notCovered ? [] : web.map(({ title, url }) => ({ title, url })),
         });
       } catch (err) {
         if (!req.signal.aborted) {

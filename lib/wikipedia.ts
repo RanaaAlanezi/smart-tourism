@@ -44,6 +44,48 @@ interface ApiPage {
   index?: number;
   extract?: string;
   coordinates?: { lat: number; lon: number }[];
+  pageprops?: { disambiguation?: string; wikibase_item?: string };
+}
+
+// A disambiguation page lists several places of the same name ("برج
+// المملكة" is both Riyadh's Kingdom Centre and Jeddah Tower) and says
+// nothing about any of them.
+const isDisambiguation = (page: ApiPage) =>
+  page.pageprops?.disambiguation !== undefined || /\((توضيح|disambiguation)\)$/.test(page.title);
+
+// Where each Wikidata item is (its P625 coordinate location). Arabic
+// Wikipedia articles mostly keep their coordinates there rather than on the
+// page, so this is what tells a same-named place elsewhere apart.
+async function wikidataCoordinates(ids: string[]): Promise<Map<string, { lat: number; lon: number }>> {
+  const found = new Map<string, { lat: number; lon: number }>();
+  if (!ids.length) return found;
+  const url = new URL("https://www.wikidata.org/w/api.php");
+  for (const [k, v] of Object.entries({ action: "wbgetentities", format: "json", ids: ids.join("|"), props: "claims" })) {
+    url.searchParams.set(k, v);
+  }
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(5000), next: { revalidate: 86400 } });
+    if (!res.ok) return found;
+    const data = await res.json();
+    for (const [id, entity] of Object.entries(data?.entities ?? {})) {
+      const value = (entity as { claims?: { P625?: { mainsnak?: { datavalue?: { value?: { latitude: number; longitude: number } } } }[] } })
+        .claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+      if (value) found.set(id, { lat: value.latitude, lon: value.longitude });
+    }
+  } catch {
+    // Without Wikidata the page's own coordinates (if any) still apply.
+  }
+  return found;
+}
+
+// Each page's coordinates: its own, or else its Wikidata item's.
+async function locate(pages: ApiPage[]): Promise<Map<string, { lat: number; lon: number } | null>> {
+  const fromWikidata = await wikidataCoordinates(
+    pages.filter((p) => !p.coordinates?.[0] && p.pageprops?.wikibase_item).map((p) => p.pageprops!.wikibase_item!)
+  );
+  return new Map(
+    pages.map((p) => [p.title, p.coordinates?.[0] ?? (p.pageprops?.wikibase_item ? fromWikidata.get(p.pageprops.wikibase_item) ?? null : null)])
+  );
 }
 
 // Wikipedia answers in a few hundred milliseconds; the timeout keeps a slow
@@ -82,10 +124,40 @@ function clean(extract: string, maxChars: number): string {
     .slice(0, maxChars);
 }
 
-// The Wikipedia article about a landmark, matched by its exact English or
-// Arabic name and accepted only if the article's coordinates (when it has
-// any) are near the landmark's. Its text is cut to maxChars.
+// How close a search result must be to count as the landmark itself: a
+// search, unlike an exact title, often finds things merely nearby.
+const SEARCH_MAX_KM = 25;
+
+// The Wikipedia article about a landmark: the article it was written from,
+// or the one titled exactly with its Arabic or English name, or else the
+// top search result for its name and city. Disambiguation pages never
+// count, and an article is accepted only if it's where the landmark is
+// (by its own or its Wikidata coordinates). Its text is cut to maxChars.
 export async function landmarkArticle(landmark: Located, maxChars: number): Promise<WebSource | null> {
+  const exact = await exactArticle(landmark, maxChars);
+  if (exact) return exact;
+  if (landmark.latitude == null || landmark.longitude == null) return null;
+  const here = { lat: landmark.latitude, lon: landmark.longitude };
+  const arabic = landmark.name.replace(/\s*\([^)]*\)/g, "").trim() || landmark.name;
+  const found = await query("ar", {
+    generator: "search",
+    gsrsearch: `${arabic} ${landmark.city ?? ""}`.trim(),
+    gsrlimit: "5",
+    prop: "coordinates|pageprops",
+    colimit: "max",
+  });
+  const candidates = found.sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).filter((p) => !isDisambiguation(p));
+  const where = await locate(candidates);
+  const match = candidates.find((p) => {
+    const at = where.get(p.title);
+    return at && km(here, at) <= SEARCH_MAX_KM;
+  });
+  if (!match) return null;
+  const [page] = await query("ar", { titles: match.title, prop: "extracts", explaintext: "1" });
+  return page?.extract ? { title: page.title, url: articleUrl("ar", page.title), text: clean(page.extract, maxChars) } : null;
+}
+
+async function exactArticle(landmark: Located, maxChars: number): Promise<WebSource | null> {
   const here =
     landmark.latitude != null && landmark.longitude != null ? { lat: landmark.latitude, lon: landmark.longitude } : null;
   const arabic = landmark.name.replace(/\s*\([^)]*\)/g, "").trim() || landmark.name;
@@ -100,11 +172,11 @@ export async function landmarkArticle(landmark: Located, maxChars: number): Prom
     const [page] = await query(wiki, {
       titles: title,
       redirects: "1",
-      prop: "extracts|coordinates",
+      prop: "extracts|coordinates|pageprops",
       explaintext: "1",
     });
-    if (!page?.extract) continue;
-    const coord = page.coordinates?.[0];
+    if (!page?.extract || isDisambiguation(page)) continue;
+    const coord = (await locate([page])).get(page.title);
     if (here && coord && km(here, coord) > MAX_KM) continue;
     return { title: page.title, url: articleUrl(wiki, page.title), text: clean(page.extract, maxChars) };
   }
