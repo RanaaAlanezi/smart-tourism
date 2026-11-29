@@ -6,37 +6,63 @@ import { TourismEvent } from "@/lib/types";
 import { formatEventDates, isHappeningNow } from "@/lib/events";
 import { useLang } from "@/lib/i18n";
 
-// One event: its dates as a calendar tab, title, place, and a link out.
+// One event as a photo card: the picture with its start date and an "on
+// now" badge over it, then the title, a line of description, where and when,
+// and a link to its own page.
 export function EventCard({ event, landmarkName }: { event: TourismEvent; landmarkName?: string }) {
   const { lang, t } = useLang();
   const now = isHappeningNow(event);
   const start = new Date(`${event.startDate}T12:00:00`);
+  const month = start.toLocaleDateString(lang === "en" ? "en-GB" : "ar-SA-u-ca-gregory", { month: "short" });
 
   return (
-    <div
-      className="flex gap-4 rounded-2xl border p-4 transition hover:-translate-y-0.5"
+    <article
+      className="group flex h-full flex-col overflow-hidden rounded-3xl border transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_48px_-24px_rgba(27,38,33,0.45)]"
       style={{ borderColor: now ? "var(--brand-gold)" : "var(--brand-line)", background: "var(--surface)", boxShadow: "var(--shadow-card)" }}
     >
       <div
-        className="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl text-white"
-        style={{ background: "linear-gradient(160deg, #0B5D48, #073A2D)" }}
+        className="relative h-44 overflow-hidden"
+        style={event.image ? undefined : { background: "linear-gradient(150deg, #0B5D48, #073A2D)" }}
       >
-        <span className="text-xl font-black leading-none">{start.getDate()}</span>
-        <span className="mt-1 text-[0.65rem] font-bold" style={{ color: "var(--gold-on-dark)" }}>
-          {start.toLocaleDateString(lang === "en" ? "en-GB" : "ar-SA-u-ca-gregory", { month: "short" })}
-        </span>
-      </div>
-      <div className="min-w-0 flex-1">
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className="font-extrabold leading-snug">{event.title}</h3>
-          {now && (
-            <span className="rounded-full px-2 py-0.5 text-[0.65rem] font-bold" style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}>
-              {t("قائمة الآن", "On now")}
-            </span>
-          )}
+        {event.image ? (
+          // A plain img: events can point at any host, which next/image
+          // would have to be configured for one by one.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={event.image}
+            alt={event.title}
+            loading="lazy"
+            className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
+          />
+        ) : (
+          <CalendarDays size={48} className="absolute inset-0 m-auto opacity-30" color="#E4C892" />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/10" />
+
+        <div className="absolute start-3 top-3 flex h-14 w-12 flex-col items-center justify-center rounded-xl bg-white/95 shadow-md backdrop-blur">
+          <span className="text-lg font-black leading-none" style={{ color: "var(--brand-green)" }}>{start.getDate()}</span>
+          <span className="mt-0.5 text-[0.62rem] font-bold" style={{ color: "var(--brand-gold-light)" }}>{month}</span>
         </div>
-        <p className="mt-1 line-clamp-2 text-sm" style={{ color: "var(--text-muted)" }}>{event.description}</p>
-        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold" style={{ color: "var(--text-muted)" }}>
+        {now && (
+          <span
+            className="absolute end-3 top-3 flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.68rem] font-bold shadow-md"
+            style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
+          >
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full" style={{ background: "var(--brand-green-dark)" }} />
+            {t("قائمة الآن", "On now")}
+          </span>
+        )}
+        {event.image && event.imageCredit && (
+          <span className="absolute bottom-2 end-3 text-[0.6rem] text-white/75">{t(`الصورة: ${event.imageCredit}`, `Photo: ${event.imageCredit}`)}</span>
+        )}
+      </div>
+
+      <div className="flex flex-1 flex-col p-4">
+        <h3 className="font-extrabold leading-snug">{event.title}</h3>
+        {event.description && (
+          <p className="mt-1.5 line-clamp-2 text-sm leading-6" style={{ color: "var(--text-muted)" }}>{event.description}</p>
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold" style={{ color: "var(--text-muted)" }}>
           <span className="flex items-center gap-1">
             <CalendarDays size={12} />
             {formatEventDates(event, lang)}
@@ -49,14 +75,20 @@ export function EventCard({ event, landmarkName }: { event: TourismEvent; landma
               event.city
             )}
           </span>
-          {event.url && (
-            <a href={event.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1" style={{ color: "var(--brand-green)" }}>
-              <ExternalLink size={12} />
-              {t("التفاصيل والتذاكر", "Details & tickets")}
-            </a>
-          )}
         </div>
+        {event.url && (
+          <a
+            href={event.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-auto inline-flex w-fit items-center gap-1.5 pt-4 text-sm font-bold"
+            style={{ color: "var(--brand-green)" }}
+          >
+            {t("التفاصيل والتذاكر", "Details & tickets")}
+            <ExternalLink size={13} />
+          </a>
+        )}
       </div>
-    </div>
+    </article>
   );
 }

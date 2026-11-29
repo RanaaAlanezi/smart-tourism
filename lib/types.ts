@@ -120,5 +120,9 @@ export interface TourismEvent {
   longitude?: number | null;
   // Tickets or details elsewhere.
   url?: string | null;
+  // A photo for the card (a path under /events/ or a full URL), and who
+  // it's from.
+  image?: string | null;
+  imageCredit?: string | null;
   createdAt: number;
 }

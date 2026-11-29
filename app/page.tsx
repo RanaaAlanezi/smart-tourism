@@ -23,6 +23,7 @@ import { MapExplorer } from "@/lib/components/MapExplorer";
 import { CountUp, Reveal } from "@/lib/components/Motion";
 import { MoodPicker } from "@/lib/components/MoodPicker";
 import { PassportTeaser } from "@/lib/components/PassportTeaser";
+import { RegionExplorer } from "@/lib/components/RegionExplorer";
 import { EventCard } from "@/lib/components/EventCard";
 import { getEvents, isUpcoming } from "@/lib/events";
 import { TourismEvent } from "@/lib/types";
@@ -30,7 +31,7 @@ import { SurpriseMe } from "@/lib/components/SurpriseMe";
 import { getLandmarks } from "@/lib/landmarks";
 import { Landmark } from "@/lib/types";
 import { getCityTemperature } from "@/lib/weather";
-import { FilterCategory, filterLabel, CATEGORY_ICON, CATEGORY_PIN_COLOR } from "@/lib/categories";
+import { FilterCategory, filterLabel, CATEGORY_GRADIENT, CATEGORY_ICON, CATEGORY_PIN_COLOR } from "@/lib/categories";
 import { useLang } from "@/lib/i18n";
 import { localizeLandmarks } from "@/lib/landmark-i18n";
 import { useFavorites } from "@/lib/favorites";
@@ -145,6 +146,19 @@ export default function Home() {
     );
     return () => clearTimeout(timer);
   }, [spotlight, featuredLandmarks.length]);
+
+  // Each type's tile shows one of its featured landmarks (else any with a
+  // photo), and how many landmarks it has.
+  const typeCovers = useMemo(
+    () =>
+      Object.fromEntries(
+        TYPE_TILES.map((category) => {
+          const items = landmarks.filter((l) => l.category === category);
+          return [category, { cover: items.find((l) => l.featured && l.image) ?? items.find((l) => l.image), count: items.length }];
+        })
+      ) as Record<FilterCategory, { cover?: Landmark; count: number }>,
+    [landmarks]
+  );
 
   const stats = [
     { label: t("معلم سياحي", "Landmarks"), value: landmarks.length },
@@ -393,27 +407,54 @@ export default function Home() {
               <ArrowLeft size={14} />
             </Link>
           </div>
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-6">
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
             {TYPE_TILES.map((category) => {
               const Icon = CATEGORY_ICON[category];
+              const { cover, count } = typeCovers[category];
               return (
                 <Link
                   key={category}
                   href={`/explore?category=${category}`}
-                  className="glow-tile flex flex-col items-center gap-2 rounded-2xl border p-5 text-center"
-                  style={{ background: "var(--surface)", borderColor: "var(--brand-line)", boxShadow: "var(--shadow-card)" }}
+                  className="group relative h-44 overflow-hidden rounded-3xl"
+                  style={{ background: CATEGORY_GRADIENT[category], boxShadow: "var(--shadow-card)" }}
                 >
-                  <span
-                    className="flex h-12 w-12 items-center justify-center rounded-full"
-                    style={{ background: `${CATEGORY_PIN_COLOR[category]}22` }}
-                  >
-                    <Icon size={22} color={CATEGORY_PIN_COLOR[category]} />
-                  </span>
-                  <span className="text-sm font-bold">{filterLabel(category, lang)}</span>
+                  {cover?.image && (
+                    <Image
+                      src={cover.image}
+                      alt=""
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
+                      className="object-cover transition duration-700 ease-out group-hover:scale-110"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-4 text-white">
+                    <span
+                      className="mb-2 flex h-9 w-9 items-center justify-center rounded-full backdrop-blur transition duration-300 group-hover:scale-110"
+                      style={{ background: "rgba(255,255,255,0.9)" }}
+                    >
+                      <Icon size={17} color={CATEGORY_PIN_COLOR[category]} />
+                    </span>
+                    <span className="block text-base font-extrabold">{filterLabel(category, lang)}</span>
+                    <span className="text-xs font-semibold text-white/75">{t(`${count} معلم`, `${count} landmarks`)}</span>
+                  </div>
                 </Link>
               );
             })}
           </div>
+        </Reveal>
+
+        {/* استكشف المناطق */}
+        <Reveal className="mx-auto max-w-7xl px-6 pt-14 md:px-10">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h2 className="text-2xl font-extrabold md:text-3xl">{t("استكشف مناطق المملكة", "Explore the Kingdom's regions")}</h2>
+              <p className="mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
+                {t("13 منطقة، لكل واحدة حكايتها", "13 regions, each with its own story")}
+              </p>
+            </div>
+          </div>
+          <RegionExplorer landmarks={landmarks} />
         </Reveal>
 
         {/* DESTINATIONS */}
@@ -543,11 +584,11 @@ export default function Home() {
         {/* فعاليات قادمة */}
         {upcomingEvents.length > 0 && (
           <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">
-            <h2 className="text-2xl font-extrabold md:text-3xl">🎪 {t("فعاليات قادمة", "Upcoming events")}</h2>
+            <h2 className="text-2xl font-extrabold md:text-3xl">{t("فعاليات قادمة", "Upcoming events")}</h2>
             <p className="mb-6 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
-              {t("لا تفوّتها — فعاليات قريبة من معالم المملكة", "Don't miss them — events near the Kingdom's landmarks")}
+              {t("لا تفوّتها — مواسم وفعاليات في مدن المملكة", "Don't miss them — seasons and events across the Kingdom")}
             </p>
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {upcomingEvents.map((ev) => (
                 <EventCard key={ev.id} event={ev} landmarkName={ev.landmarkId ? landmarkNames.get(ev.landmarkId) : undefined} />
               ))}

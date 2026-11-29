@@ -6,7 +6,7 @@ import { Landmark, TourismEvent } from "@/lib/types";
 import { deleteEvent, getEvents, isUpcoming, saveEvent } from "@/lib/events";
 import { EventCard } from "./EventCard";
 
-const EMPTY = { title: "", description: "", startDate: "", endDate: "", city: "", landmarkId: "", url: "" };
+const EMPTY = { title: "", description: "", startDate: "", endDate: "", city: "", landmarkId: "", url: "", image: "", imageCredit: "" };
 
 const inputClass = "w-full rounded-lg border px-3 py-2 text-sm outline-none";
 const inputStyle = { borderColor: "var(--brand-line)", background: "var(--background)" };
@@ -85,6 +85,8 @@ export function AdminEvents({ landmarks }: { landmarks: Landmark[] }) {
         latitude: landmark?.latitude ?? null,
         longitude: landmark?.longitude ?? null,
         url: form.url.trim() || null,
+        image: form.image.trim() || null,
+        imageCredit: form.image.trim() ? form.imageCredit.trim() || null : null,
         createdAt: Date.now(),
       });
       setForm(EMPTY);
@@ -110,7 +112,7 @@ export function AdminEvents({ landmarks }: { landmarks: Landmark[] }) {
 
   return (
     <section className="mt-12">
-      <h2 className="text-2xl font-extrabold">الفعاليات 🎪</h2>
+      <h2 className="text-2xl font-extrabold">الفعاليات</h2>
       <p className="mt-1 mb-6 text-sm" style={{ color: "var(--text-muted)" }}>
         أضيفي فعالية، وتظهر للزوار في صفحة المعلم المرتبطة به والمعالم القريبة منها، وفي الصفحة الرئيسية.
       </p>
@@ -145,6 +147,12 @@ export function AdminEvents({ landmarks }: { landmarks: Landmark[] }) {
           <Field label="رابط التفاصيل أو التذاكر (اختياري)">
             <input value={form.url} onChange={(e) => setForm({ ...form, url: e.target.value })} placeholder="https://..." dir="ltr" className={inputClass} style={inputStyle} />
           </Field>
+          <Field label="رابط صورة الفعالية (اختياري)">
+            <input value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} placeholder="https://..." dir="ltr" className={inputClass} style={inputStyle} />
+          </Field>
+          <Field label="مصدر الصورة (مثال: Visit Saudi)">
+            <input value={form.imageCredit} onChange={(e) => setForm({ ...form, imageCredit: e.target.value })} className={inputClass} style={inputStyle} />
+          </Field>
           <div className="sm:col-span-2">
             <Field label="وصف قصير">
               <textarea value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} rows={3} className={inputClass} style={inputStyle} />
@@ -168,7 +176,7 @@ export function AdminEvents({ landmarks }: { landmarks: Landmark[] }) {
             <button
               onClick={() => handleDelete(ev.id)}
               aria-label="حذف"
-              className="absolute end-3 top-3 rounded-lg p-2 text-red-500"
+              className="absolute bottom-3 end-3 rounded-lg p-2 text-red-500"
               style={{ background: "var(--surface-2)" }}
             >
               <Trash2 size={14} />

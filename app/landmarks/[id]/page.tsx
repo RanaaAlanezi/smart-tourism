@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState, use as useUnwrap } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronLeft, Gamepad2, Map as MapIcon, MapPin, Sparkles } from "lucide-react";
+import { CalendarDays, ChevronLeft, Gamepad2, Map as MapIcon, MapPin, Sparkles } from "lucide-react";
 import { addDoc, collection, serverTimestamp } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { useAuth } from "@/lib/AuthProvider";
@@ -550,7 +550,10 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
         {/* events at or near this landmark */}
         {nearbyEvents.length > 0 && (
           <section className={`${CARD_CLASS} lg:col-span-2`} style={CARD_STYLE}>
-            <h2 className="text-lg font-extrabold">🎪 {t("فعاليات قريبة منك", "Events nearby")}</h2>
+            <h2 className="flex items-center gap-2 text-lg font-extrabold">
+              <CalendarDays size={18} color="var(--brand-gold)" />
+              {t("فعاليات قريبة منك", "Events nearby")}
+            </h2>
             <p className="mb-4 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
               {t(`فعاليات قادمة في ${landmark.city} وما حولها`, `Upcoming events in and around ${landmark.city}`)}
             </p>

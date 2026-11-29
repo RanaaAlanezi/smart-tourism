@@ -13,7 +13,7 @@ import { useLang } from "@/lib/i18n";
 
 // Results per "page" of the grid.
 const PAGE_SIZE = 24;
-import { localizeLandmarks } from "@/lib/landmark-i18n";
+import { arabicRegion, localizeLandmarks, REGION_EN } from "@/lib/landmark-i18n";
 import { useFavorites } from "@/lib/favorites";
 
 function ExplorePageInner() {
@@ -31,6 +31,8 @@ function ExplorePageInner() {
     (searchParams.get("category") as FilterCategory) || "all"
   );
   const [city, setCity] = useState<string>("all");
+  // From a region card on the homepage; held as the Arabic region name.
+  const [region, setRegion] = useState<string | null>(searchParams.get("region"));
   // How many results are shown; "show more" adds a page at a time, and any
   // change of filter starts again from the first page.
   const [shown, setShown] = useState(PAGE_SIZE);
@@ -74,12 +76,13 @@ function ExplorePageInner() {
         matchesTag;
       const matchesCategory = category === "all" || l.category === category;
       const matchesCity = city === "all" || l.city === city;
-      return matchesQuery && matchesCategory && matchesCity;
+      const matchesRegion = !region || arabicRegion(l.region) === region;
+      return matchesQuery && matchesCategory && matchesCity && matchesRegion;
     })
       // Landmarks with a photo first: a page of placeholder gradients is
       // a poor first impression.
       .sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)));
-  }, [landmarks, query, category, city]);
+  }, [landmarks, query, category, city, region]);
 
   return (
     <>
@@ -127,6 +130,27 @@ function ExplorePageInner() {
               ))}
             </select>
           </div>
+
+          {region && (
+            <div className="mt-4 flex items-center gap-2">
+              <span
+                className="flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-bold"
+                style={{ background: "var(--brand-green)", color: "white" }}
+              >
+                {lang === "en" ? REGION_EN[region] || region : region}
+                <button
+                  onClick={() => {
+                    setRegion(null);
+                    setShown(PAGE_SIZE);
+                  }}
+                  aria-label={t("إزالة فلتر المنطقة", "Clear region filter")}
+                  className="rounded-full px-1 text-white/80 hover:text-white"
+                >
+                  ✕
+                </button>
+              </span>
+            </div>
+          )}
 
           {/* category chips */}
           <div className="mt-4 flex flex-wrap gap-2">

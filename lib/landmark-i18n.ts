@@ -234,3 +234,9 @@ export function localizeLandmarks<T extends Landmark>(landmarks: T[], lang: Lang
 export function arabicCity(city: string): string {
   return Object.keys(CITY_EN).find((arabic) => CITY_EN[arabic] === city) || city;
 }
+
+// The Arabic region name for a region shown in either language — Explore's
+// region filter is keyed by the Arabic name.
+export function arabicRegion(region: string): string {
+  return Object.keys(REGION_EN).find((arabic) => REGION_EN[arabic] === region) || region;
+}
