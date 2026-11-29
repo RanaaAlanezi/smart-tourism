@@ -90,7 +90,9 @@ export interface WebLink {
 export type ChatStreamEvent =
   | { type: "delta"; text: string }
   | { type: "reset" }
-  | { type: "done"; sources: ChatSource[]; web: WebLink[] }
+  // `general`: the answer is from the model's own knowledge, not from the
+  // platform's records or the web sources.
+  | { type: "done"; sources: ChatSource[]; web: WebLink[]; general?: boolean }
   | { type: "error"; message: string };
 
 export interface Interaction {

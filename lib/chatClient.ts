@@ -16,7 +16,7 @@ export interface ChatRequest {
 export async function streamChat(
   request: ChatRequest,
   onText: (replySoFar: string) => void
-): Promise<{ sources: ChatSource[]; web: WebLink[] }> {
+): Promise<{ sources: ChatSource[]; web: WebLink[]; general: boolean }> {
   const res = await fetch("/api/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -33,6 +33,7 @@ export async function streamChat(
   let reply = "";
   let sources: ChatSource[] | null = null;
   let web: WebLink[] = [];
+  let general = false;
 
   while (true) {
     const { value, done } = await reader.read();
@@ -53,6 +54,7 @@ export async function streamChat(
       } else if (event.type === "done") {
         sources = event.sources;
         web = event.web ?? [];
+        general = Boolean(event.general);
       } else {
         throw new Error(event.message);
       }
@@ -68,5 +70,5 @@ export async function streamChat(
         : "انقطع الاتصال قبل اكتمال الإجابة. حاول مرة أخرى."
     );
   }
-  return { sources, web };
+  return { sources, web, general };
 }

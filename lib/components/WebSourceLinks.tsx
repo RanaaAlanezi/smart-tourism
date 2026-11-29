@@ -3,9 +3,18 @@ import { WebLink } from "@/lib/types";
 import { useLang } from "@/lib/i18n";
 
 // The web pages an assistant answer was written from, under the answer, so
-// a visitor can check what it says.
-export function WebSourceLinks({ links }: { links?: WebLink[] }) {
+// a visitor can check what it says — or, for an answer from the model's own
+// knowledge, a note saying so.
+export function WebSourceLinks({ links, general = false }: { links?: WebLink[]; general?: boolean }) {
   const { t } = useLang();
+  if (general) {
+    return (
+      <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold" style={{ color: "var(--text-muted)" }}>
+        <span>🧠</span>
+        {t("من المعرفة العامة للذكاء الاصطناعي (Qwen) — ليست من مصدر موثّق", "From the AI's general knowledge (Qwen) — not from a verified source")}
+      </p>
+    );
+  }
   if (!links?.length) return null;
   return (
     <div className="mt-2 flex flex-wrap items-center gap-2 text-xs">

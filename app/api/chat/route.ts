@@ -19,16 +19,23 @@ const AGE_STYLE: Record<AgeGroup, string> = {
 const MAX_HISTORY_TURNS = 6;
 const MAX_HISTORY_CHARS = 600;
 
-// What the model replies, on a landmark's page, when the record doesn't
-// answer the question. It is asked only for this marker, and the visitor is
-// shown NO_DETAILS below instead: left to word the refusal itself, the 7B
-// model either says a bare "that is not in the information provided" or
-// tacks the refusal onto answers that needed none.
-const NOT_COVERED = "NO_DETAILS";
+// A refusal marker the model was once asked for when the record didn't
+// answer the question. It now answers from its own knowledge instead (see
+// GENERAL_MARKER), but a stray marker, or a refusal in its own words, is
+// still turned into NO_DETAILS rather than shown bare.
 const NOT_COVERED_PATTERN = /NO[_\s-]?DETAILS\.?/i;
 // The model's own wording of "the information doesn't say".
 const REFUSAL_PATTERN =
   /(لا|ليس)\s+(يوجد|توجد|تتوفر|يتوفر|تذكر|يذكر|تحتوي|هناك)[^.]{0,40}(معلومات|المعلومات|الحقائق|المصادر|تفاصيل)|not (mentioned|stated|provided|covered)|no (information|details) (about|on)|(information|facts|sources) (do|does) not/i;
+
+// What the model puts first when its answer comes from its own knowledge
+// rather than the facts and web sources handed to it. It's removed from the
+// text, and the visitor is told instead (see `general` in the done event).
+const GENERAL_MARKER = "[GENERAL]";
+// At the very start of a reply (the brackets sometimes go missing), and
+// anywhere else in it.
+const GENERAL_AT_START = /^\s*\[?\s*GENERAL\s*\]?\s*:?\s*/;
+const GENERAL_ANYWHERE = /\[GENERAL\]\s*:?\s*/g;
 
 const NO_DETAILS: Record<Lang, string> = {
   ar: "لا تتوفر في المنصة تفاصيل موثّقة عن هذه النقطة حتى الآن.",
@@ -119,13 +126,17 @@ function buildSystemPrompt(ageGroup: AgeGroup, singleLandmark: boolean, lang: La
 
   return (
     `You are the assistant of "Smart Tourism", a guide to travel and landmarks in Saudi Arabia. ${scope} ` +
-    `A message may also come with "Web sources": Wikipedia articles fetched for the question. The landmark facts come first; use the web sources for what the facts don't cover, and never to contradict them. Do not write links or mention where the information came from — the sources are shown under your answer. ` +
-    `Base your answer only on the facts and web sources given; do not invent names, dates, or facts that aren't there. ` +
+    `A message may also come with "Web sources": Wikipedia articles fetched for the question. ` +
+    `The landmark facts and web sources are verified, so use them first, and never contradict them. Do not write links or mention where the information came from — the sources are shown under your answer. ` +
+    // A guide that only ever says "no information" is no help; but the
+    // visitor should know which answers rest on verified sources.
+    `When the facts and web sources don't answer the question, answer it anyway from your own knowledge, like a knowledgeable and helpful guide — and in that case begin your reply with exactly ${GENERAL_MARKER} (it is removed before the visitor sees it, and they are told the answer is from general knowledge). ` +
+    `You may answer any question the visitor asks, including ones that aren't about tourism, briefly and helpfully. ` +
+    `Never make up prices, ticket details, opening hours or phone numbers, which change often: for those, give what you know in general terms and advise checking the official source. ` +
     (singleLandmark
-      ? `A question about the landmark's importance or what makes it special is answered from what the facts and sources say about it — when it was built or opened, what it is known for, its role — even for a modern landmark; never answer such a question with ${NOT_COVERED}. ` +
-        `If neither the facts nor the web sources answer the visitor's question (e.g. opening hours, prices, suitability for families or children), never guess: reply with exactly ${NOT_COVERED} and nothing else. When they do answer the question, answer it normally and do not mention what is missing. `
-      : `If asked about something neither the facts nor the web sources state (e.g. opening hours, prices, suitability for families or children), say there is no confirmed information on that instead of guessing. `) +
-    `Never state a superlative (e.g. "the tallest", "the largest", "the oldest", "the first", "the only") about anything unless that exact claim is written in the facts or web sources — superlatives go out of date and are the most common way you get facts wrong. ` +
+      ? `A question about the landmark's importance or what makes it special is answered from what it is known for — when it was built or opened, its role, what makes it stand out — even for a modern landmark. `
+      : "") +
+    `Do not state a superlative (e.g. "the tallest", "the largest", "the oldest", "the first") unless you are sure of it — superlatives go out of date and are a common way to get facts wrong. ` +
     `${AGE_STYLE[ageGroup]} Keep the answer short and focused. Write plain text with no markdown symbols such as ** or #. ` +
     language
   );
@@ -290,16 +301,23 @@ export async function POST(req: NextRequest) {
       const send = (event: ChatStreamEvent) => controller.enqueue(encoder.encode(JSON.stringify(event) + "\n"));
       try {
         let reply = "";
-        // The opening characters are held back until it's clear the answer
-        // isn't the NOT_COVERED marker, so the marker never reaches the page.
+        // The opening characters are held back until it's clear whether the
+        // answer starts with a marker (GENERAL_MARKER, or a stray NO_DETAILS), so a
+        // marker never reaches the page.
         let held = "";
         let holding = true;
+        // The answer comes from the model's own knowledge, not the sources.
+        let general = false;
         const emit = (text: string) => {
           reply += text;
           if (!holding) return send({ type: "delta", text });
           held += text;
-          if (held.trim().length <= NOT_COVERED.length + 2 || NOT_COVERED_PATTERN.test(held)) return;
+          if (held.trim().length <= GENERAL_MARKER.length + 3 || NOT_COVERED_PATTERN.test(held)) return;
           holding = false;
+          if (GENERAL_AT_START.test(held)) {
+            general = true;
+            held = held.replace(GENERAL_AT_START, "");
+          }
           send({ type: "delta", text: held });
         };
         // In an Arabic answer, a word in Latin letters that the landmarks'
@@ -309,7 +327,9 @@ export async function POST(req: NextRequest) {
         const arabicSource = [...grounding.map((l) => `${l.name} ${l.facts}`), ...web.map((s) => s.text)].join(" ");
         const hasStrayLatin = (text: string) =>
           lang === "ar" &&
-          (text.replace(NOT_COVERED_PATTERN, "").match(/[A-Za-z]{3,}/g) || []).some((word) => !arabicSource.includes(word));
+          (text.replace(NOT_COVERED_PATTERN, "").replace(GENERAL_AT_START, "").replace(GENERAL_ANYWHERE, "").match(/[A-Za-z]{3,}/g) || []).some(
+            (word) => !arabicSource.includes(word)
+          );
         let spare = "";
         // The same request ending in a short Arabic cue. Raising the
         // temperature alone doesn't stop the transliteration; this does
@@ -325,6 +345,7 @@ export async function POST(req: NextRequest) {
           reply = "";
           held = "";
           holding = true;
+          general = false;
           send({ type: "reset" });
         };
 
@@ -376,16 +397,17 @@ export async function POST(req: NextRequest) {
           startOver();
         }
         if (!reply && spare) {
+          // Nothing of it was shown yet (startOver cleared it); it goes out
+          // below, like an answer still held back.
           reply = spare;
-          holding = false;
-          send({ type: "delta", text: reply });
+          held = spare;
+          holding = true;
         }
         if (!reply) throw new Error("model output kept drifting out of the requested language");
 
-        // On a landmark's page the model is asked for the NOT_COVERED marker
-        // when it can't answer, but sometimes words the refusal itself
-        // ("لا يوجد في المعلومات ما يشير إلى..."); a short reply like that
-        // is handled the same way.
+        // On a landmark's page a bare refusal ("لا يوجد في المعلومات ما يشير
+        // إلى...") is replaced by what the record does say, as is a stray
+        // NO_DETAILS marker.
         const notCovered =
           NOT_COVERED_PATTERN.test(reply) || (Boolean(landmarkContext?.name) && reply.length < 200 && REFUSAL_PATTERN.test(reply));
         if (notCovered) {
@@ -394,15 +416,27 @@ export async function POST(req: NextRequest) {
           startOver();
           reply = `${known} ${NO_DETAILS[lang]}`.trim();
           send({ type: "delta", text: reply });
-        } else if (holding) {
-          // A short answer that never outgrew the held-back opening.
-          send({ type: "delta", text: held });
+        } else {
+          general = general || GENERAL_AT_START.test(reply) || GENERAL_ANYWHERE.test(reply);
+          GENERAL_ANYWHERE.lastIndex = 0;
+          const cleaned = reply.replace(GENERAL_AT_START, "").replace(GENERAL_ANYWHERE, "").trim();
+          if (holding) {
+            // Never released: a short answer, or the spare one.
+            send({ type: "delta", text: cleaned });
+          } else if (cleaned !== reply.replace(GENERAL_AT_START, "").trim()) {
+            // The marker turned up mid-answer, after text had been shown.
+            startOver();
+            general = true;
+            send({ type: "delta", text: cleaned });
+          }
+          reply = cleaned;
         }
         send({
           type: "done",
           sources: landmarksMentionedIn(reply, relevant).map(toSource),
           // Sources that didn't answer the question aren't shown as if they had.
-          web: notCovered ? [] : web.map(({ title, url }) => ({ title, url })),
+          web: notCovered || general ? [] : web.map(({ title, url }) => ({ title, url })),
+          general,
         });
       } catch (err) {
         if (!req.signal.aborted) {

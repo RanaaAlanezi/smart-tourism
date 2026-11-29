@@ -59,8 +59,10 @@ const BASIC_QUESTIONS: [string, string][] = [
 interface QaMessage {
   role: "user" | "assistant";
   content: string;
-  // The web pages an answer was written from, once it's complete.
+  // The web pages an answer was written from, once it's complete, or that
+  // it's from the model's general knowledge.
   web?: WebLink[];
+  general?: boolean;
 }
 
 const CARD_CLASS = "rounded-2xl border p-5 md:p-6";
@@ -256,7 +258,7 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
 
     try {
       let reply = "";
-      const { web } = await streamChat(
+      const { web, general } = await streamChat(
         {
           messages: next.map(({ role, content }) => ({ role, content })),
           ageGroup,
@@ -281,7 +283,7 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
           setQaMessages(replySoFar ? [...next, { role: "assistant", content: replySoFar }] : next);
         }
       );
-      setQaMessages([...next, { role: "assistant", content: reply, web }]);
+      setQaMessages([...next, { role: "assistant", content: reply, web, general }]);
     } catch (err) {
       // Drop a half-written answer rather than leave it in the conversation
       // as if it were complete.
@@ -496,7 +498,7 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
                     }
                   >
                     {m.content}
-                    {m.role === "assistant" && <WebSourceLinks links={m.web} />}
+                    {m.role === "assistant" && <WebSourceLinks links={m.web} general={m.general} />}
                   </div>
                 </div>
               ))}

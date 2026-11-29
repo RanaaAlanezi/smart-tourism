@@ -44,6 +44,7 @@ interface Message {
   // linked under it once it's complete.
   sources?: ChatSource[];
   web?: WebLink[];
+  general?: boolean;
 }
 
 function AssistantPageInner() {
@@ -75,14 +76,14 @@ function AssistantPageInner() {
 
     try {
       let reply = "";
-      const { sources, web } = await streamChat(
+      const { sources, web, general } = await streamChat(
         { messages: nextMessages.map(({ role, content }) => ({ role, content })), ageGroup, lang },
         (replySoFar) => {
           reply = replySoFar;
           setMessages(reply ? [...nextMessages, { role: "assistant", content: reply }] : nextMessages);
         }
       );
-      setMessages([...nextMessages, { role: "assistant", content: reply, sources, web }]);
+      setMessages([...nextMessages, { role: "assistant", content: reply, sources, web, general }]);
     } catch (err) {
       // Drop a half-written answer rather than leave it in the conversation
       // as if it were complete.
@@ -238,7 +239,7 @@ function AssistantPageInner() {
                       ))}
                     </div>
                   )}
-                  <WebSourceLinks links={m.web} />
+                  <WebSourceLinks links={m.web} general={m.general} />
                 </div>
               </div>
             ))}
