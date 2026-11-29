@@ -126,6 +126,21 @@ export default function Home() {
       <HomeHero landmarks={landmarks} stats={stats} />
 
       <main className="flex-1" style={{ background: "var(--background)" }}>
+        {/* فعاليات قادمة */}
+        {upcomingEvents.length > 0 && (
+          <Reveal className="mx-auto max-w-7xl px-6 pt-14 md:px-10">
+            <h2 className="text-2xl font-extrabold md:text-3xl">{t("فعاليات قادمة", "Upcoming events")}</h2>
+            <p className="mb-6 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
+              {t("لا تفوّتها — مواسم وفعاليات في مدن المملكة", "Don't miss them — seasons and events across the Kingdom")}
+            </p>
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {upcomingEvents.map((ev) => (
+                <EventCard key={ev.id} event={ev} landmarkName={ev.landmarkId ? landmarkNames.get(ev.landmarkId) : undefined} />
+              ))}
+            </div>
+          </Reveal>
+        )}
+
         {/* وش مزاجك اليوم؟ */}
         <Reveal className="mx-auto max-w-7xl px-6 pt-14 md:px-10">
           <div className="mb-7 text-center">
@@ -325,21 +340,6 @@ export default function Home() {
             </div>
           </div>
         </Reveal>
-
-        {/* فعاليات قادمة */}
-        {upcomingEvents.length > 0 && (
-          <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">
-            <h2 className="text-2xl font-extrabold md:text-3xl">{t("فعاليات قادمة", "Upcoming events")}</h2>
-            <p className="mb-6 mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
-              {t("لا تفوّتها — مواسم وفعاليات في مدن المملكة", "Don't miss them — seasons and events across the Kingdom")}
-            </p>
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {upcomingEvents.map((ev) => (
-                <EventCard key={ev.id} event={ev} landmarkName={ev.landmarkId ? landmarkNames.get(ev.landmarkId) : undefined} />
-              ))}
-            </div>
-          </Reveal>
-        )}
 
         {/* AI teaser */}
         <Reveal className="mx-auto max-w-7xl px-6 py-12 md:px-10">

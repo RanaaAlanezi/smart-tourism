@@ -3,10 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookMarked, Compass, Gamepad2, Globe, Heart, Home, Map as MapIcon, Menu, Sparkles, Trophy, X } from "lucide-react";
+import { BookMarked, Compass, Gamepad2, Globe, Heart, Home, Map as MapIcon, Menu, Search, Sparkles, Trophy, X } from "lucide-react";
 import { levelFor, useGamePoints } from "@/lib/games";
 import { setLang, useLang } from "@/lib/i18n";
+import { useFavorites } from "@/lib/favorites";
 import { Logo } from "./Logo";
+import { CommandPalette } from "./CommandPalette";
 
 // Labels as [Arabic, English].
 const LINKS: { href: string; label: [string, string]; icon: typeof Home }[] = [
@@ -16,7 +18,6 @@ const LINKS: { href: string; label: [string, string]; icon: typeof Home }[] = [
   { href: "/assistant", label: ["المساعد الذكي", "AI Assistant"], icon: Sparkles },
   { href: "/games", label: ["الألعاب", "Games"], icon: Gamepad2 },
   { href: "/passport", label: ["جوازي", "Passport"], icon: BookMarked },
-  { href: "/saved", label: ["المحفوظات", "Saved"], icon: Heart },
 ];
 
 // Where the sliding highlight sits inside the link bar.
@@ -38,6 +39,8 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
   const { lang, t } = useLang();
   const points = useGamePoints();
   const [open, setOpen] = useState(false);
+  const [searching, setSearching] = useState(false);
+  const { favoriteIds } = useFavorites();
   const [scrolled, setScrolled] = useState(false);
   // The highlight follows the pointer (`hovered`) and rests on the current
   // page's link (`current`) when nothing is hovered.
@@ -74,6 +77,18 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
     return () => observer.disconnect();
   }, [pathname, lang]);
 
+  // Ctrl/⌘+K opens the quick search from anywhere.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearching((v) => !v);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   const highlight = hovered ?? current;
   const solid = scrolled || !transparent;
   // Over the homepage's hero photo the bar is dark glass with light text;
@@ -81,6 +96,7 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
   const onPhoto = !solid;
 
   return (
+    <>
     <header
       className={`inset-x-0 top-0 z-40 px-4 transition-all duration-300 md:px-10 ${
         transparent ? "fixed" : "sticky"
@@ -97,8 +113,18 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
       }
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-        <Link href="/" className="shrink-0 transition duration-300 hover:-rotate-3 hover:scale-110">
-          <Logo />
+        <Link href="/" className="group flex shrink-0 items-center gap-2.5">
+          <span className="transition duration-300 group-hover:-rotate-3 group-hover:scale-110">
+            <Logo />
+          </span>
+          <span className="hidden leading-tight xl:block">
+            <span className="block text-sm font-black" style={{ color: onPhoto ? "#FFFFFF" : "var(--brand-green)" }}>
+              {t("السياحة الذكية", "Smart Tourism")}
+            </span>
+            <span className="block text-[0.65rem] font-semibold" style={{ color: onPhoto ? "var(--gold-on-dark)" : "var(--brand-gold-light)" }}>
+              {t("اكتشف السعودية بذكاء", "Discover Saudi, smartly")}
+            </span>
+          </span>
         </Link>
 
         {/* link bar with a highlight that slides to the hovered link */}
@@ -155,6 +181,41 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
         </nav>
 
         <div className="flex items-center gap-2">
+          <button
+            onClick={() => setSearching(true)}
+            aria-label={t("بحث سريع", "Quick search")}
+            className="flex h-9 items-center gap-2 rounded-full border px-3 text-xs font-semibold transition hover:scale-105"
+            style={
+              onPhoto
+                ? { borderColor: "rgba(241,237,225,0.2)", background: "rgba(5,16,12,0.45)", color: "#F1EDE1" }
+                : { borderColor: "var(--brand-line)", background: "var(--surface)", color: "var(--text-muted)" }
+            }
+          >
+            <Search size={15} />
+            <kbd className="hidden rounded-md px-1.5 py-0.5 font-sans text-[0.65rem] xl:inline" style={{ background: onPhoto ? "rgba(255,255,255,0.12)" : "var(--surface-2)" }}>
+              Ctrl K
+            </kbd>
+          </button>
+          <Link
+            href="/saved"
+            aria-label={t(`المحفوظات (${favoriteIds.size})`, `Saved (${favoriteIds.size})`)}
+            className="relative hidden h-9 w-9 items-center justify-center rounded-full border transition hover:scale-105 sm:flex"
+            style={
+              onPhoto
+                ? { borderColor: "rgba(241,237,225,0.2)", background: "rgba(5,16,12,0.45)", color: "#F1EDE1" }
+                : { borderColor: "var(--brand-line)", background: "var(--surface)", color: "var(--foreground)" }
+            }
+          >
+            <Heart size={15} fill={pathname === "/saved" ? "currentColor" : "none"} />
+            {favoriteIds.size > 0 && (
+              <span
+                className="absolute -end-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[0.6rem] font-bold"
+                style={{ background: "#E07A5F", color: "white" }}
+              >
+                {favoriteIds.size}
+              </span>
+            )}
+          </Link>
           {/* the player's game points — a live shortcut to the games */}
           <Link
             href="/games"
@@ -174,11 +235,11 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
           <button
             onClick={() => setLang(lang === "ar" ? "en" : "ar")}
             aria-label={t("Switch to English", "التبديل إلى العربية")}
-            className="group hidden h-9 items-center gap-1.5 whitespace-nowrap rounded-full px-4 text-sm font-bold transition hover:scale-105 sm:flex"
+            className="group hidden h-9 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-xs font-bold transition hover:scale-105 sm:flex"
             style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
           >
-            <Globe size={15} className="transition duration-500 group-hover:rotate-180" />
-            {t("English", "العربية")}
+            <Globe size={14} className="transition duration-500 group-hover:rotate-180" />
+            {t("EN", "ع")}
           </button>
           <button
             onClick={() => setOpen((v) => !v)}
@@ -225,6 +286,16 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
                 </Link>
               );
             })}
+            <Link
+              href="/saved"
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-3 rounded-xl px-3 py-2.5"
+              style={{ color: pathname === "/saved" ? "var(--brand-green)" : "var(--foreground)", background: pathname === "/saved" ? "var(--surface-2)" : "transparent" }}
+            >
+              <Heart size={16} style={{ color: "var(--brand-gold)" }} />
+              {t("المحفوظات", "Saved")}
+              {favoriteIds.size > 0 && <span className="text-xs" style={{ color: "var(--text-muted)" }}>({favoriteIds.size})</span>}
+            </Link>
             <div className="mt-2 flex items-center gap-2 border-t pt-3" style={{ borderColor: "var(--brand-line)" }}>
               <Link
                 href="/games"
@@ -248,5 +319,9 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
         </div>
       )}
     </header>
+    {/* Outside the header: once scrolled, its backdrop blur would make it
+        the frame a fixed overlay is positioned in. */}
+    <CommandPalette open={searching} onClose={() => setSearching(false)} />
+    </>
   );
 }
