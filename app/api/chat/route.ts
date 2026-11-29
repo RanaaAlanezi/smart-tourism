@@ -132,7 +132,9 @@ function buildSystemPrompt(ageGroup: AgeGroup, singleLandmark: boolean, lang: La
     // visitor should know which answers rest on verified sources.
     `When the facts and web sources don't answer the question, answer it anyway from your own knowledge, like a knowledgeable and helpful guide — and in that case begin your reply with exactly ${GENERAL_MARKER} (it is removed before the visitor sees it, and they are told the answer is from general knowledge). ` +
     `You may answer any question the visitor asks, including ones that aren't about tourism, briefly and helpfully. ` +
-    `Never make up prices, ticket details, opening hours or phone numbers, which change often: for those, give what you know in general terms and advise checking the official source. ` +
+    // Asked a Sky Bridge ticket price, it answered "free" — wrong, and the
+    // kind of thing a visitor acts on.
+    `Never state a price, a fee, that something is free, ticket details, opening hours or phone numbers, from any source: they change often. Say you don't have up-to-date prices or times and advise checking the landmark's official website or ticketing page. ` +
     (singleLandmark
       ? `A question about the landmark's importance or what makes it special is answered from what it is known for — when it was built or opened, its role, what makes it stand out — even for a modern landmark. `
       : "") +
