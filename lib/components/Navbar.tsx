@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BookMarked, Compass, Gamepad2, Globe, Heart, Home, Map as MapIcon, Menu, Search, Sparkles, Trophy, X } from "lucide-react";
@@ -69,12 +70,7 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
 
   return (
     <>
-    <SideRail
-      pathname={pathname}
-      points={points}
-      saved={favoriteIds.size}
-      onSearch={() => setSearching(true)}
-    />
+    <SideRail pathname={pathname} saved={favoriteIds.size} />
     <header
       className={`inset-x-0 top-0 z-40 px-4 transition-all duration-300 md:px-10 lg:hidden ${
         transparent ? "fixed" : "sticky"
@@ -252,11 +248,12 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
 }
 
 // On large screens: the site's navigation as a deep-green rail down the
-// right edge (the left, in English) — logo at the top, the pages as icons
-// with their names, and the tools at the bottom. Fixed while the page
-// scrolls; globals.css shifts the page over to make room.
-function SideRail({ pathname, points, saved, onSearch }: { pathname: string; points: number; saved: number; onSearch: () => void }) {
-  const { lang, t } = useLang();
+// right edge (the left, in English) — the logo, then the pages as icons with
+// their names. Fixed while the page scrolls; globals.css shifts the page over
+// to make room. (Quick search is Ctrl/⌘+K; the language switch is in the
+// footer.)
+function SideRail({ pathname, saved }: { pathname: string; saved: number }) {
+  const { t } = useLang();
   const item = "group relative flex w-[4.75rem] flex-col items-center gap-1 rounded-2xl px-1 py-2.5 text-center text-[0.68rem] font-bold leading-tight transition";
   const idle = { color: "rgba(241,237,225,0.72)" };
   const on = { color: "var(--gold-on-dark)", background: "rgba(228,200,146,0.14)", boxShadow: "inset 0 0 0 1px rgba(228,200,146,0.35)" };
@@ -267,8 +264,17 @@ function SideRail({ pathname, points, saved, onSearch }: { pathname: string; poi
       style={{ background: "linear-gradient(180deg, #0B4A3A 0%, #072B22 100%)", boxShadow: "0 0 40px -10px rgba(7,43,34,0.6)" }}
       aria-label={t("التنقل الرئيسي", "Main navigation")}
     >
-      <Link href="/" title={t("السياحة الذكية", "Smart Tourism")} className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white transition duration-300 hover:-rotate-3 hover:scale-105">
-        <Logo />
+      {/* The logo's emblem only: its dark lettering underneath doesn't read
+          on the green, so the frame cuts it off. (No glow: the image's
+          background isn't fully transparent, and a glow outlines it.) */}
+      <Link href="/" title={t("السياحة الذكية", "Smart Tourism")} className="block h-[3.6rem] w-16 overflow-hidden transition duration-300 hover:-rotate-3 hover:scale-105">
+        <Image
+          src="/logo.png"
+          alt={t("السياحة الذكية", "Smart Tourism")}
+          width={1224}
+          height={1285}
+          className="mx-auto h-[4.6rem] w-auto"
+        />
       </Link>
 
       <nav className="mt-6 flex flex-col items-center gap-1.5">
@@ -281,16 +287,9 @@ function SideRail({ pathname, points, saved, onSearch }: { pathname: string; poi
             </Link>
           );
         })}
-      </nav>
-
-      <div className="mt-auto flex flex-col items-center gap-1.5">
-        <button onClick={onSearch} title="Ctrl + K" className={`${item} hover:bg-white/10`} style={idle}>
-          <Search size={19} />
-          {t("بحث", "Search")}
-        </button>
         <Link href="/saved" aria-current={pathname === "/saved" ? "page" : undefined} className={`${item} hover:bg-white/10`} style={pathname === "/saved" ? on : idle}>
           <span className="relative">
-            <Heart size={19} fill={pathname === "/saved" ? "currentColor" : "none"} />
+            <Heart size={21} fill={pathname === "/saved" ? "currentColor" : "none"} style={{ color: pathname === "/saved" ? "var(--gold-on-dark)" : "#E4C892" }} />
             {saved > 0 && (
               <span className="absolute -end-2.5 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[0.58rem] font-bold" style={{ background: "#E07A5F", color: "white" }}>
                 {saved}
@@ -299,20 +298,7 @@ function SideRail({ pathname, points, saved, onSearch }: { pathname: string; poi
           </span>
           {t("المحفوظات", "Saved")}
         </Link>
-        <Link href="/games" title={t(`المستوى ${levelFor(points)}`, `Level ${levelFor(points)}`)} className={`${item} hover:bg-white/10`} style={{ color: "var(--gold-on-dark)" }}>
-          <Trophy size={19} />
-          {points}
-        </Link>
-        <button
-          onClick={() => setLang(lang === "ar" ? "en" : "ar")}
-          aria-label={t("Switch to English", "التبديل إلى العربية")}
-          className="mt-1 flex h-10 w-14 items-center justify-center gap-1 rounded-xl text-xs font-black transition hover:scale-105"
-          style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
-        >
-          <Globe size={13} />
-          {t("EN", "ع")}
-        </button>
-      </div>
+      </nav>
     </aside>
   );
 }

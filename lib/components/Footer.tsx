@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { CATEGORY_ICON, FILTER_LABELS, FilterCategory, filterLabel } from "@/lib/categories";
-import { useLang } from "@/lib/i18n";
+import { Globe } from "lucide-react";
+import { setLang, useLang } from "@/lib/i18n";
 import { Logo } from "./Logo";
 
 // Labels as [Arabic, English].
@@ -72,8 +73,18 @@ export function Footer() {
         </nav>
       </div>
 
-      <div className="border-t px-6 py-5 text-center text-xs" style={{ borderColor: divider, color: softText }}>
-        © 2026 Smart Tourism
+      <div className="flex flex-wrap items-center justify-center gap-4 border-t px-6 py-5 text-xs" style={{ borderColor: divider, color: softText }}>
+        <span>© 2026 Smart Tourism</span>
+        {/* Switches the whole site to the other language, labelled with the
+            language it switches to. */}
+        <button
+          onClick={() => setLang(lang === "ar" ? "en" : "ar")}
+          className="group flex items-center gap-1.5 rounded-full px-3 py-1.5 font-bold transition hover:scale-105"
+          style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
+        >
+          <Globe size={13} className="transition duration-500 group-hover:rotate-180" />
+          {t("English", "العربية")}
+        </button>
       </div>
     </footer>
   );
