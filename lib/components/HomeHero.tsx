@@ -154,7 +154,7 @@ export function HomeHero({ landmarks, stats }: { landmarks: Landmark[]; stats: H
 
       <Navbar transparent />
 
-      <div className="relative mx-auto grid w-full max-w-7xl flex-1 items-center gap-12 px-6 pb-12 pt-32 md:px-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+      <div className="relative mx-auto grid w-full max-w-7xl flex-1 items-center gap-12 px-6 pb-12 pt-32 md:px-10 lg:pt-16 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
         <div className="text-white">
           <span
             className="fade-up inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-bold backdrop-blur"

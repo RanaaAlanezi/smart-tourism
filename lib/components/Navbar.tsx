@@ -20,14 +20,6 @@ const LINKS: { href: string; label: [string, string]; icon: typeof Home }[] = [
   { href: "/passport", label: ["جوازي", "Passport"], icon: BookMarked },
 ];
 
-// Where the sliding highlight sits inside the link bar.
-interface Slot {
-  left: number;
-  width: number;
-}
-
-const slotOf = (element: HTMLElement): Slot => ({ left: element.offsetLeft, width: element.offsetWidth });
-
 // A landmark's page belongs to "explore" as far as the bar is concerned.
 function isActive(pathname: string, href: string) {
   if (href === "/explore") return pathname === href || pathname.startsWith("/landmarks");
@@ -42,11 +34,6 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
   const [searching, setSearching] = useState(false);
   const { favoriteIds } = useFavorites();
   const [scrolled, setScrolled] = useState(false);
-  // The highlight follows the pointer (`hovered`) and rests on the current
-  // page's link (`current`) when nothing is hovered.
-  const [hovered, setHovered] = useState<Slot | null>(null);
-  const [current, setCurrent] = useState<Slot | null>(null);
-  const barRef = useRef<HTMLElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -63,20 +50,6 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Measures the current page's link. Re-measured whenever the bar changes
-  // size (first paint, web font arriving, window resize), not just once.
-  useEffect(() => {
-    const bar = barRef.current;
-    if (!bar) return;
-    const measure = () => {
-      const link = bar.querySelector<HTMLElement>('[aria-current="page"]');
-      setCurrent(link ? slotOf(link) : null);
-    };
-    const observer = new ResizeObserver(measure);
-    observer.observe(bar);
-    return () => observer.disconnect();
-  }, [pathname, lang]);
-
   // Ctrl/⌘+K opens the quick search from anywhere.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -89,7 +62,6 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const highlight = hovered ?? current;
   const solid = scrolled || !transparent;
   // Over the homepage's hero photo the bar is dark glass with light text;
   // everywhere else (and once scrolled) it sits on the bright page.
@@ -97,8 +69,14 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
 
   return (
     <>
+    <SideRail
+      pathname={pathname}
+      points={points}
+      saved={favoriteIds.size}
+      onSearch={() => setSearching(true)}
+    />
     <header
-      className={`inset-x-0 top-0 z-40 px-4 transition-all duration-300 md:px-10 ${
+      className={`inset-x-0 top-0 z-40 px-4 transition-all duration-300 md:px-10 lg:hidden ${
         transparent ? "fixed" : "sticky"
       } ${scrolled ? "py-2" : "py-4"}`}
       style={
@@ -113,9 +91,6 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
       }
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-        {/* The logo and the links together on the reading side (the right, in
-            Arabic), the tools on the other. */}
-        <div className="flex min-w-0 items-center gap-6">
         <Link href="/" className="group flex shrink-0 items-center gap-2.5">
           <span className="transition duration-300 group-hover:-rotate-3 group-hover:scale-110">
             <Logo />
@@ -129,60 +104,6 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
             </span>
           </span>
         </Link>
-
-        {/* link bar with a highlight that slides to the hovered link */}
-        <nav
-          ref={barRef}
-          onMouseLeave={() => setHovered(null)}
-          className="relative hidden items-center rounded-full border p-1 text-sm font-semibold lg:flex"
-          style={{
-            borderColor: onPhoto ? "rgba(241,237,225,0.16)" : "var(--brand-line)",
-            background: onPhoto ? "rgba(5,16,12,0.45)" : "var(--surface)",
-            backdropFilter: "blur(12px)",
-            boxShadow: onPhoto ? undefined : "var(--shadow-card)",
-            color: onPhoto ? "#F1EDE1" : "var(--foreground)",
-          }}
-        >
-          {highlight && (
-            <span
-              aria-hidden
-              className="pointer-events-none absolute inset-y-1 left-0 rounded-full transition-all duration-300 ease-out"
-              style={{
-                width: highlight.width,
-                transform: `translateX(${highlight.left}px)`,
-                background: onPhoto
-                  ? "linear-gradient(135deg, rgba(199,154,69,0.32), rgba(199,154,69,0.12))"
-                  : "linear-gradient(135deg, rgba(11,93,72,0.12), rgba(11,93,72,0.05))",
-                boxShadow: onPhoto
-                  ? "inset 0 0 0 1px rgba(228,200,146,0.55), 0 0 18px -4px rgba(199,154,69,0.6)"
-                  : "inset 0 0 0 1px rgba(11,93,72,0.28)",
-              }}
-            />
-          )}
-          {LINKS.map((l) => {
-            const active = isActive(pathname, l.href);
-            return (
-              <Link
-                key={l.href}
-                href={l.href}
-                aria-current={active ? "page" : undefined}
-                onMouseEnter={(e) => setHovered(slotOf(e.currentTarget))}
-                onFocus={(e) => setHovered(slotOf(e.currentTarget))}
-                onBlur={() => setHovered(null)}
-                className="group relative flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 transition-colors xl:px-4"
-                style={{ color: active ? (onPhoto ? "var(--gold-on-dark)" : "var(--brand-green)") : undefined }}
-              >
-                <l.icon
-                  size={15}
-                  className="transition duration-300 group-hover:-translate-y-0.5 group-hover:scale-125"
-                  style={{ color: "var(--brand-gold)" }}
-                />
-                {t(...l.label)}
-              </Link>
-            );
-          })}
-        </nav>
-        </div>
 
         <div className="flex items-center gap-2">
           <button
@@ -327,5 +248,71 @@ export function Navbar({ transparent = false }: { transparent?: boolean }) {
         the frame a fixed overlay is positioned in. */}
     <CommandPalette open={searching} onClose={() => setSearching(false)} />
     </>
+  );
+}
+
+// On large screens: the site's navigation as a deep-green rail down the
+// right edge (the left, in English) — logo at the top, the pages as icons
+// with their names, and the tools at the bottom. Fixed while the page
+// scrolls; globals.css shifts the page over to make room.
+function SideRail({ pathname, points, saved, onSearch }: { pathname: string; points: number; saved: number; onSearch: () => void }) {
+  const { lang, t } = useLang();
+  const item = "group relative flex w-[4.75rem] flex-col items-center gap-1 rounded-2xl px-1 py-2.5 text-center text-[0.68rem] font-bold leading-tight transition";
+  const idle = { color: "rgba(241,237,225,0.72)" };
+  const on = { color: "var(--gold-on-dark)", background: "rgba(228,200,146,0.14)", boxShadow: "inset 0 0 0 1px rgba(228,200,146,0.35)" };
+
+  return (
+    <aside
+      className="fixed inset-y-0 start-0 z-40 hidden w-24 flex-col items-center py-5 lg:flex"
+      style={{ background: "linear-gradient(180deg, #0B4A3A 0%, #072B22 100%)", boxShadow: "0 0 40px -10px rgba(7,43,34,0.6)" }}
+      aria-label={t("التنقل الرئيسي", "Main navigation")}
+    >
+      <Link href="/" title={t("السياحة الذكية", "Smart Tourism")} className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white transition duration-300 hover:-rotate-3 hover:scale-105">
+        <Logo />
+      </Link>
+
+      <nav className="mt-6 flex flex-col items-center gap-1.5">
+        {LINKS.map((l) => {
+          const active = isActive(pathname, l.href);
+          return (
+            <Link key={l.href} href={l.href} aria-current={active ? "page" : undefined} className={`${item} hover:bg-white/10`} style={active ? on : idle}>
+              <l.icon size={21} className="transition duration-300 group-hover:-translate-y-0.5 group-hover:scale-110" style={{ color: active ? "var(--gold-on-dark)" : "#E4C892" }} />
+              {t(...l.label)}
+            </Link>
+          );
+        })}
+      </nav>
+
+      <div className="mt-auto flex flex-col items-center gap-1.5">
+        <button onClick={onSearch} title="Ctrl + K" className={`${item} hover:bg-white/10`} style={idle}>
+          <Search size={19} />
+          {t("بحث", "Search")}
+        </button>
+        <Link href="/saved" aria-current={pathname === "/saved" ? "page" : undefined} className={`${item} hover:bg-white/10`} style={pathname === "/saved" ? on : idle}>
+          <span className="relative">
+            <Heart size={19} fill={pathname === "/saved" ? "currentColor" : "none"} />
+            {saved > 0 && (
+              <span className="absolute -end-2.5 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[0.58rem] font-bold" style={{ background: "#E07A5F", color: "white" }}>
+                {saved}
+              </span>
+            )}
+          </span>
+          {t("المحفوظات", "Saved")}
+        </Link>
+        <Link href="/games" title={t(`المستوى ${levelFor(points)}`, `Level ${levelFor(points)}`)} className={`${item} hover:bg-white/10`} style={{ color: "var(--gold-on-dark)" }}>
+          <Trophy size={19} />
+          {points}
+        </Link>
+        <button
+          onClick={() => setLang(lang === "ar" ? "en" : "ar")}
+          aria-label={t("Switch to English", "التبديل إلى العربية")}
+          className="mt-1 flex h-10 w-14 items-center justify-center gap-1 rounded-xl text-xs font-black transition hover:scale-105"
+          style={{ background: "var(--brand-gold)", color: "var(--brand-green-dark)" }}
+        >
+          <Globe size={13} />
+          {t("EN", "ع")}
+        </button>
+      </div>
+    </aside>
   );
 }

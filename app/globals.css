@@ -446,3 +446,10 @@ html[dir="ltr"] .book-face-back::after {
     animation: none;
   }
 }
+
+/* Room for the navigation rail (see SideRail in Navbar) on large screens. */
+@media (min-width: 1024px) {
+  body {
+    padding-inline-start: 6rem;
+  }
+}
