@@ -42,6 +42,10 @@ const SUGGESTED_QUESTIONS: [string, string][] = [
   ["ما الذي يمكنني رؤيته هنا؟", "What can I see here?"],
 ];
 
+// "Historical importance" is the wrong question for a tower or a park.
+const MODERN_CATEGORIES: Landmark["category"][] = ["urban", "natural", "beaches"];
+const WHAT_MAKES_IT_SPECIAL: [string, string] = ["ما الذي يميّزه؟", "What makes it special?"];
+
 // For landmarks whose record is a single sentence (no key facts yet): the
 // questions above would mostly get "no confirmed details", so these stick
 // to what such a record can answer.
@@ -463,7 +467,10 @@ function LandmarkView({ landmark, landmarks }: { landmark: Landmark; landmarks: 
 
           {qaMessages.length === 0 && (
             <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {(landmark.keyFacts ? SUGGESTED_QUESTIONS : BASIC_QUESTIONS).map((pair) => t(...pair)).map((q) => (
+              {(landmark.keyFacts ? SUGGESTED_QUESTIONS : BASIC_QUESTIONS)
+                .map((pair) => (pair === SUGGESTED_QUESTIONS[1] && MODERN_CATEGORIES.includes(landmark.category) ? WHAT_MAKES_IT_SPECIAL : pair))
+                .map((pair) => t(...pair))
+                .map((q) => (
                 <button
                   key={q}
                   onClick={() => askAboutLandmark(q)}
