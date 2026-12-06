@@ -57,6 +57,10 @@ async function callQwen(messages: ChatMessage[], options: AskQwenOptions, stream
       model,
       temperature: options.temperature ?? 0.3,
       ...(options.maxTokens ? { max_tokens: options.maxTokens } : {}),
+      // Newer hosted Qwen models think before answering unless told not
+      // to — seconds of delay, and with a small max_tokens no answer at all.
+      // Models that don't think ignore it.
+      ...(provider === "openrouter" ? { reasoning: { enabled: false } } : {}),
       messages,
       stream,
     }),

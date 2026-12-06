@@ -135,6 +135,8 @@ function buildSystemPrompt(ageGroup: AgeGroup, singleLandmark: boolean, lang: La
     // Told a mosque was "not in the list of landmarks", visitors read it as
     // the app not having it — when the list is only what matched the words.
     `The landmarks handed to you are only a few chosen for this question; the app has hundreds more. Never tell the visitor that something is not listed, not in the app, or not in the records, and never begin with "there is not enough information" — just answer. ` +
+    `Speak as a guide talking to the visitor: never mention "the list", "the records", "the facts", "the sources" or "the information provided" in your answer. ` +
+    `Read questions the way a visitor means them (for a mountain, "the longest" means the highest). ` +
     // Asked a Sky Bridge ticket price, it answered "free" — wrong, and the
     // kind of thing a visitor acts on.
     `Never state a price, a fee, that something is free, ticket details, opening hours or phone numbers, from any source: they change often. Say you don't have up-to-date prices or times and advise checking the landmark's official website or ticketing page. ` +
@@ -249,7 +251,14 @@ async function eventsBlock(question: string, history: ChatTurn[]): Promise<strin
 
 // A sentence telling the visitor something isn't in the app or there isn't
 // enough information — dropped if the model writes one anyway.
-const NOT_LISTED = /(غير|ليس|ليست)\s+(مدرج|مدرجة|مدرجًا|مذكور|موجود|موجودة)\s*(ة|ًا)?\s*(في|ضمن)\s*(قائمة|القائمة|المنصة|السجلات|المعالم)|لا\s+(توجد|تتوفر|يوجد)\s+معلومات\s+كافية|not (listed|included) (in|on)|isn'?t (listed|included)/i;
+const NOT_LISTED_OLD = /(غير|ليس|ليست)\s+(مدرج|مدرجة|مدرجًا|مذكور|موجود|موجودة)\s*(ة|ًا)?\s*(في|ضمن)\s*(قائمة|القائمة|المنصة|السجلات|المعالم)|لا\s+(توجد|تتوفر|يوجد)\s+معلومات\s+كافية|not (listed|included) (in|on)|isn'?t (listed|included)/i;
+// Also any sentence that talks about "the list / records / information
+// provided" in the negative — the visitor never sees those, so to them it
+// reads as the app knowing nothing.
+const NOT_LISTED = new RegExp(
+  `${NOT_LISTED_OLD.source}|(لا|ليس|ليست|لم|غير)[^.؟!]{0,30}(القائمة|السجلات|المعلومات\s+(المقدمة|المتوفرة|المتاحة|المعطاة)|الحقائق\s+المقدمة)|(القائمة|السجلات|المعلومات\s+(المقدمة|المتوفرة|المتاحة))[^.؟!]{0,30}(لا|ليس|لم|غير)`,
+  "i"
+);
 
 function withoutNotListed(text: string): string {
   const sentences = text.split(/(?<=[.!؟?])\s+/);
@@ -358,7 +367,10 @@ export async function POST(req: NextRequest) {
         let holding = true;
         // The answer comes from the model's own knowledge, not the sources.
         let general = false;
-        const emit = (text: string) => {
+        const emit = (piece: string) => {
+          // Asked for plain text, the model still sometimes writes markdown
+          // bold and headings, which the chat would show as raw symbols.
+          const text = piece.replace(/\*\*?/g, "").replace(/(^|\n)#{1,4}\s*/g, "$1");
           reply += text;
           if (!holding) return send({ type: "delta", text });
           held += text;
