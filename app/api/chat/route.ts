@@ -4,7 +4,7 @@ import { afterLastCjk, askQwen, askQwenStream, ChatMessage, RETRY_TEMPERATURES, 
 import { getLandmarks } from "@/lib/landmarks";
 import { arabicName, findRelevantLandmarks, landmarksMentionedIn, placeAskedAbout } from "@/lib/landmarkSearch";
 import { CITY_EN, REGION_EN, localizeLandmarks } from "@/lib/landmark-i18n";
-import { landmarkArticle, searchArticles, WebSource } from "@/lib/wikipedia";
+import { articleByTitle, landmarkArticle, searchTitles, WebSource } from "@/lib/wikipedia";
 import { getEvents, isUpcoming } from "@/lib/events";
 
 const AGE_STYLE: Record<AgeGroup, string> = {
@@ -132,6 +132,9 @@ function buildSystemPrompt(ageGroup: AgeGroup, singleLandmark: boolean, lang: La
     // visitor should know which answers rest on verified sources.
     `When the facts and web sources don't answer the question, answer it anyway from your own knowledge, like a knowledgeable and helpful guide — and in that case begin your reply with exactly ${GENERAL_MARKER} (it is removed before the visitor sees it, and they are told the answer is from general knowledge). ` +
     `You may answer any question the visitor asks, including ones that aren't about tourism, briefly and helpfully. ` +
+    // Told a mosque was "not in the list of landmarks", visitors read it as
+    // the app not having it — when the list is only what matched the words.
+    `The landmarks handed to you are only a few chosen for this question; the app has hundreds more. Never tell the visitor that something is not listed, not in the app, or not in the records, and never begin with "there is not enough information" — just answer. ` +
     // Asked a Sky Bridge ticket price, it answered "free" — wrong, and the
     // kind of thing a visitor acts on.
     `Never state a price, a fee, that something is free, ticket details, opening hours or phone numbers, from any source: they change often. Say you don't have up-to-date prices or times and advise checking the landmark's official website or ticketing page. ` +
@@ -193,10 +196,34 @@ async function findWebSources(
   }
   const previous = history.findLast((m) => m.role === "user")?.content;
   const query = await webSearchQuery(question, previous, lang, signal);
-  // Only the top result: further down, a search for "غزوة أحد" finds the
-  // other battles, and one for "Diriyah history" finds Diriyah Club — sources
-  // that would be linked under an answer they had nothing to do with.
-  return query ? searchArticles(query, lang, maxChars, 1) : [];
+  if (!query) return [];
+  // Searched two ways — Qwen's query and the visitor's own words — since
+  // either can miss: "أول مسجد في الإسلام" finds "حواء في الإسلام" first,
+  // "أول مسجد بني في الإسلام" finds مسجد قباء. Qwen then picks the article
+  // that answers the question, if any does, so an unrelated top result is
+  // never linked under the answer.
+  const ownWords = question.replace(/[؟?!.]/g, "").replace(/^\s*(ما|من|متى|أين|وين|كيف|هل|ماذا|لماذا|وش|ايش|إيش)\s+(هو|هي)?\s*/u, "").trim();
+  const titles = [...new Set([...(await searchTitles(query, lang)), ...(ownWords ? await searchTitles(ownWords, lang) : [])])].slice(0, 7);
+  const chosen = await pickArticle(question, titles, signal);
+  if (!chosen) return [];
+  const article = await articleByTitle(chosen, lang, maxChars);
+  return article ? [article] : [];
+}
+
+// Which of the search results answers the question: one title from the
+// list, or null when none does.
+async function pickArticle(question: string, titles: string[], signal: AbortSignal): Promise<string | null> {
+  if (!titles.length) return null;
+  const prompt =
+    `A visitor asked: "${question}"\nThese Wikipedia articles were found:\n${titles.map((t) => `- ${t}`).join("\n")}\n` +
+    `Which ONE of them would answer the question? Reply with its exact title as listed and nothing else, or NONE if none of them is about what was asked.`;
+  try {
+    const { content } = await askQwen([{ role: "user", content: prompt }], { temperature: 0, maxTokens: 40, signal });
+    const answer = (withoutCjkAside(content) ?? "").split("\n")[0].replace(/^[-\s"«]+|["»\s.]+$/g, "").trim();
+    return titles.find((t) => t === answer) ?? titles.find((t) => answer && answer.includes(t)) ?? null;
+  } catch {
+    return null;
+  }
 }
 
 // A question about what's on: the upcoming events added from the admin page
@@ -218,6 +245,23 @@ async function eventsBlock(question: string, history: ChatTurn[]): Promise<strin
     // Events can't be read (e.g. Firestore rules) — answer without them.
     return "";
   }
+}
+
+// A sentence telling the visitor something isn't in the app or there isn't
+// enough information — dropped if the model writes one anyway.
+const NOT_LISTED = /(غير|ليس|ليست)\s+(مدرج|مدرجة|مدرجًا|مذكور|موجود|موجودة)\s*(ة|ًا)?\s*(في|ضمن)\s*(قائمة|القائمة|المنصة|السجلات|المعالم)|لا\s+(توجد|تتوفر|يوجد)\s+معلومات\s+كافية|not (listed|included) (in|on)|isn'?t (listed|included)/i;
+
+function withoutNotListed(text: string): string {
+  const sentences = text.split(/(?<=[.!؟?])\s+/);
+  const kept = sentences.filter((s) => !NOT_LISTED.test(s));
+  return kept.length && kept.length < sentences.length ? kept.join(" ") : text;
+}
+
+// The landmark cards under an answer: the landmarks it names, those handed
+// to the model first, then any other on the platform (at most four).
+function answerSources(reply: string, relevant: Landmark[], all: Landmark[]): ChatSource[] {
+  const named = [...landmarksMentionedIn(reply, relevant), ...landmarksMentionedIn(reply, all)];
+  return [...new Map(named.map((l) => [l.id, l])).values()].slice(0, 4).map(toSource);
 }
 
 function toSource({ id, name, city, category, image }: Landmark): ChatSource {
@@ -249,6 +293,9 @@ export async function POST(req: NextRequest) {
   // the few landmarks the question is about, chosen here rather than by
   // the model (see findRelevantLandmarks).
   let relevant: Landmark[] = [];
+  // Every landmark, to link any the answer names (not only the few handed
+  // to the model).
+  let allLandmarks: Landmark[] = [];
   // The city or region being asked about, and which of the landmarks handed
   // over are somewhere else: spelled out for the model by placeNote.
   let askedPlace: string | null = null;
@@ -256,6 +303,7 @@ export async function POST(req: NextRequest) {
   if (!landmarkContext?.name) {
     try {
       const landmarks = await getLandmarks();
+      allLandmarks = landmarks;
       const previousQuestions = history.filter((m) => m.role === "user").map((m) => m.content);
       relevant = findRelevantLandmarks(landmarks, lastQuestion, {
         previousQuestions,
@@ -421,21 +469,24 @@ export async function POST(req: NextRequest) {
         } else {
           general = general || GENERAL_AT_START.test(reply) || GENERAL_ANYWHERE.test(reply);
           GENERAL_ANYWHERE.lastIndex = 0;
-          const cleaned = reply.replace(GENERAL_AT_START, "").replace(GENERAL_ANYWHERE, "").trim();
+          const cleaned = withoutNotListed(reply.replace(GENERAL_AT_START, "").replace(GENERAL_ANYWHERE, "").trim());
           if (holding) {
             // Never released: a short answer, or the spare one.
             send({ type: "delta", text: cleaned });
           } else if (cleaned !== reply.replace(GENERAL_AT_START, "").trim()) {
-            // The marker turned up mid-answer, after text had been shown.
+            // What was shown needs correcting: the marker turned up
+            // mid-answer, or a "not listed" sentence was dropped. startOver
+            // clears the flag, so it's kept across it.
+            const wasGeneral = general;
             startOver();
-            general = true;
+            general = wasGeneral;
             send({ type: "delta", text: cleaned });
           }
           reply = cleaned;
         }
         send({
           type: "done",
-          sources: landmarksMentionedIn(reply, relevant).map(toSource),
+          sources: answerSources(reply, relevant, localizeLandmarks(allLandmarks, lang)),
           // Sources that didn't answer the question aren't shown as if they had.
           web: notCovered || general ? [] : web.map(({ title, url }) => ({ title, url })),
           general,

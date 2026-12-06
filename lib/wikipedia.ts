@@ -183,20 +183,20 @@ async function exactArticle(landmark: Located, maxChars: number): Promise<WebSou
   return null;
 }
 
-// The opening paragraphs of the articles a Wikipedia search finds, for
-// questions that aren't about one of the platform's landmarks.
-export async function searchArticles(searchQuery: string, lang: Lang, maxChars: number, limit = 2): Promise<WebSource[]> {
+// The titles a Wikipedia search finds, best match first.
+export async function searchTitles(searchQuery: string, lang: Lang, limit = 4): Promise<string[]> {
   const wiki: Wiki = lang === "en" ? "en" : "ar";
-  const pages = await query(wiki, {
-    generator: "search",
-    gsrsearch: searchQuery,
-    gsrlimit: String(limit),
-    prop: "extracts",
-    exintro: "1",
-    explaintext: "1",
-  });
+  const pages = await query(wiki, { generator: "search", gsrsearch: searchQuery, gsrlimit: String(limit), prop: "pageprops" });
   return pages
     .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
-    .filter((p) => p.extract && p.extract.length > 80)
-    .map((p) => ({ title: p.title, url: articleUrl(wiki, p.title), text: clean(p.extract!, maxChars) }));
+    .filter((p) => !isDisambiguation(p))
+    .map((p) => p.title);
+}
+
+// One article by its exact title, cut to maxChars.
+export async function articleByTitle(title: string, lang: Lang, maxChars: number): Promise<WebSource | null> {
+  const wiki: Wiki = lang === "en" ? "en" : "ar";
+  const [page] = await query(wiki, { titles: title, redirects: "1", prop: "extracts|pageprops", explaintext: "1" });
+  if (!page?.extract || isDisambiguation(page)) return null;
+  return { title: page.title, url: articleUrl(wiki, page.title), text: clean(page.extract, maxChars) };
 }
