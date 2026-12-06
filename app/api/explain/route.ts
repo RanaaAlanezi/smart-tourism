@@ -51,17 +51,19 @@ export async function POST(req: NextRequest) {
     `Only use the facts given above — do not add names, dates, or other facts that aren't there. ` +
     `Never state a superlative (e.g. "the tallest", "the largest", "the oldest", "the first", "the only") unless that exact claim is written in the facts above.`;
 
-  try {
-    // Qwen sometimes breaks off into a Chinese aside and then restates its
-    // answer (see hasCjk); keep the restated answer, or ask again if there
-    // isn't one.
-    for (const temperature of RETRY_TEMPERATURES) {
+  // Qwen sometimes breaks off into a Chinese aside and then restates its
+  // answer (see hasCjk), and for some landmarks the hosted model returns an
+  // empty reply; either way, ask again. Only a few attempts, so a visitor
+  // isn't kept waiting.
+  for (const temperature of RETRY_TEMPERATURES.slice(0, 3)) {
+    try {
       const result = await askQwen([{ role: "user", content: prompt }], { temperature });
       const explanation = withoutCjkAside(result.content);
       if (explanation) return NextResponse.json({ explanation, model: result.model });
+    } catch (err) {
+      console.error("explain: attempt failed", err);
     }
-    throw new Error("model output kept drifting out of the requested language");
-  } catch (err) {
-    return NextResponse.json({ error: String(err) }, { status: 502 });
   }
+  // Rather than an error: the landmark's own description.
+  return NextResponse.json({ explanation: facts, model: null });
 }
